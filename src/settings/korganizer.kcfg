@@ -363,6 +363,105 @@
       <whatsthis>Select the working hours color for the Agenda View here.</whatsthis>
       <default>255, 235, 154</default>
     </entry>
+    <entry type="Bool" key="Agenda Grid Custom Lines" name="AgendaGridCustomLines">
+      <label>Use custom grid lines</label>
+      <tooltip>Use your own colors and styles for the Agenda View grid lines</tooltip>
+      <whatsthis>Check this box to choose the color and style of the hour, half-hour, day separator and working hours lines of the Agenda View. When unchecked, the grid lines are derived from the system text color.</whatsthis>
+      <default>false</default>
+    </entry>
+    <entry type="Color" key="Agenda Grid Hour Line Color" name="AgendaGridHourLineColor">
+      <label>Hour line color</label>
+      <tooltip>When using custom grid lines, set the color of the hour lines</tooltip>
+      <whatsthis>Select the color of the hour lines in the Agenda View.</whatsthis>
+      <default>215, 215, 215</default>
+    </entry>
+    <entry type="Enum" key="Agenda Grid Hour Line Style" name="AgendaGridHourLineStyle">
+      <label>Hour line style</label>
+      <tooltip>When using custom grid lines, set the style of the hour lines</tooltip>
+      <whatsthis>Select how the hour lines in the Agenda View are drawn: solid, dashed, dotted, dash-dotted, or not at all.</whatsthis>
+      <choices>
+        <choice name="HourLineSolid">
+          <label>Solid</label>
+        </choice>
+        <choice name="HourLineDashed">
+          <label>Dashed</label>
+        </choice>
+        <choice name="HourLineDotted">
+          <label>Dotted</label>
+        </choice>
+        <choice name="HourLineDashDotted">
+          <label>Dash-dotted</label>
+        </choice>
+        <choice name="HourLineHidden">
+          <label>Hidden</label>
+        </choice>
+      </choices>
+      <default>HourLineSolid</default>
+    </entry>
+    <entry type="Color" key="Agenda Grid Half Hour Line Color" name="AgendaGridHalfHourLineColor">
+      <label>Half-hour line color</label>
+      <tooltip>When using custom grid lines, set the color of the half-hour lines</tooltip>
+      <whatsthis>Select the color of the half-hour lines in the Agenda View.</whatsthis>
+      <default>235, 235, 235</default>
+    </entry>
+    <entry type="Enum" key="Agenda Grid Half Hour Line Style" name="AgendaGridHalfHourLineStyle">
+      <label>Half-hour line style</label>
+      <tooltip>When using custom grid lines, set the style of the half-hour lines</tooltip>
+      <whatsthis>Select how the half-hour lines in the Agenda View are drawn: solid, dashed, dotted, dash-dotted, or not at all.</whatsthis>
+      <choices>
+        <choice name="HalfHourLineSolid">
+          <label>Solid</label>
+        </choice>
+        <choice name="HalfHourLineDashed">
+          <label>Dashed</label>
+        </choice>
+        <choice name="HalfHourLineDotted">
+          <label>Dotted</label>
+        </choice>
+        <choice name="HalfHourLineDashDotted">
+          <label>Dash-dotted</label>
+        </choice>
+        <choice name="HalfHourLineHidden">
+          <label>Hidden</label>
+        </choice>
+      </choices>
+      <default>HalfHourLineDotted</default>
+    </entry>
+    <entry type="Color" key="Agenda Grid Day Line Color" name="AgendaGridDayLineColor">
+      <label>Day separator line color</label>
+      <tooltip>When using custom grid lines, set the color of the vertical lines between days</tooltip>
+      <whatsthis>Select the color of the vertical lines between days in the Agenda View.</whatsthis>
+      <default>215, 215, 215</default>
+    </entry>
+    <entry type="Enum" key="Agenda Grid Day Line Style" name="AgendaGridDayLineStyle">
+      <label>Day separator line style</label>
+      <tooltip>When using custom grid lines, set the style of the vertical lines between days</tooltip>
+      <whatsthis>Select how the vertical lines between days in the Agenda View are drawn: solid, dashed, dotted, dash-dotted, or not at all.</whatsthis>
+      <choices>
+        <choice name="DayLineSolid">
+          <label>Solid</label>
+        </choice>
+        <choice name="DayLineDashed">
+          <label>Dashed</label>
+        </choice>
+        <choice name="DayLineDotted">
+          <label>Dotted</label>
+        </choice>
+        <choice name="DayLineDashDotted">
+          <label>Dash-dotted</label>
+        </choice>
+        <choice name="DayLineHidden">
+          <label>Hidden</label>
+        </choice>
+      </choices>
+      <default>DayLineSolid</default>
+    </entry>
+    <entry type="Color" key="Agenda Grid Working Hours Line Color" name="AgendaGridWorkingHoursLineColor">
+      <label>Working hours line color</label>
+      <tooltip>When using custom grid lines, set the color of the hour and half-hour lines inside working hours</tooltip>
+      <whatsthis>Select the color of the hour and half-hour lines inside the working hours of the Agenda View. They keep the hour and half-hour line styles.</whatsthis>
+      <default>215, 198, 130</default>
+    </entry>
     <entry type="Color" key="Agenda MarcusBainsLine Line Color">
       <label>Agenda View current-time (Marcus Bains) line color</label>
       <tooltip>Set the color for the Agenda View current-time (Marcus Bains) line</tooltip>

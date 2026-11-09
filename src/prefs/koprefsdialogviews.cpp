@@ -11,10 +11,13 @@
 
 #include "koprefs.h"
 #include "widgets/kitemiconcheckcombo.h"
+#include <KColorButton>
+#include <KComboBox>
 #include <KLocalizedString>
 #include <KPluginFactory>
 #include <QCheckBox>
 #include <QFrame>
+#include <QGridLayout>
 #include <QGroupBox>
 #include <QLabel>
 #include <QSpinBox>
@@ -96,7 +99,6 @@ KOPrefsDialogViews::KOPrefsDialogViews(QObject *parent, const KPluginMetaData &d
     hourSizeLayout->addStretch(1);
 
     adisplayLayout->addWidget(addWidBool(KOPrefs::instance()->enableAgendaItemIconsItem())->checkBox());
-    adisplayLayout->addWidget(addWidBool(KOPrefs::instance()->enableAgendaBoldEvenHoursItem())->checkBox());
     adisplayLayout->addWidget(addWidBool(KOPrefs::instance()->enableAgendaItemDescItem())->checkBox());
     adisplayLayout->addWidget(addWidBool(KOPrefs::instance()->enableAgendaItemLocationItem())->checkBox());
     adisplayLayout->addWidget(addWidBool(KOPrefs::instance()->colorBusyDaysEnabledItem())->checkBox());
@@ -112,6 +114,54 @@ KOPrefsDialogViews::KOPrefsDialogViews(QObject *parent, const KPluginMetaData &d
     adisplayLayout->addWidget(mAgendaIconComboBox);
     adisplayBox->setLayout(adisplayLayout);
     agendaLayout->addWidget(adisplayBox);
+
+    // GroupBox: Views->Agenda View->Grid Lines
+    auto gridBox = new QGroupBox(i18nc("@title:group", "Grid Lines"));
+    auto gridLayout = new QGridLayout(gridBox);
+    int gridRow = 0;
+    gridLayout->addWidget(addWidBool(KOPrefs::instance()->enableAgendaBoldEvenHoursItem())->checkBox(), gridRow++, 0, 1, 4);
+
+    Korganizer::KPrefsWidBool *customLines = addWidBool(KOPrefs::instance()->agendaGridCustomLinesItem());
+    gridLayout->addWidget(customLines->checkBox(), gridRow++, 0, 1, 4);
+
+    // Widgets that are only enabled when using custom grid lines
+    QList<QWidget *> customLineWidgets;
+
+    // One row per kind of line: a label, a color button and optionally a style combo
+    const auto addLineRow = [&](const QString &text, KConfigSkeleton::ItemColor *colorItem, KConfigSkeleton::ItemEnum *styleItem) {
+        auto rowLabel = new QLabel(text);
+        gridLayout->addWidget(rowLabel, gridRow, 0);
+        customLineWidgets << rowLabel;
+
+        Korganizer::KPrefsWidColor *color = addWidColor(colorItem);
+        color->label()->hide(); // the row label replaces it
+        rowLabel->setBuddy(color->button());
+        rowLabel->setToolTip(color->button()->toolTip());
+        rowLabel->setWhatsThis(color->button()->whatsThis());
+        gridLayout->addWidget(color->button(), gridRow, 1);
+        customLineWidgets << color->button();
+
+        if (styleItem) {
+            Korganizer::KPrefsWidCombo *style = addWidCombo(styleItem);
+            style->label()->hide();
+            gridLayout->addWidget(style->comboBox(), gridRow, 2);
+            customLineWidgets << style->comboBox();
+        }
+        ++gridRow;
+    };
+    addLineRow(i18nc("@label", "Hour lines:"), KOPrefs::instance()->agendaGridHourLineColorItem(), KOPrefs::instance()->agendaGridHourLineStyleItem());
+    addLineRow(i18nc("@label", "Half-hour lines:"),
+               KOPrefs::instance()->agendaGridHalfHourLineColorItem(),
+               KOPrefs::instance()->agendaGridHalfHourLineStyleItem());
+    addLineRow(i18nc("@label", "Lines between days:"), KOPrefs::instance()->agendaGridDayLineColorItem(), KOPrefs::instance()->agendaGridDayLineStyleItem());
+    addLineRow(i18nc("@label", "Lines in working hours:"), KOPrefs::instance()->agendaGridWorkingHoursLineColorItem(), nullptr);
+    gridLayout->setColumnStretch(3, 1); // keep the color and style columns compact
+
+    for (QWidget *w : std::as_const(customLineWidgets)) {
+        w->setEnabled(KOPrefs::instance()->agendaGridCustomLinesItem()->value());
+        connect(customLines->checkBox(), &QCheckBox::toggled, w, &QWidget::setEnabled);
+    }
+    agendaLayout->addWidget(gridBox);
 
     // GroupBox: Views->Agenda View->Agenda Item Colors
     agendaLayout->addWidget(addWidRadios(KOPrefs::instance()->agendaViewColorsItem())->groupBox());
