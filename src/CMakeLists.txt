@@ -86,7 +86,7 @@ target_link_libraries(
     KF6::IconThemes
     KF6::TextAddonsWidgets
 )
-if(TARGET KPim6::PimCommonActivities)
+if(HAVE_ACTIVITY_SUPPORT)
     target_link_libraries(korganizer KPim6::PimCommonActivities)
 endif()
 
@@ -130,7 +130,7 @@ target_link_libraries(
     KF6::WindowSystem
     KF6::KIOWidgets
 )
-if(TARGET KPim6::PimCommonActivities)
+if(HAVE_ACTIVITY_SUPPORT)
     target_link_libraries(korganizer_kcm_static KPim6::PimCommonActivities)
 endif()
 
