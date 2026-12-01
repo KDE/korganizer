@@ -27,7 +27,7 @@ ecm_qt_declare_logging_category(korganizer_common_SRCS HEADER korganizer_debug.h
         OLD_CATEGORY_NAMES log_korganizer
         EXPORT KORGANIZER
 )
-ecm_qt_declare_logging_category(korganizer_common_SRCS HEADER korganizer_activities_debug.h IDENTIFIER KORGANIZER_ACIVITIES_LOG CATEGORY_NAME org.kde.pim.korganizer.activities
+ecm_qt_declare_logging_category(korganizer_common_SRCS HEADER korganizer_activities_debug.h IDENTIFIER KORGANIZER_ACTVITIES_LOG CATEGORY_NAME org.kde.pim.korganizer.activities
         DESCRIPTION "korganizer (korganizer) activities"
         EXPORT KORGANIZER
 )
