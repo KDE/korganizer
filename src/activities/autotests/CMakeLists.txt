@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2024-2026 Laurent Montel <montel@kde.org>
 # SPDX-License-Identifier: BSD-3-Clause
 
-macro(add_kaddressbook_activities_test _source)
+macro(add_korganizer_activities_test _source)
     set(_test ${_source})
     get_filename_component(_name ${_source} NAME_WE)
     add_executable(
@@ -25,4 +25,4 @@ macro(add_kaddressbook_activities_test _source)
                 ON
     )
 endmacro()
-add_kaddressbook_activities_test(activitiesmanagertest.cpp)
+add_korganizer_activities_test(activitiesmanagertest.cpp)
