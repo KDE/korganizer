@@ -30,6 +30,11 @@
 #include <QCheckBox>
 #include <QLabel>
 
+#if HAVE_ACTIVITY_SUPPORT
+#include "activities/accountactivities.h"
+#include "activities/activitiesmanager.h"
+#endif
+
 K_PLUGIN_CLASS_WITH_JSON(KOPrefsDialogMain, "korganizer_configmain.json")
 
 KOPrefsDialogMain::KOPrefsDialogMain(QObject *parent, const KPluginMetaData &data)
@@ -116,6 +121,9 @@ KOPrefsDialogMain::KOPrefsDialogMain(QObject *parent, const KPluginMetaData &dat
     activitiesLayout->addWidget(activitiesItem->checkBox());
 
     activitiesLayout->addStretch(1);
+    manageAccountWidget->setEnablePlasmaActivities(KOPrefs::instance()->enabledActivities());
+    manageAccountWidget->setAccountActivitiesAbstract(ActivitiesManager::self()->accountActivities());
+    connect(activitiesItem->checkBox(), &QCheckBox::toggled, manageAccountWidget, &Akonadi::ManageAccountWidget::setEnablePlasmaActivities);
 #endif
     load();
 }
