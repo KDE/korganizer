@@ -15,6 +15,11 @@
 CollectionSortFilterProxyModel::CollectionSortFilterProxyModel(QObject *parent)
     : TextAddonsWidgets::SortFilterProxyModelBase{parent}
 {
+    connect(Akonadi::AgentManager::self(), &Akonadi::AgentManager::instanceActivitiesChanged, this, [this]() {
+        if (mAccountActivities) {
+            slotInvalidateFilter();
+        }
+    });
 }
 
 CollectionSortFilterProxyModel::~CollectionSortFilterProxyModel() = default;
