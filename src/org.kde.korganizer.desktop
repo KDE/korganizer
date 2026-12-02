@@ -235,6 +235,7 @@ Keywords[nl]=agenda;gebeurtenissen;afspraken;taken;te-doen;planning;CalDAV;
 Keywords[pt_BR]=calendário;eventos;compromissos;tarefas;a fazer;programação;CalDAV;
 Keywords[ru]=календарь;события;встречи;задачи;дела;расписание;CalDAV;
 Keywords[sk]=kalendár;udalosti;stretnutia;úlohy;úloha;plán;CalDAV;
+Keywords[sl]=koledar;dogodki;sestanki;naloge;opravila;razpored;CalDAV;
 Keywords[tr]=calendar;events;appointments;tasks;todo;schedule;CalDAV;takvim;etkinlik;randevu;görev;yapılacak;plan;program;zamanla;
 Keywords[uk]=calendar;events;appointments;tasks;todo;schedule;CalDAV;календар;події;зустрічі;завдання;задачі;план;розклад;калдав;
 InitialPreference=10
