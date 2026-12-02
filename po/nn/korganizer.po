@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 00:58+0000\n"
+"POT-Creation-Date: 2026-12-02 01:08+0000\n"
 "PO-Revision-Date: 2026-07-05 17:15+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -4005,49 +4005,49 @@ msgid "Mail transport:"
 msgstr "E-post-transport:"
 
 # unreviewed-context
-#: prefs/koprefsdialogmain.cpp:47
+#: prefs/koprefsdialogmain.cpp:52
 #, kde-format
 msgctxt "@title:tab personal settings"
 msgid "Personal"
 msgstr "Personleg"
 
-#: prefs/koprefsdialogmain.cpp:53
+#: prefs/koprefsdialogmain.cpp:58
 #, kde-format
 msgctxt "@title:group email settings"
 msgid "Email Settings"
 msgstr "E-postinnstillingar"
 
-#: prefs/koprefsdialogmain.cpp:67
+#: prefs/koprefsdialogmain.cpp:72
 #, kde-format
 msgctxt "@title:group"
 msgid "Default Access Classification"
 msgstr ""
 
-#: prefs/koprefsdialogmain.cpp:77 prefs/koprefsdialogtime.cpp:237
+#: prefs/koprefsdialogmain.cpp:82 prefs/koprefsdialogtime.cpp:237
 #, kde-format
 msgctxt "@title:group"
 msgid "Reminders"
 msgstr "Påminningar"
 
-#: prefs/koprefsdialogmain.cpp:87
+#: prefs/koprefsdialogmain.cpp:92
 #, kde-format
 msgctxt "@title:tab"
 msgid "Save"
 msgstr "Lagra"
 
-#: prefs/koprefsdialogmain.cpp:99
+#: prefs/koprefsdialogmain.cpp:104
 #, kde-format
 msgctxt "@title:tab calendar account settings"
 msgid "Calendars"
 msgstr ""
 
-#: prefs/koprefsdialogmain.cpp:103
+#: prefs/koprefsdialogmain.cpp:108
 #, kde-format
 msgctxt "@title"
 msgid "Calendar Accounts"
 msgstr ""
 
-#: prefs/koprefsdialogmain.cpp:112
+#: prefs/koprefsdialogmain.cpp:117
 #, kde-format
 msgctxt "@title:tab activities settings"
 msgid "Activities"
