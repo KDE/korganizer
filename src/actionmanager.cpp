@@ -24,6 +24,7 @@
 #include "prefs/koprefs.h"
 #include <config-korganizer.h>
 #if HAVE_ACTIVITY_SUPPORT
+#include "activities/accountactivities.h"
 #include "activities/activitiesmanager.h"
 #endif
 
@@ -195,6 +196,9 @@ Akonadi::ETMCalendar::Ptr ActionManager::calendar() const
 void ActionManager::createCalendarAkonadi()
 {
     Q_ASSERT(calendar());
+#if HAVE_ACTIVITY_SUPPORT
+    calendar()->setAccountActivities(ActivitiesManager::self()->accountActivities());
+#endif
 
     KSharedConfig::Ptr config = KSharedConfig::openConfig();
     mCollectionSelectionModel = calendar()->checkableProxyModel()->selectionModel();
