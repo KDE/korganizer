@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 00:14+0000\n"
+"POT-Creation-Date: 2026-12-02 03:14+0000\n"
 "PO-Revision-Date: 2002-11-09 12:52+0200\n"
 "Last-Translator: Thelma Lungcuzo <thelma@translate.org.za>\n"
 "Language-Team: Xhosa <xhosa@translate.org.za>\n"
@@ -3841,51 +3841,51 @@ msgctxt "@label"
 msgid "Mail transport:"
 msgstr ""
 
-#: prefs/koprefsdialogmain.cpp:47
+#: prefs/koprefsdialogmain.cpp:52
 #, fuzzy, kde-format
 #| msgid "Personal"
 msgctxt "@title:tab personal settings"
 msgid "Personal"
 msgstr "Ubuqu"
 
-#: prefs/koprefsdialogmain.cpp:53
+#: prefs/koprefsdialogmain.cpp:58
 #, fuzzy, kde-format
 msgctxt "@title:group email settings"
 msgid "Email Settings"
 msgstr "Idibana"
 
-#: prefs/koprefsdialogmain.cpp:67
+#: prefs/koprefsdialogmain.cpp:72
 #, kde-format
 msgctxt "@title:group"
 msgid "Default Access Classification"
 msgstr ""
 
-#: prefs/koprefsdialogmain.cpp:77 prefs/koprefsdialogtime.cpp:237
+#: prefs/koprefsdialogmain.cpp:82 prefs/koprefsdialogtime.cpp:237
 #, fuzzy, kde-format
 msgctxt "@title:group"
 msgid "Reminders"
 msgstr "Umkhumbuzi:"
 
-#: prefs/koprefsdialogmain.cpp:87
+#: prefs/koprefsdialogmain.cpp:92
 #, fuzzy, kde-format
 #| msgid "Travel"
 msgctxt "@title:tab"
 msgid "Save"
 msgstr "Ukuhamba"
 
-#: prefs/koprefsdialogmain.cpp:99
+#: prefs/koprefsdialogmain.cpp:104
 #, fuzzy, kde-format
 msgctxt "@title:tab calendar account settings"
 msgid "Calendars"
 msgstr "i Khalenda"
 
-#: prefs/koprefsdialogmain.cpp:103
+#: prefs/koprefsdialogmain.cpp:108
 #, fuzzy, kde-format
 msgctxt "@title"
 msgid "Calendar Accounts"
 msgstr "i Khalenda"
 
-#: prefs/koprefsdialogmain.cpp:112
+#: prefs/koprefsdialogmain.cpp:117
 #, kde-format
 msgctxt "@title:tab activities settings"
 msgid "Activities"

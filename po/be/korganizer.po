@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 00:14+0000\n"
+"POT-Creation-Date: 2026-12-02 03:14+0000\n"
 "PO-Revision-Date: 2008-01-01 23:20+0200\n"
 "Last-Translator: Darafei Praliaskouski <komzpa@gmail.com>\n"
 "Language-Team: Belarusian (Official spelling) <i18n@mova.org>\n"
@@ -3970,53 +3970,53 @@ msgctxt "@label"
 msgid "Mail transport:"
 msgstr ""
 
-#: prefs/koprefsdialogmain.cpp:47
+#: prefs/koprefsdialogmain.cpp:52
 #, fuzzy, kde-format
 #| msgid "Personal"
 msgctxt "@title:tab personal settings"
 msgid "Personal"
 msgstr "Асабістыя"
 
-#: prefs/koprefsdialogmain.cpp:53
+#: prefs/koprefsdialogmain.cpp:58
 #, fuzzy, kde-format
 #| msgid "Meeting"
 msgctxt "@title:group email settings"
 msgid "Email Settings"
 msgstr "&Настаўленні"
 
-#: prefs/koprefsdialogmain.cpp:67
+#: prefs/koprefsdialogmain.cpp:72
 #, kde-format
 msgctxt "@title:group"
 msgid "Default Access Classification"
 msgstr ""
 
-#: prefs/koprefsdialogmain.cpp:77 prefs/koprefsdialogtime.cpp:237
+#: prefs/koprefsdialogmain.cpp:82 prefs/koprefsdialogtime.cpp:237
 #, fuzzy, kde-format
 msgctxt "@title:group"
 msgid "Reminders"
 msgstr "&Напамін:"
 
-#: prefs/koprefsdialogmain.cpp:87
+#: prefs/koprefsdialogmain.cpp:92
 #, fuzzy, kde-format
 msgctxt "@title:tab"
 msgid "Save"
 msgstr "Запісаць"
 
-#: prefs/koprefsdialogmain.cpp:99
+#: prefs/koprefsdialogmain.cpp:104
 #, fuzzy, kde-format
 #| msgid "Calendar"
 msgctxt "@title:tab calendar account settings"
 msgid "Calendars"
 msgstr "Каляндар"
 
-#: prefs/koprefsdialogmain.cpp:103
+#: prefs/koprefsdialogmain.cpp:108
 #, fuzzy, kde-format
 #| msgid "Calendar"
 msgctxt "@title"
 msgid "Calendar Accounts"
 msgstr "Каляндар"
 
-#: prefs/koprefsdialogmain.cpp:112
+#: prefs/koprefsdialogmain.cpp:117
 #, kde-format
 msgctxt "@title:tab activities settings"
 msgid "Activities"

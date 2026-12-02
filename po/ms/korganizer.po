@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mimos\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 00:14+0000\n"
+"POT-Creation-Date: 2026-12-02 03:14+0000\n"
 "PO-Revision-Date: 2005-11-26 19:59+0800\n"
 "Last-Translator: MIMOS <opensource@mimos.my>\n"
 "Language-Team: Malay <kedidiemas@yahoogroups.com>\n"
@@ -4007,53 +4007,53 @@ msgctxt "@label"
 msgid "Mail transport:"
 msgstr ""
 
-#: prefs/koprefsdialogmain.cpp:47
+#: prefs/koprefsdialogmain.cpp:52
 #, fuzzy, kde-format
 #| msgid "Personal"
 msgctxt "@title:tab personal settings"
 msgid "Personal"
 msgstr "Peribadi"
 
-#: prefs/koprefsdialogmain.cpp:53
+#: prefs/koprefsdialogmain.cpp:58
 #, fuzzy, kde-format
 msgctxt "@title:group email settings"
 msgid "Email Settings"
 msgstr "Mesyuarat"
 
-#: prefs/koprefsdialogmain.cpp:67
+#: prefs/koprefsdialogmain.cpp:72
 #, kde-format
 msgctxt "@title:group"
 msgid "Default Access Classification"
 msgstr ""
 
-#: prefs/koprefsdialogmain.cpp:77 prefs/koprefsdialogtime.cpp:237
+#: prefs/koprefsdialogmain.cpp:82 prefs/koprefsdialogtime.cpp:237
 #, fuzzy, kde-format
 msgctxt "@title:group"
 msgid "Reminders"
 msgstr "Pe&ringatan:"
 
-#: prefs/koprefsdialogmain.cpp:87
+#: prefs/koprefsdialogmain.cpp:92
 #, fuzzy, kde-format
 #| msgid "Travel"
 msgctxt "@title:tab"
 msgid "Save"
 msgstr "Perjalanan"
 
-#: prefs/koprefsdialogmain.cpp:99
+#: prefs/koprefsdialogmain.cpp:104
 #, fuzzy, kde-format
 #| msgid "Calendar"
 msgctxt "@title:tab calendar account settings"
 msgid "Calendars"
 msgstr "Kalendar"
 
-#: prefs/koprefsdialogmain.cpp:103
+#: prefs/koprefsdialogmain.cpp:108
 #, fuzzy, kde-format
 #| msgid "Calendar"
 msgctxt "@title"
 msgid "Calendar Accounts"
 msgstr "Kalendar"
 
-#: prefs/koprefsdialogmain.cpp:112
+#: prefs/koprefsdialogmain.cpp:117
 #, kde-format
 msgctxt "@title:tab activities settings"
 msgid "Activities"

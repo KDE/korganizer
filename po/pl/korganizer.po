@@ -1,5 +1,5 @@
 # translation of korganizer.po to
-# Version: $Revision$
+# Version: $Revision: 1755018 $
 # SPDX-FileCopyrightText: 2011-2026 Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
 # translated by Krzysztof Jasiutowicz <kpjas@priv.onet.pl>
 # Krzysztof Lichota <lichota@mimuw.edu.pl>, 2002, 2005, 2006.
@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 00:14+0000\n"
+"POT-Creation-Date: 2026-12-02 03:14+0000\n"
 "PO-Revision-Date: 2026-09-27 21:07+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -4060,49 +4060,49 @@ msgctxt "@label"
 msgid "Mail transport:"
 msgstr "Serwer pocztowy:"
 
-#: prefs/koprefsdialogmain.cpp:47
+#: prefs/koprefsdialogmain.cpp:52
 #, kde-format
 msgctxt "@title:tab personal settings"
 msgid "Personal"
 msgstr "Osobiste"
 
-#: prefs/koprefsdialogmain.cpp:53
+#: prefs/koprefsdialogmain.cpp:58
 #, kde-format
 msgctxt "@title:group email settings"
 msgid "Email Settings"
 msgstr "Ustawienia poczty"
 
-#: prefs/koprefsdialogmain.cpp:67
+#: prefs/koprefsdialogmain.cpp:72
 #, kde-format
 msgctxt "@title:group"
 msgid "Default Access Classification"
 msgstr ""
 
-#: prefs/koprefsdialogmain.cpp:77 prefs/koprefsdialogtime.cpp:237
+#: prefs/koprefsdialogmain.cpp:82 prefs/koprefsdialogtime.cpp:237
 #, kde-format
 msgctxt "@title:group"
 msgid "Reminders"
 msgstr "Przypomnienia"
 
-#: prefs/koprefsdialogmain.cpp:87
+#: prefs/koprefsdialogmain.cpp:92
 #, kde-format
 msgctxt "@title:tab"
 msgid "Save"
 msgstr "Zapisywanie"
 
-#: prefs/koprefsdialogmain.cpp:99
+#: prefs/koprefsdialogmain.cpp:104
 #, kde-format
 msgctxt "@title:tab calendar account settings"
 msgid "Calendars"
 msgstr "Kalendarze"
 
-#: prefs/koprefsdialogmain.cpp:103
+#: prefs/koprefsdialogmain.cpp:108
 #, kde-format
 msgctxt "@title"
 msgid "Calendar Accounts"
 msgstr "Konta kalendarzy"
 
-#: prefs/koprefsdialogmain.cpp:112
+#: prefs/koprefsdialogmain.cpp:117
 #, kde-format
 msgctxt "@title:tab activities settings"
 msgid "Activities"

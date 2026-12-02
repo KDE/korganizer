@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 00:14+0000\n"
+"POT-Creation-Date: 2026-12-02 03:14+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -2389,13 +2389,13 @@ msgstr "在上下文中显示"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Start the editor for this incidence"
-msgstr ""
+msgstr "为此事件启动编辑器"
 
 #: dialog/koeventviewerdialog.cpp:45
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Press the Edit button to pop-up the incidence editor dialog"
-msgstr ""
+msgstr "按下编辑按钮以弹出事件编辑器对话框"
 
 #: dialog/koeventviewerdialog.cpp:46
 #, kde-format
@@ -2403,7 +2403,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "Scroll to the appropriate calendar view so the incidence can be seen in "
 "context"
-msgstr ""
+msgstr "滚动到适当的日历视图，以便可以在上下文中看到事件"
 
 #: dialog/koeventviewerdialog.cpp:48
 #, kde-format
@@ -2413,6 +2413,8 @@ msgid ""
 "do, agenda or journal view (as appropriate) and scrolling it to show the "
 "incidence."
 msgstr ""
+"按下此按钮以在上下文中显示事件。这意味着显示待办事项、议程或日志视图（视情况"
+"而定）并滚动以显示该事件。"
 
 #: dialog/searchdialog.cpp:40
 #, kde-format
@@ -2788,32 +2790,32 @@ msgstr "显示纪念日(&A)"
 #, kde-format
 msgctxt "@title:group"
 msgid "Upcoming Events"
-msgstr ""
+msgstr "近期活动"
 
 #: kontactplugin/korganizer/apptsummarywidget.cpp:199
 #, kde-format
 msgctxt "@label"
 msgid "No upcoming events starting within the next day"
 msgid_plural "No upcoming events starting within the next %1 days"
-msgstr[0] ""
+msgstr[0] "在以后 %1 天内没有会到来的事件。"
 
 #: kontactplugin/korganizer/apptsummarywidget.cpp:250
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit Appointment…"
-msgstr ""
+msgstr "&编辑预约…"
 
 #: kontactplugin/korganizer/apptsummarywidget.cpp:253
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show Appointment…"
-msgstr ""
+msgstr "&显示预约…"
 
 #: kontactplugin/korganizer/apptsummarywidget.cpp:257
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete Appointment"
-msgstr ""
+msgstr "&删除预约…"
 
 #: kontactplugin/korganizer/journalplugin.cpp:27
 #, kde-format
@@ -2895,13 +2897,13 @@ msgstr ""
 #, kde-format
 msgctxt "@label the appointment is today"
 msgid "Today"
-msgstr ""
+msgstr "今日"
 
 #: kontactplugin/korganizer/summaryeventinfo.cpp:138
 #, kde-format
 msgctxt "@label the appointment is tomorrow"
 msgid "Tomorrow"
-msgstr ""
+msgstr "明天"
 
 #: kontactplugin/korganizer/summaryeventinfo.cpp:142
 #: kontactplugin/korganizer/todosummarywidget.cpp:195
@@ -2909,7 +2911,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label 1. weekday"
 msgid "%1"
-msgstr ""
+msgstr "%1"
 
 #: kontactplugin/korganizer/summaryeventinfo.cpp:145
 #: kontactplugin/korganizer/summaryeventinfo.cpp:153
@@ -2921,7 +2923,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label 1. weekday, 2. date"
 msgid "%1 %2"
-msgstr ""
+msgstr "%1 %2"
 
 #: kontactplugin/korganizer/summaryeventinfo.cpp:186
 #: kontactplugin/korganizer/todosummarywidget.cpp:242
@@ -2930,27 +2932,27 @@ msgstr ""
 msgctxt "@label"
 msgid "in 1 day"
 msgid_plural "in %1 days"
-msgstr[0] ""
+msgstr[0] "%1 天后"
 
 #: kontactplugin/korganizer/summaryeventinfo.cpp:199
 #, kde-format
 msgctxt "@label eg. in 1 hour 2 minutes"
 msgid "in "
-msgstr ""
+msgstr "内部 "
 
 #: kontactplugin/korganizer/summaryeventinfo.cpp:202
 #, kde-format
 msgctxt "@label use abbreviation for hour to keep the text short"
 msgid "1 hr"
 msgid_plural "%1 hrs"
-msgstr[0] ""
+msgstr[0] "%1 小时"
 
 #: kontactplugin/korganizer/summaryeventinfo.cpp:208
 #, kde-format
 msgctxt "@label use abbreviation for minute to keep the text short"
 msgid "1 min"
 msgid_plural "%1 mins"
-msgstr[0] ""
+msgstr[0] "%1 分钟"
 
 #: kontactplugin/korganizer/summaryeventinfo.cpp:227
 #, kde-format
@@ -2980,31 +2982,31 @@ msgstr[0] ""
 #, kde-format
 msgctxt "@label"
 msgid "all day"
-msgstr ""
+msgstr "整天"
 
 #: kontactplugin/korganizer/summaryeventinfo.cpp:275
 #, kde-format
 msgctxt "@info:status"
 msgid "Edit Event: \"%1\""
-msgstr ""
+msgstr "编辑事件：“%1”"
 
 #: kontactplugin/korganizer/summaryeventinfo.cpp:277
 #, kde-format
 msgctxt "@info:status"
 msgid "Show Event: \"%1\""
-msgstr ""
+msgstr "显示事件：“%1”"
 
 #: kontactplugin/korganizer/summaryeventinfo.cpp:293
 #, kde-format
 msgctxt "@label Time from - to"
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: kontactplugin/korganizer/summaryeventinfo.cpp:310
 #, kde-format
 msgctxt "@label next occurrence"
 msgid "Next: %1"
-msgstr ""
+msgstr "下一个：“%1”"
 
 #: kontactplugin/korganizer/todoplugin.cpp:38
 #, kde-format
@@ -3215,123 +3217,123 @@ msgstr "过期 (未完成而超过了安排日期) (&D)"
 #, kde-format
 msgctxt "@title:group"
 msgid "Pending To-dos"
-msgstr ""
+msgstr "待办事项"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:181
 #, kde-format
 msgctxt "@label the to-do is due today"
 msgid "Today"
-msgstr ""
+msgstr "今天"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:183
 #, kde-format
 msgctxt "@label the to-do is due tomorrow"
 msgid "Tomorrow"
-msgstr ""
+msgstr "明天"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:190
 #, kde-format
 msgctxt "@label 1. weekday, 2. time"
 msgid "%1 %2"
-msgstr ""
+msgstr "%1 %2"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:244
 #, kde-format
 msgctxt "@label"
 msgid "1 day ago"
 msgid_plural "%1 days ago"
-msgstr[0] ""
+msgstr[0] "%1 天前"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:247
 #, kde-format
 msgctxt "@label the to-do is due today"
 msgid "due any time today"
-msgstr ""
+msgstr "今天随时到期"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:251
 #, kde-format
 msgctxt "@label the to-do is due at specified time"
 msgid "is due at %1"
-msgstr ""
+msgstr "将在 %1 到期"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:255
 #, kde-format
 msgctxt "@label the to-do was due at specified time"
 msgid "was due at %1"
-msgstr ""
+msgstr "已在 %1 到期"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:304
 #, kde-format
 msgctxt "@info:status"
 msgid "Edit To-do: \"%1\""
-msgstr ""
+msgstr "编辑待办：“%1”"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:306
 #, kde-format
 msgctxt "@info:status"
 msgid "Show To-do: \"%1\""
-msgstr ""
+msgstr "显示待办事项：“%1”"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:329
 #, kde-format
 msgctxt "@label"
 msgid "No pending to-dos due within the next day"
 msgid_plural "No pending to-dos due within the next %1 days"
-msgstr[0] ""
+msgstr[0] "在以后 %1 天内没有待办事项。"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:396
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show To-do…"
-msgstr ""
+msgstr "&显示待办事项…"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:406
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Mark To-do Completed"
-msgstr ""
+msgstr "&标记待办已完成"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:432
 #, kde-format
 msgctxt "@label"
 msgid "open-ended"
-msgstr ""
+msgstr "不设期限"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:434
 #, kde-format
 msgctxt "@label the to-do is overdue"
 msgid "overdue"
-msgstr ""
+msgstr "已过期"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:436
 #, kde-format
 msgctxt "@label the to-do starts today"
 msgid "starts today"
-msgstr ""
+msgstr "今天开始"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:440
 #, kde-format
 msgctxt "@label the to-do has not been started yet"
 msgid "not-started"
-msgstr ""
+msgstr "未开始"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:442
 #, kde-format
 msgctxt "@label the to-do is completed"
 msgid "completed"
-msgstr ""
+msgstr "已完成"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:444
 #, kde-format
 msgctxt "@label the to-do is in-progress"
 msgid "in-progress "
-msgstr ""
+msgstr "正在进行 "
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:449
 #, kde-format
 msgctxt "@label Separator for status like this: overdue, completed"
 msgid ","
-msgstr ""
+msgstr ","
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, SDSummaryConfig_Base)
 #: kontactplugin/specialdates/sdsummaryconfig_base.ui:16
@@ -3534,93 +3536,93 @@ msgstr "显示纪念日(&V)"
 #, kde-format
 msgctxt "@title:group"
 msgid "Upcoming Special Dates"
-msgstr ""
+msgstr "即将到来的特殊日期"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:455
 #, kde-format
 msgctxt "@label the special day is today"
 msgid "Today"
-msgstr ""
+msgstr "今天"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:457
 #, kde-format
 msgctxt "@label the special day is tomorrow"
 msgid "Tomorrow"
-msgstr ""
+msgstr "明天"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:502
 #, kde-format
 msgctxt "@label"
 msgid "now"
-msgstr ""
+msgstr "现在"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:515
 #, kde-format
 msgctxt "@label"
 msgid "Birthday"
-msgstr ""
+msgstr "生日"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:518
 #, kde-format
 msgctxt "@label"
 msgid "Anniversary"
-msgstr ""
+msgstr "纪念日"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:521
 #, kde-format
 msgctxt "@label"
 msgid "Holiday"
-msgstr ""
+msgstr "假日"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:524
 #, kde-format
 msgctxt "@label"
 msgid "Change of Seasons"
-msgstr ""
+msgstr "季节变化"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:527
 #, kde-format
 msgctxt "@label"
 msgid "Special Occasion"
-msgstr ""
+msgstr "特殊事件"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:543
 #, kde-format
 msgctxt "@info:status"
 msgid "Mail to:\"%1\""
-msgstr ""
+msgstr "发邮件给:\"%1\""
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:569
 #, kde-format
 msgctxt "@label"
 msgid "one year"
 msgid_plural "%1 years"
-msgstr[0] ""
+msgstr[0] "%1 年"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:580
 #, kde-format
 msgctxt "@label"
 msgid "No special dates within the next 1 day"
 msgid_plural "No special dates pending within the next %1 days"
-msgstr[0] ""
+msgstr[0] "在接下来的 %1 天内没有待定的特殊日期"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:656
 #, kde-format
 msgctxt "@info/plain default subject line for a new mail message"
 msgid "New Message to %1"
-msgstr ""
+msgstr "撰写新信件给 %1"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:687
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send &Mail"
-msgstr ""
+msgstr "发送&邮件"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:688
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "View &Contact"
-msgstr ""
+msgstr "查看联系人(&C)"
 
 #: kontactplugin/specialdates/specialdates_plugin.cpp:36
 #, kde-format
@@ -3801,49 +3803,49 @@ msgctxt "@label"
 msgid "Mail transport:"
 msgstr "邮件传送："
 
-#: prefs/koprefsdialogmain.cpp:47
+#: prefs/koprefsdialogmain.cpp:52
 #, kde-format
 msgctxt "@title:tab personal settings"
 msgid "Personal"
 msgstr "个人"
 
-#: prefs/koprefsdialogmain.cpp:53
+#: prefs/koprefsdialogmain.cpp:58
 #, kde-format
 msgctxt "@title:group email settings"
 msgid "Email Settings"
 msgstr "电子邮件设置"
 
-#: prefs/koprefsdialogmain.cpp:67
+#: prefs/koprefsdialogmain.cpp:72
 #, kde-format
 msgctxt "@title:group"
 msgid "Default Access Classification"
 msgstr "默认访问分类"
 
-#: prefs/koprefsdialogmain.cpp:77 prefs/koprefsdialogtime.cpp:237
+#: prefs/koprefsdialogmain.cpp:82 prefs/koprefsdialogtime.cpp:237
 #, kde-format
 msgctxt "@title:group"
 msgid "Reminders"
 msgstr "提醒"
 
-#: prefs/koprefsdialogmain.cpp:87
+#: prefs/koprefsdialogmain.cpp:92
 #, kde-format
 msgctxt "@title:tab"
 msgid "Save"
 msgstr "保存"
 
-#: prefs/koprefsdialogmain.cpp:99
+#: prefs/koprefsdialogmain.cpp:104
 #, kde-format
 msgctxt "@title:tab calendar account settings"
 msgid "Calendars"
 msgstr "日历"
 
-#: prefs/koprefsdialogmain.cpp:103
+#: prefs/koprefsdialogmain.cpp:108
 #, kde-format
 msgctxt "@title"
 msgid "Calendar Accounts"
 msgstr "日历账户"
 
-#: prefs/koprefsdialogmain.cpp:112
+#: prefs/koprefsdialogmain.cpp:117
 #, kde-format
 msgctxt "@title:tab activities settings"
 msgid "Activities"
@@ -3872,19 +3874,19 @@ msgstr "在日程视图底部显示"
 #, kde-format
 msgctxt "@title:group"
 msgid "Agenda View Decorations"
-msgstr ""
+msgstr "议程视图装饰"
 
 #: prefs/koprefsdialogplugins.cpp:143
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Configure the %1 plugin"
-msgstr ""
+msgstr "配置 %1 插件"
 
 #: prefs/koprefsdialogplugins.cpp:144
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Press this button to configure the %1 plugin."
-msgstr ""
+msgstr "按下此按钮以配置 %1 插件。"
 
 #: prefs/koprefsdialogplugins.cpp:206
 #, kde-format
@@ -3962,6 +3964,9 @@ msgid ""
 "weekly schedule (even if you don't work). Typically, weekend days should be "
 "unchecked."
 msgstr ""
+"选中此框以将 %1 视为您常规每周时间表的一部分。任何 %1 的每日小时将显示为与常"
+"规时间表之外的时间不同的颜色。如果 %1 被包括在您的常规每周时间表中（即使您不"
+"工作），请选择此框。通常，周末的日子应不选中。"
 
 #: prefs/koprefsdialogtime.cpp:185
 #, kde-format
@@ -4009,7 +4014,7 @@ msgstr "星期日"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Highlight holidays differently from your regular schedule"
-msgstr ""
+msgstr "将假期与您的常规日程区分开来突出显示"
 
 #: prefs/koprefsdialogtime.cpp:212
 #, kde-format
@@ -4017,7 +4022,7 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Check this box to highlight holidays differently than days included with "
 "your regular schedule."
-msgstr ""
+msgstr "选中此框以便与常规日程中的日子不同地突出显示假期。"
 
 #: prefs/koprefsdialogtime.cpp:219
 #, kde-format
@@ -4120,7 +4125,7 @@ msgstr "其他选项"
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose…"
-msgstr ""
+msgstr "选择…"
 
 #: prefs/kprefsdialog.cpp:658
 #, kde-format
@@ -4182,7 +4187,7 @@ msgstr "已被添加至默认日历"
 #: settings/korganizer.kcfg:19
 #, kde-format
 msgid "Always save to the default calendar"
-msgstr ""
+msgstr "总是保存到默认日历"
 
 #. i18n: ectx: whatsthis, entry (Destination), group (Save Settings)
 #: settings/korganizer.kcfg:20
@@ -4202,7 +4207,7 @@ msgstr "询问要使用哪个日历"
 #: settings/korganizer.kcfg:24
 #, kde-format
 msgid "Always prompt for the calendar to use"
-msgstr ""
+msgstr "始终提示使用的日历"
 
 #. i18n: ectx: whatsthis, entry (Destination), group (Save Settings)
 #: settings/korganizer.kcfg:25
@@ -4211,18 +4216,19 @@ msgid ""
 "Select this option to choose the calendar to be used to record the item each "
 "time you create a new event, to-do or journal entry."
 msgstr ""
+"选择此选项以选择用于在每次创建新事件、待办事项或日记条目时记录该项目的日历。"
 
 #. i18n: ectx: label, entry (EnabledActivities), group (Activities)
 #: settings/korganizer.kcfg:33
 #, kde-format
 msgid "Enable KDE Plasma Activities"
-msgstr ""
+msgstr "启用 KDE Plasma 活动"
 
 #. i18n: ectx: tooltip, entry (EnabledActivities), group (Activities)
 #: settings/korganizer.kcfg:34
 #, kde-format
 msgid "Enable KDE Plasma Activities for Calendar accounts"
-msgstr ""
+msgstr "为日历账户启用 KDE Plasma 活动"
 
 #. i18n: ectx: whatsthis, entry (EnabledActivities), group (Activities)
 #: settings/korganizer.kcfg:35
@@ -4231,6 +4237,8 @@ msgid ""
 "Select this option to enable KDE Plasma Activities that allows setting "
 "different Calendar accounts and transports for each activity."
 msgstr ""
+"选择此选项以启用 KDE Plasma 活动，这允许为每个活动设置不同的日历账户和传输方"
+"式。"
 
 #. i18n: ectx: label, entry (WeekStartDay), group (Time &amp; Date)
 #: settings/korganizer.kcfg:42
@@ -4262,7 +4270,7 @@ msgstr "每天上班时间"
 #: settings/korganizer.kcfg:49
 #, kde-format
 msgid "Set the time you typically start your day"
-msgstr ""
+msgstr "设置你通常开始一天的时间"
 
 #. i18n: ectx: whatsthis, entry (WorkingHoursStart), group (Time &amp; Date)
 #: settings/korganizer.kcfg:50
@@ -4270,7 +4278,7 @@ msgstr ""
 msgid ""
 "Enter the start time for your daily schedule here. Your daily schedule hours "
 "will be marked with a separate color."
-msgstr ""
+msgstr "在此输入您每日计划的开始时间。您的每日计划时间将用不同的颜色标记。"
 
 #. i18n: ectx: label, entry (WorkingHoursEnd), group (Time &amp; Date)
 #: settings/korganizer.kcfg:54
