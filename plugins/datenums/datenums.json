@@ -57,7 +57,8 @@
         "Name[sl]": "Številke datuma",
         "Name[sv]": "Datumnummer",
         "Name[tr]": "Tarih Numaraları",
-        "Name[uk]": "Номери дат"
+        "Name[uk]": "Номери дат",
+        "Name[zh_CN]": "日期编号"
     },
     "X-KDE-KOrganizer-HasSettings": true,
     "X-KDE-PluginInterfaceVersion": 2
