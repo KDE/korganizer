@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 03:14+0000\n"
+"POT-Creation-Date: 2026-12-03 03:07+0000\n"
 "PO-Revision-Date: 2026-08-31 19:44+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -328,7 +328,7 @@ msgctxt "@info:credit"
 msgid "Fester Zigterman"
 msgstr "Fester Zigterman"
 
-#: actionmanager.cpp:135
+#: actionmanager.cpp:136
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -337,31 +337,31 @@ msgstr ""
 "Det här döljer menyraden fullständigt. Du kan visa den igen genom att skriva "
 "%1."
 
-#: actionmanager.cpp:138
+#: actionmanager.cpp:139
 #, kde-format
 msgctxt "@title:window"
 msgid "Hide menu bar"
 msgstr "Dölj menyrad"
 
-#: actionmanager.cpp:252
+#: actionmanager.cpp:256
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Import &Calendar…"
 msgstr "Importera &kalender…"
 
-#: actionmanager.cpp:253
+#: actionmanager.cpp:257
 #, kde-format
 msgctxt "@info:status"
 msgid "Import a calendar"
 msgstr "Importera en kalender"
 
-#: actionmanager.cpp:254
+#: actionmanager.cpp:258
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Import an iCalendar or vCalendar file"
 msgstr "Importera en iCalendar- eller vCalendar-fil"
 
-#: actionmanager.cpp:256
+#: actionmanager.cpp:260
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -371,50 +371,50 @@ msgstr ""
 "Välj menyalternativet om du vill importera innehållet av en iCalendar- eller "
 "vCalendar-fil till din nuvarande kalendersamling."
 
-#: actionmanager.cpp:264
+#: actionmanager.cpp:268
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Export as &iCalendar…"
 msgstr "Exportera som &iCalendar…"
 
-#: actionmanager.cpp:265
+#: actionmanager.cpp:269
 #, kde-format
 msgctxt "@info:status"
 msgid "Export calendar to file"
 msgstr "Exporterar kalender till fil"
 
-#: actionmanager.cpp:266
+#: actionmanager.cpp:270
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Export your calendar to an iCalendar file"
 msgstr "Exportera kalendern till en iCalendar-fil"
 
-#: actionmanager.cpp:267
+#: actionmanager.cpp:271
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Allows you to export your entire calendar collection to one iCalendar file."
 msgstr "Låter dig exportera hela kalendersamlingen till en iCalendar-fil."
 
-#: actionmanager.cpp:273
+#: actionmanager.cpp:277
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Archive O&ld Incidences…"
 msgstr "Arkivera &gamla förekomster…"
 
-#: actionmanager.cpp:274
+#: actionmanager.cpp:278
 #, kde-format
 msgctxt "@info:status"
 msgid "Archive events and to-dos to a file"
 msgstr "Arkivera händelser och uppgifter i en fil"
 
-#: actionmanager.cpp:275
+#: actionmanager.cpp:279
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Archive old events and to-dos to an iCalendar file"
 msgstr "Arkivera gamla händelser och uppgifter i en iCalendar-fil"
 
-#: actionmanager.cpp:277
+#: actionmanager.cpp:281
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -426,25 +426,25 @@ msgstr ""
 "uppgifter som kan arkiveras i en iCalendar-fil. De tas bort från den "
 "befintliga kalendersamlingen."
 
-#: actionmanager.cpp:285
+#: actionmanager.cpp:289
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Pur&ge Completed To-dos"
 msgstr "Rensa färdi&ga uppgifter"
 
-#: actionmanager.cpp:286
+#: actionmanager.cpp:290
 #, kde-format
 msgctxt "@info:status"
 msgid "Purge completed to-dos"
 msgstr "Rensa färdiga uppgifter"
 
-#: actionmanager.cpp:287
+#: actionmanager.cpp:291
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove completed to-dos from your calendar"
 msgstr "Ta bort alla färdiga uppgifter från kalendern"
 
-#: actionmanager.cpp:289
+#: actionmanager.cpp:293
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -454,32 +454,32 @@ msgstr ""
 "Låter dig ta bort alla färdiga uppgifter från kalendersamlingen. Åtgärden "
 "går inte att ångra."
 
-#: actionmanager.cpp:326 actionmanager.cpp:625 actionmanager.cpp:1333
-#: actionmanager.cpp:1371
+#: actionmanager.cpp:330 actionmanager.cpp:629 actionmanager.cpp:1337
+#: actionmanager.cpp:1375
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete"
 msgstr "&Ta bort"
 
-#: actionmanager.cpp:343
+#: actionmanager.cpp:347
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "What's &Next"
 msgstr "&Vad står på tur"
 
-#: actionmanager.cpp:344
+#: actionmanager.cpp:348
 #, kde-format
 msgctxt "@info:status"
 msgid "What's Next View"
 msgstr "Vyn Vad står på tur"
 
-#: actionmanager.cpp:345
+#: actionmanager.cpp:349
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the What's Next View"
 msgstr "Byt till vyn Vad står på tur"
 
-#: actionmanager.cpp:347
+#: actionmanager.cpp:351
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -493,25 +493,25 @@ msgstr ""
 "uppgifter visas, men bara händelser för dagar markerade i sidoradens "
 "datumnavigering."
 
-#: actionmanager.cpp:355
+#: actionmanager.cpp:359
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Month"
 msgstr "&Månad"
 
-#: actionmanager.cpp:356
+#: actionmanager.cpp:360
 #, kde-format
 msgctxt "@info:status"
 msgid "Month View"
 msgstr "Månadsvy"
 
-#: actionmanager.cpp:357
+#: actionmanager.cpp:361
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Month View"
 msgstr "Byt till månadsvyn"
 
-#: actionmanager.cpp:359
+#: actionmanager.cpp:363
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -521,25 +521,25 @@ msgstr ""
 "Byter till månadsvyn, som visar alla händelser och uppgifter att göra med en "
 "bekant månadslayout av kalendern."
 
-#: actionmanager.cpp:365
+#: actionmanager.cpp:369
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Agenda"
 msgstr "&Agenda"
 
-#: actionmanager.cpp:368
+#: actionmanager.cpp:372
 #, kde-format
 msgctxt "@info:status"
 msgid "Agenda View"
 msgstr "Agendavy"
 
-#: actionmanager.cpp:369
+#: actionmanager.cpp:373
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Agenda View"
 msgstr "Byt till agendavyn"
 
-#: actionmanager.cpp:371
+#: actionmanager.cpp:375
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -551,25 +551,25 @@ msgstr ""
 "eller flera dagar, kronologiskt sorterade. Du kan också se varje händelses "
 "längd i dagens tidtabell."
 
-#: actionmanager.cpp:378
+#: actionmanager.cpp:382
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Event List"
 msgstr "Händ&elselista"
 
-#: actionmanager.cpp:379
+#: actionmanager.cpp:383
 #, kde-format
 msgctxt "@info:status"
 msgid "List View"
 msgstr "Listvy"
 
-#: actionmanager.cpp:380
+#: actionmanager.cpp:384
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the List View"
 msgstr "Byt till listvyn"
 
-#: actionmanager.cpp:382
+#: actionmanager.cpp:386
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -580,25 +580,25 @@ msgstr ""
 "journalanteckningar för datumen som markerades i datumnavigeringen som en "
 "lista."
 
-#: actionmanager.cpp:388
+#: actionmanager.cpp:392
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&To-do List"
 msgstr "&Uppgiftslista"
 
-#: actionmanager.cpp:389
+#: actionmanager.cpp:393
 #, kde-format
 msgctxt "@info:status"
 msgid "To-do List View"
 msgstr "Uppgiftslista"
 
-#: actionmanager.cpp:390
+#: actionmanager.cpp:394
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the To-do List View"
 msgstr "Byt till uppgiftslistan"
 
-#: actionmanager.cpp:392
+#: actionmanager.cpp:396
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -608,25 +608,25 @@ msgstr ""
 "Byter till uppgiftslistan, som tillhandahåller en plats där du kan hålla "
 "reda på uppgifter som måste utföras."
 
-#: actionmanager.cpp:398
+#: actionmanager.cpp:402
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Journal"
 msgstr "&Journalanteckning"
 
-#: actionmanager.cpp:399
+#: actionmanager.cpp:403
 #, kde-format
 msgctxt "@info:status"
 msgid "Journal View"
 msgstr "Journalvy"
 
-#: actionmanager.cpp:400
+#: actionmanager.cpp:404
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Journal View"
 msgstr "Byt till journalvyn"
 
-#: actionmanager.cpp:402
+#: actionmanager.cpp:406
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -636,25 +636,25 @@ msgstr ""
 "Byter till journalvyn, som tillhandahåller en plats där du kan skriva in "
 "funderingar, tilldragelser eller erfarenheter."
 
-#: actionmanager.cpp:408
+#: actionmanager.cpp:412
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Time&line"
 msgstr "Tidsfö&ljd"
 
-#: actionmanager.cpp:409
+#: actionmanager.cpp:413
 #, kde-format
 msgctxt "@info:status"
 msgid "Timeline View"
 msgstr "Tidsföljdsvy"
 
-#: actionmanager.cpp:410
+#: actionmanager.cpp:414
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Timeline View"
 msgstr "Byt till tidsföljdsvyn"
 
-#: actionmanager.cpp:412
+#: actionmanager.cpp:416
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -664,25 +664,25 @@ msgstr ""
 "Byter till tidsföljdsvyn, som visar alla händelser för det valda "
 "tidsintervallet med en GANTT-vy. Varje kalender visas på en separat rad."
 
-#: actionmanager.cpp:421
+#: actionmanager.cpp:425
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Refresh"
 msgstr "Uppdate&ra"
 
-#: actionmanager.cpp:422
+#: actionmanager.cpp:426
 #, kde-format
 msgctxt "@info:status"
 msgid "Refresh"
 msgstr "Uppdatera"
 
-#: actionmanager.cpp:423
+#: actionmanager.cpp:427
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Refresh the display"
 msgstr "Uppdatera skärmen"
 
-#: actionmanager.cpp:425
+#: actionmanager.cpp:429
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -692,25 +692,25 @@ msgstr ""
 "Åtgärden uppdaterar och ritar om den aktuella kalendervyn. Den synkroniserar "
 "eller uppdaterar inga kalenderkataloger."
 
-#: actionmanager.cpp:434
+#: actionmanager.cpp:438
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "F&ilter"
 msgstr "F&iltrera"
 
-#: actionmanager.cpp:435
+#: actionmanager.cpp:439
 #, kde-format
 msgctxt "@info:status"
 msgid "Filter incidences"
 msgstr "Filtrera förekomster"
 
-#: actionmanager.cpp:436
+#: actionmanager.cpp:440
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Filter incidences from the calendar"
 msgstr "Filtrera förekomster från kalendern"
 
-#: actionmanager.cpp:438
+#: actionmanager.cpp:442
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -720,85 +720,85 @@ msgstr ""
 "Applicerar användardefinierade vyfilter på kalendersamlingen. Filter måste "
 "först skapas. Se alternativet \"Hantera vyfilter\" i inställningsmenyn."
 
-#: actionmanager.cpp:450
+#: actionmanager.cpp:454
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "In Horizontally"
 msgstr "In horisontellt"
 
-#: actionmanager.cpp:455
+#: actionmanager.cpp:459
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Out Horizontally"
 msgstr "Ut horisontellt"
 
-#: actionmanager.cpp:460
+#: actionmanager.cpp:464
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "In Vertically"
 msgstr "In vertikalt"
 
-#: actionmanager.cpp:465
+#: actionmanager.cpp:469
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Out Vertically"
 msgstr "Ut vertikalt"
 
-#: actionmanager.cpp:474
+#: actionmanager.cpp:478
 #, kde-format
 msgctxt "@action:inmenu Jump to today"
 msgid "To &Today"
 msgstr "&Till i dag"
 
-#: actionmanager.cpp:475
+#: actionmanager.cpp:479
 #, kde-format
 msgctxt "@action:button"
 msgid "Today"
 msgstr "I dag"
 
-#: actionmanager.cpp:476
+#: actionmanager.cpp:480
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll to Today"
 msgstr "Gå till i dag"
 
-#: actionmanager.cpp:477 widgets/navigatorbar.cpp:38
+#: actionmanager.cpp:481 widgets/navigatorbar.cpp:38
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view to today"
 msgstr "Gå till i dag i vyn"
 
-#: actionmanager.cpp:478
+#: actionmanager.cpp:482
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Scrolls the current view to today's date."
 msgstr "Går till dagens datum i aktuell vy."
 
-#: actionmanager.cpp:484
+#: actionmanager.cpp:488
 #, kde-format
 msgctxt "@action:inmenu scroll backward"
 msgid "&Backward"
 msgstr "&Bakåt"
 
-#: actionmanager.cpp:486
+#: actionmanager.cpp:490
 #, kde-format
 msgctxt "@action:button scroll backward"
 msgid "Back"
 msgstr "Bakåt"
 
-#: actionmanager.cpp:487
+#: actionmanager.cpp:491
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll Backward"
 msgstr "Gå bakåt"
 
-#: actionmanager.cpp:488
+#: actionmanager.cpp:492
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view backward"
 msgstr "Gå bakåt i vyn"
 
-#: actionmanager.cpp:490
+#: actionmanager.cpp:494
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -807,31 +807,31 @@ msgid ""
 msgstr ""
 "Gå bakåt en dag, vecka, månad eller år, beroende på nuvarande kalendervy."
 
-#: actionmanager.cpp:497
+#: actionmanager.cpp:501
 #, kde-format
 msgctxt "@action:inmenu scroll forward"
 msgid "&Forward"
 msgstr "&Framåt"
 
-#: actionmanager.cpp:499
+#: actionmanager.cpp:503
 #, kde-format
 msgctxt "@action:button scroll forward"
 msgid "Forward"
 msgstr "Framåt"
 
-#: actionmanager.cpp:500
+#: actionmanager.cpp:504
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll Forward"
 msgstr "Gå framåt"
 
-#: actionmanager.cpp:501
+#: actionmanager.cpp:505
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view forward"
 msgstr "Gå framåt i vyn"
 
-#: actionmanager.cpp:503
+#: actionmanager.cpp:507
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -840,55 +840,55 @@ msgid ""
 msgstr ""
 "Gå framåt en dag, vecka, månad eller år, beroende på nuvarande kalendervy."
 
-#: actionmanager.cpp:509
+#: actionmanager.cpp:513
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Day"
 msgstr "&Dag"
 
-#: actionmanager.cpp:510
+#: actionmanager.cpp:514
 #, kde-format
 msgctxt "@action:inmenu agenda view show 1 day at a time"
 msgid "Day"
 msgstr "Dag"
 
-#: actionmanager.cpp:511
+#: actionmanager.cpp:515
 #, kde-format
 msgctxt "@info:status"
 msgid "View 1 day at a time"
 msgstr "Visa 1 dag i taget"
 
-#: actionmanager.cpp:512
+#: actionmanager.cpp:516
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show 1 day at a time in Agenda View"
 msgstr "Visa 1 dag i taget i agendavyn"
 
-#: actionmanager.cpp:513
+#: actionmanager.cpp:517
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show only 1 day at a time in Agenda View."
 msgstr "Välj alternativet för att bara visa 1 dag i taget i agendavyn."
 
-#: actionmanager.cpp:520
+#: actionmanager.cpp:524
 #, kde-format
 msgctxt "@action:inmenu agenda view show a few days at a time"
 msgid "&Next Days"
 msgstr "&Närmaste dagar"
 
-#: actionmanager.cpp:521
+#: actionmanager.cpp:525
 #, kde-format
 msgctxt "@info:status"
 msgid "View a few days at a time"
 msgstr "Visa närmaste dagarna"
 
-#: actionmanager.cpp:522
+#: actionmanager.cpp:526
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the next few days at a time in Agenda View"
 msgstr "Visa närmaste dagarna i agendavyn"
 
-#: actionmanager.cpp:525
+#: actionmanager.cpp:529
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -902,13 +902,13 @@ msgstr ""
 "inställningssidan <interface>Vyer->Allmänt</interface> för att justera "
 "antalet dagar som visas."
 
-#: actionmanager.cpp:532
+#: actionmanager.cpp:536
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "W&eek Schedule"
 msgstr "V&eckoschema"
 
-#: actionmanager.cpp:533
+#: actionmanager.cpp:537
 #, kde-format
 msgctxt ""
 "@action:inmenu agenda view show the weekly schedule days only (eg. no "
@@ -916,7 +916,7 @@ msgctxt ""
 msgid "Week Schedule"
 msgstr "Veckoschema"
 
-#: actionmanager.cpp:534
+#: actionmanager.cpp:538
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -924,7 +924,7 @@ msgid ""
 msgstr ""
 "Visa en vecka i taget och visar endast dagar som ingår i ditt veckoschema"
 
-#: actionmanager.cpp:536
+#: actionmanager.cpp:540
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -934,7 +934,7 @@ msgstr ""
 "Visa en vecka i taget i agendavyn, exklusive dagar som inte ingår i ditt "
 "veckoschema (dvs. helger är uteslutna)"
 
-#: actionmanager.cpp:539
+#: actionmanager.cpp:543
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -950,55 +950,55 @@ msgstr ""
 "och datum->Lokal</interface>.<para>Vanligtvis är den här vyn avsedd för att "
 "visa veckan utan helgdagar.</para>"
 
-#: actionmanager.cpp:548
+#: actionmanager.cpp:552
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Week"
 msgstr "&Vecka"
 
-#: actionmanager.cpp:549
+#: actionmanager.cpp:553
 #, kde-format
 msgctxt "@action:inmenu agenda view show a week at a time"
 msgid "Week"
 msgstr "Vecka"
 
-#: actionmanager.cpp:550
+#: actionmanager.cpp:554
 #, kde-format
 msgctxt "@info:status"
 msgid "View a week at a time"
 msgstr "Visa en vecka i taget"
 
-#: actionmanager.cpp:551
+#: actionmanager.cpp:555
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show 1 week at a time in Agenda View"
 msgstr "Visa 1 vecka i taget i agendavyn"
 
-#: actionmanager.cpp:552
+#: actionmanager.cpp:556
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show a week at a time in Agenda View."
 msgstr "Välj alternativet för att visa en vecka i taget i agendavyn."
 
-#: actionmanager.cpp:559
+#: actionmanager.cpp:563
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New E&vent…"
 msgstr "Ny &händelse…"
 
-#: actionmanager.cpp:560
+#: actionmanager.cpp:564
 #, kde-format
 msgctxt "@info:status"
 msgid "Create a new Event"
 msgstr "Skapa en ny händelse"
 
-#: actionmanager.cpp:561
+#: actionmanager.cpp:565
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new Event"
 msgstr "Skapa en ny händelse"
 
-#: actionmanager.cpp:563
+#: actionmanager.cpp:567
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1008,25 +1008,25 @@ msgstr ""
 "Visar en dialogruta som låter dig skapa en ny händelse med påminnelser, "
 "deltagare, upprepning med mera."
 
-#: actionmanager.cpp:569
+#: actionmanager.cpp:573
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New &To-do…"
 msgstr "Ny &uppgift…"
 
-#: actionmanager.cpp:570
+#: actionmanager.cpp:574
 #, kde-format
 msgctxt "@info:status"
 msgid "Create a new To-do"
 msgstr "Skapa en ny uppgift"
 
-#: actionmanager.cpp:571
+#: actionmanager.cpp:575
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new To-do"
 msgstr "Skapa en ny uppgift"
 
-#: actionmanager.cpp:573
+#: actionmanager.cpp:577
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1036,91 +1036,91 @@ msgstr ""
 "Visar en dialogruta som låter dig skapa en ny uppgift med påminnelser, "
 "deltagare, upprepning med mera."
 
-#: actionmanager.cpp:580
+#: actionmanager.cpp:584
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New Su&b-to-do…"
 msgstr "Ny &deluppgift…"
 
-#: actionmanager.cpp:588
+#: actionmanager.cpp:592
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New &Journal…"
 msgstr "Ny &journalanteckning…"
 
-#: actionmanager.cpp:589
+#: actionmanager.cpp:593
 #, kde-format
 msgctxt "@info:status"
 msgid "Create a new Journal"
 msgstr "Skapa en ny journalanteckning"
 
-#: actionmanager.cpp:590
+#: actionmanager.cpp:594
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new Journal"
 msgstr "Skapa en ny journalanteckning"
 
-#: actionmanager.cpp:591
+#: actionmanager.cpp:595
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Starts a dialog that allows you to create a new Journal entry."
 msgstr "En dialogrutan visas där du kan skapa en ny journalanteckning."
 
-#: actionmanager.cpp:596
+#: actionmanager.cpp:600
 #, kde-format
 msgctxt "@action:inmenu Jump to date"
 msgid "&Pick a Date"
 msgstr "&Välj ett datum"
 
-#: actionmanager.cpp:597
+#: actionmanager.cpp:601
 #, kde-format
 msgctxt "@action:button"
 msgid "Date"
 msgstr "Datum"
 
-#: actionmanager.cpp:598
+#: actionmanager.cpp:602
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll the view to user selected dates"
 msgstr "Rulla vyn till användarmarkerade datum"
 
-#: actionmanager.cpp:599
+#: actionmanager.cpp:603
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view to user selected dates"
 msgstr "Rulla vyn till användarmarkerade datum"
 
-#: actionmanager.cpp:600
+#: actionmanager.cpp:604
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Opens a date selection dialog for quickly navigating the view."
 msgstr "Visar en fildialogruta för att snabbt navigera i vyn."
 
-#: actionmanager.cpp:605
+#: actionmanager.cpp:609
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure View…"
 msgstr "Anpassa vy…"
 
-#: actionmanager.cpp:606
+#: actionmanager.cpp:610
 #, kde-format
 msgctxt "@action:button"
 msgid "Configure"
 msgstr "Anpassa"
 
-#: actionmanager.cpp:607
+#: actionmanager.cpp:611
 #, kde-format
 msgctxt "@info:status"
 msgid "Configure the multi-calendar view"
 msgstr "Anpassa vy med flera kalendrar"
 
-#: actionmanager.cpp:608
+#: actionmanager.cpp:612
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Configure the multi-calendar view"
 msgstr "Anpassa vy med flera kalendrar"
 
-#: actionmanager.cpp:610
+#: actionmanager.cpp:614
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1132,21 +1132,21 @@ msgstr ""
 "anpassa vyn. För närvarande stöds endast vyn med flera kalendrar. Se "
 "alternativen för flera kalendrar i inställningarna Vyer->Agendavy."
 
-#: actionmanager.cpp:617 actionmanager.cpp:1327 actionmanager.cpp:1369
+#: actionmanager.cpp:621 actionmanager.cpp:1331 actionmanager.cpp:1373
 #: koeventpopupmenu.cpp:39
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show"
 msgstr "Vi&sa"
 
-#: actionmanager.cpp:621 actionmanager.cpp:1330 actionmanager.cpp:1370
+#: actionmanager.cpp:625 actionmanager.cpp:1334 actionmanager.cpp:1374
 #: koeventpopupmenu.cpp:41
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit…"
 msgstr "&Redigera…"
 
-#: actionmanager.cpp:630
+#: actionmanager.cpp:634
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Make Sub-to-do Independent"
@@ -1156,121 +1156,121 @@ msgstr "&Gör deluppgift oberoende"
 #. mCalendarView, SLOT(toggleAlarm()),
 #. mACollection, "activate_alarm" );
 #. ************************* SCHEDULE MENU *******************************
-#: actionmanager.cpp:642
+#: actionmanager.cpp:646
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Publish Item Information…"
 msgstr "&Publicera information om objekt…"
 
-#: actionmanager.cpp:649
+#: actionmanager.cpp:653
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send &Invitation to Attendees"
 msgstr "Skicka &inbjudan till deltagare"
 
-#: actionmanager.cpp:657
+#: actionmanager.cpp:661
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Re&quest Update"
 msgstr "&Begär uppdatering"
 
-#: actionmanager.cpp:665
+#: actionmanager.cpp:669
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send &Cancellation to Attendees"
 msgstr "Skicka åter&bud till deltagare"
 
-#: actionmanager.cpp:673
+#: actionmanager.cpp:677
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send Status &Update"
 msgstr "Skicka status&uppdatering"
 
-#: actionmanager.cpp:681
+#: actionmanager.cpp:685
 #, kde-format
 msgctxt "@action:inmenu counter proposal"
 msgid "Request Chan&ge"
 msgstr "Be&gär ändring"
 
-#: actionmanager.cpp:689
+#: actionmanager.cpp:693
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Mail Free Busy Information…"
 msgstr "&E-posta information om ledig-upptagen…"
 
-#: actionmanager.cpp:694
+#: actionmanager.cpp:698
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Send as iCalendar…"
 msgstr "&Skicka som iCalendar…"
 
-#: actionmanager.cpp:701
+#: actionmanager.cpp:705
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Upload Free Busy Information"
 msgstr "&Ladda upp information om ledig-upptagen"
 
-#: actionmanager.cpp:707
+#: actionmanager.cpp:711
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Address Book"
 msgstr "&Adressbok"
 
-#: actionmanager.cpp:715
+#: actionmanager.cpp:719
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Date Navigator"
 msgstr "Visa datumnavigering"
 
-#: actionmanager.cpp:719
+#: actionmanager.cpp:723
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show To-do List"
 msgstr "Visa uppgiftslista"
 
-#: actionmanager.cpp:723
+#: actionmanager.cpp:727
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Item Viewer"
 msgstr "Visa objektvy"
 
-#: actionmanager.cpp:739
+#: actionmanager.cpp:743
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Calendar Manager"
 msgstr "Visa kalenderhantering"
 
-#: actionmanager.cpp:753
+#: actionmanager.cpp:757
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure &Date && Time…"
 msgstr "Anpassa &datum och tid…"
 
-#: actionmanager.cpp:757
+#: actionmanager.cpp:761
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage View &Filters…"
 msgstr "Hantera vy&filter…"
 
-#: actionmanager.cpp:761
+#: actionmanager.cpp:765
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage T&ags…"
 msgstr "H&antera etiketter…"
 
-#: actionmanager.cpp:768
+#: actionmanager.cpp:772
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "What's new"
 msgstr "Vad är nytt"
 
-#: actionmanager.cpp:773
+#: actionmanager.cpp:777
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Configure KOrganizer…"
 msgstr "Anpassa &Korganizer…"
 
-#: actionmanager.cpp:853
+#: actionmanager.cpp:857
 #, kde-format
 msgctxt "@info"
 msgid "1 incidence was imported successfully."
@@ -1278,67 +1278,67 @@ msgid_plural "%1 incidences were imported successfully."
 msgstr[0] "1 förekomst importerades med lyckat resultat."
 msgstr[1] "%1 förekomster importerades med lyckat resultat."
 
-#: actionmanager.cpp:856
+#: actionmanager.cpp:860
 #, kde-kuit-format
 msgctxt "@info"
 msgid "There was an error while merging the calendar: <message>%1</message>"
 msgstr "Ett fel uppstod vid sammanfogning av kalendern: <message>%1</message>"
 
-#: actionmanager.cpp:868
+#: actionmanager.cpp:872
 #, kde-format
 msgctxt "@info"
 msgid "New calendar added successfully"
 msgstr "Ny kalender tillagd med lyckat resultat"
 
-#: actionmanager.cpp:870
+#: actionmanager.cpp:874
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Could not add a calendar. Error: <message>%1</message>"
 msgstr "Kunde inte lägga till en kalender. Fel: <message>%1</message>"
 
-#: actionmanager.cpp:936
+#: actionmanager.cpp:940
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Calendar File to Open"
 msgstr "Välj kalenderfil att öppna"
 
-#: actionmanager.cpp:972
+#: actionmanager.cpp:976
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Calendar File to Import"
 msgstr "Välj kalenderfil att importera"
 
-#: actionmanager.cpp:1004
+#: actionmanager.cpp:1008
 #, kde-kuit-format
 msgctxt "@info"
 msgid "An error occurred: <message>%1 (url: %2)</message>"
 msgstr "Ett fel uppstod: <message>%1 (webbadress: %2)</message>"
 
-#: actionmanager.cpp:1023
+#: actionmanager.cpp:1027
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot upload calendar to <filename>%1</filename>"
 msgstr "Kan inte ladda upp kalender till <filename>%1</filename>"
 
-#: actionmanager.cpp:1029
+#: actionmanager.cpp:1033
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Saved calendar <filename>%1</filename>"
 msgstr "Sparade kalender <filename>%1</filename>"
 
-#: actionmanager.cpp:1072
+#: actionmanager.cpp:1076
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Unable to save calendar to the file <filename>%1</filename>"
 msgstr "Kan inte spara kalender i filen <filename>%1</filename>."
 
-#: actionmanager.cpp:1073
+#: actionmanager.cpp:1077
 #, kde-format
 msgctxt "@title:window"
 msgid "Error"
 msgstr "Fel"
 
-#: actionmanager.cpp:1099
+#: actionmanager.cpp:1103
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Next Day"
@@ -1346,121 +1346,121 @@ msgid_plural "&Next %1 Days"
 msgstr[0] "&Följande dag"
 msgstr[1] "&Följande %1 dagar"
 
-#: actionmanager.cpp:1114
+#: actionmanager.cpp:1118
 #, kde-format
 msgctxt "@info"
 msgid "Could not start control module for date and time format."
 msgstr "Kunde inte starta inställningsmodulen för datum- och tidsformat."
 
-#: actionmanager.cpp:1289
+#: actionmanager.cpp:1293
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show Event"
 msgstr "Vi&sa händelse"
 
-#: actionmanager.cpp:1292
+#: actionmanager.cpp:1296
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit Event…"
 msgstr "R&edigera händelse…"
 
-#: actionmanager.cpp:1295
+#: actionmanager.cpp:1299
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete Event"
 msgstr "Ta &bort händelse"
 
-#: actionmanager.cpp:1303
+#: actionmanager.cpp:1307
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show To-do"
 msgstr "Vi&sa uppgift"
 
-#: actionmanager.cpp:1306 kontactplugin/korganizer/todosummarywidget.cpp:393
+#: actionmanager.cpp:1310 kontactplugin/korganizer/todosummarywidget.cpp:393
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit To-do…"
 msgstr "R&edigera uppgift…"
 
-#: actionmanager.cpp:1309 kontactplugin/korganizer/todosummarywidget.cpp:400
+#: actionmanager.cpp:1313 kontactplugin/korganizer/todosummarywidget.cpp:400
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete To-do"
 msgstr "Ta &bort uppgift"
 
-#: actionmanager.cpp:1452 actionmanager.cpp:1556
+#: actionmanager.cpp:1456 actionmanager.cpp:1560
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Attach as &link"
 msgstr "Bilägg som &länk"
 
-#: actionmanager.cpp:1453 actionmanager.cpp:1557
+#: actionmanager.cpp:1457 actionmanager.cpp:1561
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Attach &inline"
 msgstr "Bilägg på &plats"
 
-#: actionmanager.cpp:1454
+#: actionmanager.cpp:1458
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Attach inline &without attachments"
 msgstr "Bilägg på plats &utan bilagor"
 
-#: actionmanager.cpp:1456 actionmanager.cpp:1559
+#: actionmanager.cpp:1460 actionmanager.cpp:1563
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "C&ancel"
 msgstr "&Avbryt"
 
-#: actionmanager.cpp:1494
+#: actionmanager.cpp:1498
 #, kde-format
 msgctxt "@info"
 msgid "Removing attachments from an email might invalidate its signature."
 msgstr "Att ta bort en bilaga från ett brev kan göra dess signatur ogiltig."
 
-#: actionmanager.cpp:1495
+#: actionmanager.cpp:1499
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove Attachments"
 msgstr "Ta bort bilagor"
 
-#: actionmanager.cpp:1644
+#: actionmanager.cpp:1648
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Undo: %1"
 msgstr "Ångra: %1"
 
-#: actionmanager.cpp:1647
+#: actionmanager.cpp:1651
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Undo"
 msgstr "Ångra"
 
-#: actionmanager.cpp:1657
+#: actionmanager.cpp:1661
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Redo: %1"
 msgstr "Gör om: %1"
 
-#: actionmanager.cpp:1660
+#: actionmanager.cpp:1664
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Redo"
 msgstr "Gör om"
 
-#: actionmanager.cpp:1663
+#: actionmanager.cpp:1667
 #, kde-format
 msgctxt "@action:button"
 msgid "Undo"
 msgstr "Ångra"
 
-#: actionmanager.cpp:1674
+#: actionmanager.cpp:1678
 #, kde-kuit-format
 msgctxt "@info"
 msgid "URL <filename>%1</filename> is invalid."
 msgstr "Webbadress <filename>%1</filename> är ogiltig."
 
-#: actionmanager.cpp:1679
+#: actionmanager.cpp:1683
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1475,19 +1475,19 @@ msgstr ""
 "får du möjlighet att välja målkalendern.</para><para>Om du väljer att lägga "
 "till, skapas automatiskt en ny kalender åt dig.</para>"
 
-#: actionmanager.cpp:1687
+#: actionmanager.cpp:1691
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Calendar"
 msgstr "Importera kalender"
 
-#: actionmanager.cpp:1688
+#: actionmanager.cpp:1692
 #, kde-format
 msgctxt "@action:button"
 msgid "Merge into existing calendar"
 msgstr "Sammanfoga med befintlig kalender"
 
-#: actionmanager.cpp:1689
+#: actionmanager.cpp:1693
 #, kde-format
 msgctxt "@action:button"
 msgid "Add as new calendar"

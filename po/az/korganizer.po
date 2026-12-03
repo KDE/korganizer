@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 03:14+0000\n"
+"POT-Creation-Date: 2026-12-03 03:07+0000\n"
 "PO-Revision-Date: 2023-05-29 22:20+0400\n"
 "Last-Translator: Kheyyam <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -376,7 +376,7 @@ msgctxt "@info:credit"
 msgid "Fester Zigterman"
 msgstr "Fester Zigterman"
 
-#: actionmanager.cpp:135
+#: actionmanager.cpp:136
 #, fuzzy, kde-format
 #| msgid ""
 #| "<qt>This will hide the menu bar completely. You can show it again by "
@@ -388,14 +388,14 @@ msgstr ""
 "<qt>Bu, menyu çubuğunu tamamilə gizlədəcək. %1 yazmaqla onu yenidən göstərə "
 "bilərsiniz.</qt>"
 
-#: actionmanager.cpp:138
+#: actionmanager.cpp:139
 #, fuzzy, kde-format
 #| msgid "Hide menu bar"
 msgctxt "@title:window"
 msgid "Hide menu bar"
 msgstr "Menyu panelini gizlədin"
 
-#: actionmanager.cpp:252
+#: actionmanager.cpp:256
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Import Calendar"
@@ -403,19 +403,19 @@ msgctxt "@action:inmenu"
 msgid "Import &Calendar…"
 msgstr "Təqvim idxaı edin"
 
-#: actionmanager.cpp:253
+#: actionmanager.cpp:257
 #, kde-format
 msgctxt "@info:status"
 msgid "Import a calendar"
 msgstr "Bir təqvim daxil edin"
 
-#: actionmanager.cpp:254
+#: actionmanager.cpp:258
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Import an iCalendar or vCalendar file"
 msgstr "Bir iCalendar və ya vCalendar faylı daxil edin"
 
-#: actionmanager.cpp:256
+#: actionmanager.cpp:260
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -425,26 +425,26 @@ msgstr ""
 "Cari təqvim dəstinizə bir iCalendar və ya vCalendar faylı daxil etmək "
 "istəsəniz bu girişi seçin."
 
-#: actionmanager.cpp:264
+#: actionmanager.cpp:268
 #, fuzzy, kde-format
 #| msgid "Export as &iCalendar..."
 msgctxt "@action:inmenu"
 msgid "Export as &iCalendar…"
 msgstr "&iCalendar kimi ixrac edin..."
 
-#: actionmanager.cpp:265
+#: actionmanager.cpp:269
 #, kde-format
 msgctxt "@info:status"
 msgid "Export calendar to file"
 msgstr "Təqvimi fayla ixrac edin"
 
-#: actionmanager.cpp:266
+#: actionmanager.cpp:270
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Export your calendar to an iCalendar file"
 msgstr "Təqviminizi iCalendar faylına ixrac edin"
 
-#: actionmanager.cpp:267
+#: actionmanager.cpp:271
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -453,26 +453,26 @@ msgstr ""
 "Bu, təqviminizdəki bütün tədbirlərinizi tək iCalendar faylına ixrac etməyə "
 "imkan verir."
 
-#: actionmanager.cpp:273
+#: actionmanager.cpp:277
 #, fuzzy, kde-format
 #| msgid "Archive O&ld Incidences..."
 msgctxt "@action:inmenu"
 msgid "Archive O&ld Incidences…"
 msgstr "Kö&hnə hadisələri arxivləyin..."
 
-#: actionmanager.cpp:274
+#: actionmanager.cpp:278
 #, kde-format
 msgctxt "@info:status"
 msgid "Archive events and to-dos to a file"
 msgstr "Tədbirləri və tapşırıqları faylda arxivləyin"
 
-#: actionmanager.cpp:275
+#: actionmanager.cpp:279
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Archive old events and to-dos to an iCalendar file"
 msgstr "Köhnə tədbirləri və tapşırıqları iCalendar faylında arxivləyin"
 
-#: actionmanager.cpp:277
+#: actionmanager.cpp:281
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -484,26 +484,26 @@ msgstr ""
 "biləcəyiniz işləri seçməyə imkan verən dialoq pəncərəsi açır. Onlar mövcud "
 "təqvim kolleksiyanızdan silinəcək."
 
-#: actionmanager.cpp:285
+#: actionmanager.cpp:289
 #, fuzzy, kde-format
 #| msgid "Pur&ge Completed To-dos"
 msgctxt "@action:inmenu"
 msgid "Pur&ge Completed To-dos"
 msgstr "Başa çatmış tapşırıqları &silin"
 
-#: actionmanager.cpp:286
+#: actionmanager.cpp:290
 #, kde-format
 msgctxt "@info:status"
 msgid "Purge completed to-dos"
 msgstr "Başa çatmış tapşırıqları silin"
 
-#: actionmanager.cpp:287
+#: actionmanager.cpp:291
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove completed to-dos from your calendar"
 msgstr "Başa çatmış tapşırıqları təqviminizdən silin"
 
-#: actionmanager.cpp:289
+#: actionmanager.cpp:293
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -513,34 +513,34 @@ msgstr ""
 "Bu əməl başa çatmış tapşırıqları təqvimdən silməyə imkan verir. Bu əməl geri "
 "qaytarıla bilməz!"
 
-#: actionmanager.cpp:326 actionmanager.cpp:625 actionmanager.cpp:1333
-#: actionmanager.cpp:1371
+#: actionmanager.cpp:330 actionmanager.cpp:629 actionmanager.cpp:1337
+#: actionmanager.cpp:1375
 #, fuzzy, kde-format
 #| msgid "&Delete"
 msgctxt "@action:inmenu"
 msgid "&Delete"
 msgstr "&Silin"
 
-#: actionmanager.cpp:343
+#: actionmanager.cpp:347
 #, fuzzy, kde-format
 #| msgid "What's &Next"
 msgctxt "@action:inmenu"
 msgid "What's &Next"
 msgstr "Sonra &nə etməli"
 
-#: actionmanager.cpp:344
+#: actionmanager.cpp:348
 #, kde-format
 msgctxt "@info:status"
 msgid "What's Next View"
 msgstr "\"Sonra nə etməli\" baxış rejimi"
 
-#: actionmanager.cpp:345
+#: actionmanager.cpp:349
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the What's Next View"
 msgstr "\"Sonra nə etməli\" baxış rejiminə keçid"
 
-#: actionmanager.cpp:347
+#: actionmanager.cpp:351
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -554,26 +554,26 @@ msgstr ""
 "Siyahıda bütün açıq tapşırıqlar, həmçinin Təqvim paneldə seçilmiş tarixə "
 "düşən tədbirlər göstəriləcəkdir."
 
-#: actionmanager.cpp:355
+#: actionmanager.cpp:359
 #, fuzzy, kde-format
 #| msgid "&Month"
 msgctxt "@action:inmenu"
 msgid "&Month"
 msgstr "&Ay"
 
-#: actionmanager.cpp:356
+#: actionmanager.cpp:360
 #, kde-format
 msgctxt "@info:status"
 msgid "Month View"
 msgstr "Ay görünüşü"
 
-#: actionmanager.cpp:357
+#: actionmanager.cpp:361
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Month View"
 msgstr "\"Ay görünüşü\"nə keçid"
 
-#: actionmanager.cpp:359
+#: actionmanager.cpp:363
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -583,26 +583,26 @@ msgstr ""
 "\"Ay görünüşü\" rejiminə keçid təqvimin adi rejimində aydakı bütün "
 "tapşırıqlara və tədbirlərə baxmağa imkan verir."
 
-#: actionmanager.cpp:365
+#: actionmanager.cpp:369
 #, fuzzy, kde-format
 #| msgid "&Agenda"
 msgctxt "@action:inmenu"
 msgid "&Agenda"
 msgstr "&Gündəlik"
 
-#: actionmanager.cpp:368
+#: actionmanager.cpp:372
 #, kde-format
 msgctxt "@info:status"
 msgid "Agenda View"
 msgstr "\"Gündəlik\" baxış rejimi"
 
-#: actionmanager.cpp:369
+#: actionmanager.cpp:373
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Agenda View"
 msgstr "\"Gündəlik\" baxış rejiminə keçid"
 
-#: actionmanager.cpp:371
+#: actionmanager.cpp:375
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -615,26 +615,26 @@ msgstr ""
 "cədvəlində hər hər günə aid tapşırığın həmçinin davam etmə vaxtı açıq "
 "şəkildə göstərilir."
 
-#: actionmanager.cpp:378
+#: actionmanager.cpp:382
 #, fuzzy, kde-format
 #| msgid "&Event List"
 msgctxt "@action:inmenu"
 msgid "&Event List"
 msgstr "&Tədbirlər siyahısı"
 
-#: actionmanager.cpp:379
+#: actionmanager.cpp:383
 #, kde-format
 msgctxt "@info:status"
 msgid "List View"
 msgstr "\"Tədbirlər\" siyahısı"
 
-#: actionmanager.cpp:380
+#: actionmanager.cpp:384
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the List View"
 msgstr "\"Tədbirlər\" baxış rejiminə keçid"
 
-#: actionmanager.cpp:382
+#: actionmanager.cpp:386
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -645,26 +645,26 @@ msgstr ""
 "qeydlərinə siyahı şəklində baxmağa imkan verir. Siyahıda təqvim panelində "
 "seçilmiş tarixə uyğun hadisələr göstərilir."
 
-#: actionmanager.cpp:388
+#: actionmanager.cpp:392
 #, fuzzy, kde-format
 #| msgid "&To-do List"
 msgctxt "@action:inmenu"
 msgid "&To-do List"
 msgstr "&Tapşırıqlar"
 
-#: actionmanager.cpp:389
+#: actionmanager.cpp:393
 #, kde-format
 msgctxt "@info:status"
 msgid "To-do List View"
 msgstr "\"Tapşırıqlar\" siyahısı"
 
-#: actionmanager.cpp:390
+#: actionmanager.cpp:394
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the To-do List View"
 msgstr "\"Tapşırıqlar\" siyahısına keçid"
 
-#: actionmanager.cpp:392
+#: actionmanager.cpp:396
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -674,26 +674,26 @@ msgstr ""
 "\"Tapşırıqlar\" baxış rejimi, başa çatdırılmaslı olan tapşırıqlara baxmağa "
 "imkan verir."
 
-#: actionmanager.cpp:398
+#: actionmanager.cpp:402
 #, fuzzy, kde-format
 #| msgid "&Journal"
 msgctxt "@action:inmenu"
 msgid "&Journal"
 msgstr "&Jurnal"
 
-#: actionmanager.cpp:399
+#: actionmanager.cpp:403
 #, kde-format
 msgctxt "@info:status"
 msgid "Journal View"
 msgstr "\"Jurnal\" baxış rejimi"
 
-#: actionmanager.cpp:400
+#: actionmanager.cpp:404
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Journal View"
 msgstr "\"Jurnal\" rejiminə keçid"
 
-#: actionmanager.cpp:402
+#: actionmanager.cpp:406
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -703,26 +703,26 @@ msgstr ""
 "\"Jurnal\" rejiminə keçid, hadisələri təsvir etmənizə və fikirlərinizi "
 "yazmanıza imkan verir."
 
-#: actionmanager.cpp:408
+#: actionmanager.cpp:412
 #, fuzzy, kde-format
 #| msgid "Time&line"
 msgctxt "@action:inmenu"
 msgid "Time&line"
 msgstr "Zaman qrafiki"
 
-#: actionmanager.cpp:409
+#: actionmanager.cpp:413
 #, kde-format
 msgctxt "@info:status"
 msgid "Timeline View"
 msgstr "\"Zaman qrafiki\" rejimi"
 
-#: actionmanager.cpp:410
+#: actionmanager.cpp:414
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Timeline View"
 msgstr "\"Zaman qrafiki\" rejiminə keçid"
 
-#: actionmanager.cpp:412
+#: actionmanager.cpp:416
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -732,26 +732,26 @@ msgstr ""
 "\"Zaman qrafiki\" rejiminə keçid, seçilmiş vaxt aralığındakı tədbirləri "
 "Qantt diaqramında göstərir. Hər təqvim ayrıca sətirdə verilir."
 
-#: actionmanager.cpp:421
+#: actionmanager.cpp:425
 #, fuzzy, kde-format
 #| msgid "&Refresh"
 msgctxt "@action:inmenu"
 msgid "&Refresh"
 msgstr "&Təzələmək"
 
-#: actionmanager.cpp:422
+#: actionmanager.cpp:426
 #, kde-format
 msgctxt "@info:status"
 msgid "Refresh"
 msgstr "Təzələmək"
 
-#: actionmanager.cpp:423
+#: actionmanager.cpp:427
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Refresh the display"
 msgstr "Ekrandakıları təzələyin"
 
-#: actionmanager.cpp:425
+#: actionmanager.cpp:429
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -761,26 +761,26 @@ msgstr ""
 "Bu əməl, cari təqvim görünüşünü yeniləyərək yenidən ekranda göstərəvğcək. "
 "Lakin bu, hər hansı təqvim qovluqlarını eyniləşdirmir."
 
-#: actionmanager.cpp:434
+#: actionmanager.cpp:438
 #, fuzzy, kde-format
 #| msgid "F&ilter"
 msgctxt "@action:inmenu"
 msgid "F&ilter"
 msgstr "&Süzgəc"
 
-#: actionmanager.cpp:435
+#: actionmanager.cpp:439
 #, kde-format
 msgctxt "@info:status"
 msgid "Filter incidences"
 msgstr "Sezgəcləmə"
 
-#: actionmanager.cpp:436
+#: actionmanager.cpp:440
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Filter incidences from the calendar"
 msgstr "Təqvimdəkilərin süzgəclənməsi"
 
-#: actionmanager.cpp:438
+#: actionmanager.cpp:442
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -791,35 +791,35 @@ msgstr ""
 "başladır. Süzgəclər, Ayarlar menyusundakı \"Süzgəcləmənin idarə edilməsi\" "
 "bölməsində əvvəlcədən yaradılmalıdır."
 
-#: actionmanager.cpp:450
+#: actionmanager.cpp:454
 #, fuzzy, kde-format
 #| msgid "In Horizontally"
 msgctxt "@action:inmenu"
 msgid "In Horizontally"
 msgstr "Üfüqi genişləndirmək"
 
-#: actionmanager.cpp:455
+#: actionmanager.cpp:459
 #, fuzzy, kde-format
 #| msgid "Out Horizontally"
 msgctxt "@action:inmenu"
 msgid "Out Horizontally"
 msgstr "Üfüqi yığmaq"
 
-#: actionmanager.cpp:460
+#: actionmanager.cpp:464
 #, fuzzy, kde-format
 #| msgid "In Vertically"
 msgctxt "@action:inmenu"
 msgid "In Vertically"
 msgstr "Şaquli genişləndirmək"
 
-#: actionmanager.cpp:465
+#: actionmanager.cpp:469
 #, fuzzy, kde-format
 #| msgid "Out Vertically"
 msgctxt "@action:inmenu"
 msgid "Out Vertically"
 msgstr "Şaquli yığmaq"
 
-#: actionmanager.cpp:474
+#: actionmanager.cpp:478
 #, fuzzy, kde-format
 #| msgctxt "@action Jump to today"
 #| msgid "To &Today"
@@ -827,26 +827,26 @@ msgctxt "@action:inmenu Jump to today"
 msgid "To &Today"
 msgstr "Bu &günə"
 
-#: actionmanager.cpp:475
+#: actionmanager.cpp:479
 #, fuzzy, kde-format
 #| msgid "Today"
 msgctxt "@action:button"
 msgid "Today"
 msgstr "Bugün"
 
-#: actionmanager.cpp:476
+#: actionmanager.cpp:480
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll to Today"
 msgstr "Bugünkü günə keçid"
 
-#: actionmanager.cpp:477 widgets/navigatorbar.cpp:38
+#: actionmanager.cpp:481 widgets/navigatorbar.cpp:38
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view to today"
 msgstr "Bugünkü günə keçid"
 
-#: actionmanager.cpp:478
+#: actionmanager.cpp:482
 #, fuzzy, kde-format
 #| msgctxt "@info:whatsthis"
 #| msgid "Scrolls the current view to the today's date."
@@ -854,7 +854,7 @@ msgctxt "@info:whatsthis"
 msgid "Scrolls the current view to today's date."
 msgstr "Cari görünüşü bugünkü tarixə sürüşdürür."
 
-#: actionmanager.cpp:484
+#: actionmanager.cpp:488
 #, fuzzy, kde-format
 #| msgctxt "scroll backward"
 #| msgid "&Backward"
@@ -862,7 +862,7 @@ msgctxt "@action:inmenu scroll backward"
 msgid "&Backward"
 msgstr "&Geriyə"
 
-#: actionmanager.cpp:486
+#: actionmanager.cpp:490
 #, fuzzy, kde-format
 #| msgctxt "scroll backward"
 #| msgid "Back"
@@ -870,19 +870,19 @@ msgctxt "@action:button scroll backward"
 msgid "Back"
 msgstr "Geriyə"
 
-#: actionmanager.cpp:487
+#: actionmanager.cpp:491
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll Backward"
 msgstr "Geriyə sürüşdürmək"
 
-#: actionmanager.cpp:488
+#: actionmanager.cpp:492
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view backward"
 msgstr "Geriyə baxış rejiminə sürüşdürmək"
 
-#: actionmanager.cpp:490
+#: actionmanager.cpp:494
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -890,7 +890,7 @@ msgid ""
 "calendar view."
 msgstr "Cari təqvim görünüşündə bir gün, həftə, ay və ya il əvvələ dürüşdürür."
 
-#: actionmanager.cpp:497
+#: actionmanager.cpp:501
 #, fuzzy, kde-format
 #| msgctxt "scroll forward"
 #| msgid "&Forward"
@@ -898,7 +898,7 @@ msgctxt "@action:inmenu scroll forward"
 msgid "&Forward"
 msgstr "&İrəli"
 
-#: actionmanager.cpp:499
+#: actionmanager.cpp:503
 #, fuzzy, kde-format
 #| msgctxt "scroll forward"
 #| msgid "Forward"
@@ -906,19 +906,19 @@ msgctxt "@action:button scroll forward"
 msgid "Forward"
 msgstr "İrəli"
 
-#: actionmanager.cpp:500
+#: actionmanager.cpp:504
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll Forward"
 msgstr "İrəliyə sürüşdürmək"
 
-#: actionmanager.cpp:501
+#: actionmanager.cpp:505
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view forward"
 msgstr "İrəliyə baxış rejiminə sürüşdürmək"
 
-#: actionmanager.cpp:503
+#: actionmanager.cpp:507
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -928,40 +928,40 @@ msgstr ""
 "Cari təqvimi görünüşünü bir gün, həftə, ay və ya il irəliyə baxış rejiminə "
 "sürüşdürür."
 
-#: actionmanager.cpp:509
+#: actionmanager.cpp:513
 #, fuzzy, kde-format
 #| msgid "&Day"
 msgctxt "@action:inmenu"
 msgid "&Day"
 msgstr "&Gün"
 
-#: actionmanager.cpp:510
+#: actionmanager.cpp:514
 #, fuzzy, kde-format
 #| msgid "Day"
 msgctxt "@action:inmenu agenda view show 1 day at a time"
 msgid "Day"
 msgstr "Gün"
 
-#: actionmanager.cpp:511
+#: actionmanager.cpp:515
 #, kde-format
 msgctxt "@info:status"
 msgid "View 1 day at a time"
 msgstr ""
 
-#: actionmanager.cpp:512
+#: actionmanager.cpp:516
 #, fuzzy, kde-format
 #| msgid "Show this many days at a time in the Next \"x\" days view"
 msgctxt "@info:tooltip"
 msgid "Show 1 day at a time in Agenda View"
 msgstr "Sonrakı \"x\" günlər görünüşündə bu sayda günlər göstərilsin"
 
-#: actionmanager.cpp:513
+#: actionmanager.cpp:517
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show only 1 day at a time in Agenda View."
 msgstr ""
 
-#: actionmanager.cpp:520
+#: actionmanager.cpp:524
 #, fuzzy, kde-format
 #| msgid "&Next Day"
 #| msgid_plural "&Next %1 Days"
@@ -969,20 +969,20 @@ msgctxt "@action:inmenu agenda view show a few days at a time"
 msgid "&Next Days"
 msgstr "&Növbəti gün"
 
-#: actionmanager.cpp:521
+#: actionmanager.cpp:525
 #, kde-format
 msgctxt "@info:status"
 msgid "View a few days at a time"
 msgstr ""
 
-#: actionmanager.cpp:522
+#: actionmanager.cpp:526
 #, fuzzy, kde-format
 #| msgid "Show this many days at a time in the Next \"x\" days view"
 msgctxt "@info:tooltip"
 msgid "Show the next few days at a time in Agenda View"
 msgstr "Sonrakı \"x\" günlər görünüşündə bu sayda günlər göstərilsin"
 
-#: actionmanager.cpp:525
+#: actionmanager.cpp:529
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -992,14 +992,14 @@ msgid ""
 "days shown."
 msgstr ""
 
-#: actionmanager.cpp:532
+#: actionmanager.cpp:536
 #, fuzzy, kde-format
 #| msgid "Schedule"
 msgctxt "@action:inmenu"
 msgid "W&eek Schedule"
 msgstr "Planlaşdırma"
 
-#: actionmanager.cpp:533
+#: actionmanager.cpp:537
 #, fuzzy, kde-format
 #| msgid "Schedule"
 msgctxt ""
@@ -1008,14 +1008,14 @@ msgctxt ""
 msgid "Week Schedule"
 msgstr "Planlaşdırma"
 
-#: actionmanager.cpp:534
+#: actionmanager.cpp:538
 #, kde-format
 msgctxt "@info:status"
 msgid ""
 "Show a week at a time showing days included in your weekly schedule only"
 msgstr ""
 
-#: actionmanager.cpp:536
+#: actionmanager.cpp:540
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -1023,7 +1023,7 @@ msgid ""
 "in your weekly schedule (ie. weekends are excluded)"
 msgstr ""
 
-#: actionmanager.cpp:539
+#: actionmanager.cpp:543
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1034,27 +1034,27 @@ msgid ""
 "view is intended for showing the week without weekend days.</para>"
 msgstr ""
 
-#: actionmanager.cpp:548
+#: actionmanager.cpp:552
 #, fuzzy, kde-format
 #| msgid "&Week"
 msgctxt "@action:inmenu"
 msgid "&Week"
 msgstr "&Həftə"
 
-#: actionmanager.cpp:549
+#: actionmanager.cpp:553
 #, fuzzy, kde-format
 #| msgid "Week"
 msgctxt "@action:inmenu agenda view show a week at a time"
 msgid "Week"
 msgstr "Həftə"
 
-#: actionmanager.cpp:550
+#: actionmanager.cpp:554
 #, kde-format
 msgctxt "@info:status"
 msgid "View a week at a time"
 msgstr ""
 
-#: actionmanager.cpp:551
+#: actionmanager.cpp:555
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Show at the top of the agenda views"
@@ -1062,32 +1062,32 @@ msgctxt "@info:tooltip"
 msgid "Show 1 week at a time in Agenda View"
 msgstr "Gündəlik görünüşünün yuxarısında göstərmək"
 
-#: actionmanager.cpp:552
+#: actionmanager.cpp:556
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show a week at a time in Agenda View."
 msgstr ""
 
-#: actionmanager.cpp:559
+#: actionmanager.cpp:563
 #, fuzzy, kde-format
 #| msgid "New E&vent..."
 msgctxt "@action:inmenu"
 msgid "New E&vent…"
 msgstr "Yeni &tədbir..."
 
-#: actionmanager.cpp:560
+#: actionmanager.cpp:564
 #, kde-format
 msgctxt "@info:status"
 msgid "Create a new Event"
 msgstr "Yeni tədbir yaradın"
 
-#: actionmanager.cpp:561
+#: actionmanager.cpp:565
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new Event"
 msgstr "Yeni tədbir yaradın"
 
-#: actionmanager.cpp:563
+#: actionmanager.cpp:567
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1097,26 +1097,26 @@ msgstr ""
 "Yeni tədbir yaratmaq, iştirakçıları təyin etmək və təkrarlanmaları, "
 "xatırlatmaları və s. üçün parametrləri təyin etmək üçün dialoqu açır"
 
-#: actionmanager.cpp:569
+#: actionmanager.cpp:573
 #, fuzzy, kde-format
 #| msgid "New &To-do..."
 msgctxt "@action:inmenu"
 msgid "New &To-do…"
 msgstr "Yeni &tapşırıq..."
 
-#: actionmanager.cpp:570
+#: actionmanager.cpp:574
 #, kde-format
 msgctxt "@info:status"
 msgid "Create a new To-do"
 msgstr "Yeni tapşırıq yaradın"
 
-#: actionmanager.cpp:571
+#: actionmanager.cpp:575
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new To-do"
 msgstr "Yeni tapşırıq yaradın"
 
-#: actionmanager.cpp:573
+#: actionmanager.cpp:577
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1126,52 +1126,52 @@ msgstr ""
 "Yeni tapşırıqlar yaratmaq, iştirakçıları təyin etmək və təkrarlanmaları, "
 "xatırlatmaları və s. üçün parametrləri təyin etmək üçün dialoqu açır."
 
-#: actionmanager.cpp:580
+#: actionmanager.cpp:584
 #, fuzzy, kde-format
 #| msgid "New Su&b-to-do..."
 msgctxt "@action:inmenu"
 msgid "New Su&b-to-do…"
 msgstr "Yeni a&lt tapşırırq..."
 
-#: actionmanager.cpp:588
+#: actionmanager.cpp:592
 #, fuzzy, kde-format
 #| msgid "New &Journal..."
 msgctxt "@action:inmenu"
 msgid "New &Journal…"
 msgstr "Yeni &jurnal..."
 
-#: actionmanager.cpp:589
+#: actionmanager.cpp:593
 #, kde-format
 msgctxt "@info:status"
 msgid "Create a new Journal"
 msgstr "Yeni jurnal yaradın"
 
-#: actionmanager.cpp:590
+#: actionmanager.cpp:594
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new Journal"
 msgstr "Yeni jurnal yaradın"
 
-#: actionmanager.cpp:591
+#: actionmanager.cpp:595
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Starts a dialog that allows you to create a new Journal entry."
 msgstr "Yeni jurnal qeydləri aparmaq üçün dialoqu açır."
 
-#: actionmanager.cpp:596
+#: actionmanager.cpp:600
 #, kde-format
 msgctxt "@action:inmenu Jump to date"
 msgid "&Pick a Date"
 msgstr ""
 
-#: actionmanager.cpp:597
+#: actionmanager.cpp:601
 #, fuzzy, kde-format
 #| msgid "Date"
 msgctxt "@action:button"
 msgid "Date"
 msgstr "Tarix"
 
-#: actionmanager.cpp:598
+#: actionmanager.cpp:602
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Scroll the view to today"
@@ -1179,7 +1179,7 @@ msgctxt "@info:status"
 msgid "Scroll the view to user selected dates"
 msgstr "Bugünkü günə keçid"
 
-#: actionmanager.cpp:599
+#: actionmanager.cpp:603
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Scroll the view to today"
@@ -1187,27 +1187,27 @@ msgctxt "@info:tooltip"
 msgid "Scroll the view to user selected dates"
 msgstr "Bugünkü günə keçid"
 
-#: actionmanager.cpp:600
+#: actionmanager.cpp:604
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Opens a date selection dialog for quickly navigating the view."
 msgstr ""
 
-#: actionmanager.cpp:605
+#: actionmanager.cpp:609
 #, fuzzy, kde-format
 #| msgid "Configure View..."
 msgctxt "@action:inmenu"
 msgid "Configure View…"
 msgstr "Baxış rejimini tənzimləmək..."
 
-#: actionmanager.cpp:606
+#: actionmanager.cpp:610
 #, fuzzy, kde-format
 #| msgid "Configure"
 msgctxt "@action:button"
 msgid "Configure"
 msgstr "Tənzimləyin"
 
-#: actionmanager.cpp:607
+#: actionmanager.cpp:611
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Configure the current view"
@@ -1215,7 +1215,7 @@ msgctxt "@info:status"
 msgid "Configure the multi-calendar view"
 msgstr "Cari görünüşü tənzimləyin"
 
-#: actionmanager.cpp:608
+#: actionmanager.cpp:612
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Configure the current view"
@@ -1223,7 +1223,7 @@ msgctxt "@info:tooltip"
 msgid "Configure the multi-calendar view"
 msgstr "Cari görünüşü tənzimləyin"
 
-#: actionmanager.cpp:610
+#: actionmanager.cpp:614
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1232,14 +1232,14 @@ msgid ""
 "Calendars options in the Views->Agenda Views settings."
 msgstr ""
 
-#: actionmanager.cpp:617 actionmanager.cpp:1327 actionmanager.cpp:1369
+#: actionmanager.cpp:621 actionmanager.cpp:1331 actionmanager.cpp:1373
 #: koeventpopupmenu.cpp:39
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show"
 msgstr "Gö&stərmək"
 
-#: actionmanager.cpp:621 actionmanager.cpp:1330 actionmanager.cpp:1370
+#: actionmanager.cpp:625 actionmanager.cpp:1334 actionmanager.cpp:1374
 #: koeventpopupmenu.cpp:41
 #, fuzzy, kde-format
 #| msgid "&Edit"
@@ -1247,7 +1247,7 @@ msgctxt "@action:inmenu"
 msgid "&Edit…"
 msgstr "&Düzəliş edin"
 
-#: actionmanager.cpp:630
+#: actionmanager.cpp:634
 #, fuzzy, kde-format
 #| msgid "&Make Sub-to-do Independent"
 msgctxt "@action:inmenu"
@@ -1258,42 +1258,42 @@ msgstr "&Müstəqil olaraq alt-tapşırıq yaradın"
 #. mCalendarView, SLOT(toggleAlarm()),
 #. mACollection, "activate_alarm" );
 #. ************************* SCHEDULE MENU *******************************
-#: actionmanager.cpp:642
+#: actionmanager.cpp:646
 #, fuzzy, kde-format
 #| msgid "&Publish Item Information..."
 msgctxt "@action:inmenu"
 msgid "&Publish Item Information…"
 msgstr "Məlumatları &paylaşın..."
 
-#: actionmanager.cpp:649
+#: actionmanager.cpp:653
 #, fuzzy, kde-format
 #| msgid "Send &Invitation to Attendees"
 msgctxt "@action:inmenu"
 msgid "Send &Invitation to Attendees"
 msgstr "&İştirakçılara dəvət göndərin"
 
-#: actionmanager.cpp:657
+#: actionmanager.cpp:661
 #, fuzzy, kde-format
 #| msgid "Re&quest Update"
 msgctxt "@action:inmenu"
 msgid "Re&quest Update"
 msgstr "Yenilənmələri &soruşun"
 
-#: actionmanager.cpp:665
+#: actionmanager.cpp:669
 #, fuzzy, kde-format
 #| msgid "Send &Cancellation to Attendees"
 msgctxt "@action:inmenu"
 msgid "Send &Cancellation to Attendees"
 msgstr "&Ləğv etmək haqqında bildiriş göndərin"
 
-#: actionmanager.cpp:673
+#: actionmanager.cpp:677
 #, fuzzy, kde-format
 #| msgid "Send Status &Update"
 msgctxt "@action:inmenu"
 msgid "Send Status &Update"
 msgstr "&Yenilənmə haqqında bildiriş göndərin"
 
-#: actionmanager.cpp:681
+#: actionmanager.cpp:685
 #, fuzzy, kde-format
 #| msgctxt "counter proposal"
 #| msgid "Request Chan&ge"
@@ -1301,98 +1301,98 @@ msgctxt "@action:inmenu counter proposal"
 msgid "Request Chan&ge"
 msgstr "&Dəyişdirilməlidir"
 
-#: actionmanager.cpp:689
+#: actionmanager.cpp:693
 #, fuzzy, kde-format
 #| msgid "&Mail Free Busy Information..."
 msgctxt "@action:inmenu"
 msgid "&Mail Free Busy Information…"
 msgstr "P&oçtla sərbəst/məşğul məlumatlarını göndərin..."
 
-#: actionmanager.cpp:694
+#: actionmanager.cpp:698
 #, fuzzy, kde-format
 #| msgid "&Send as iCalendar..."
 msgctxt "@action:inmenu"
 msgid "&Send as iCalendar…"
 msgstr "iCalendar kimi &göndərin..."
 
-#: actionmanager.cpp:701
+#: actionmanager.cpp:705
 #, fuzzy, kde-format
 #| msgid "&Upload Free Busy Information"
 msgctxt "@action:inmenu"
 msgid "&Upload Free Busy Information"
 msgstr "Sərbəst/məşğul məlumatlarını yükləyin"
 
-#: actionmanager.cpp:707
+#: actionmanager.cpp:711
 #, fuzzy, kde-format
 #| msgid "&Address Book"
 msgctxt "@action:inmenu"
 msgid "&Address Book"
 msgstr "Ünvan kit&abçası"
 
-#: actionmanager.cpp:715
+#: actionmanager.cpp:719
 #, fuzzy, kde-format
 #| msgid "Show Date Navigator"
 msgctxt "@action:inmenu"
 msgid "Show Date Navigator"
 msgstr "Təqvim"
 
-#: actionmanager.cpp:719
+#: actionmanager.cpp:723
 #, fuzzy, kde-format
 #| msgid "Show To-do View"
 msgctxt "@action:inmenu"
 msgid "Show To-do List"
 msgstr "Tapşırıqlar"
 
-#: actionmanager.cpp:723
+#: actionmanager.cpp:727
 #, fuzzy, kde-format
 #| msgid "Show Item Viewer"
 msgctxt "@action:inmenu"
 msgid "Show Item Viewer"
 msgstr "Qeydlər"
 
-#: actionmanager.cpp:739
+#: actionmanager.cpp:743
 #, fuzzy, kde-format
 #| msgid "Show Calendar Manager"
 msgctxt "@action:inmenu"
 msgid "Show Calendar Manager"
 msgstr "Təqvimlər meneceri"
 
-#: actionmanager.cpp:753
+#: actionmanager.cpp:757
 #, fuzzy, kde-format
 #| msgid "Configure &Date && Time..."
 msgctxt "@action:inmenu"
 msgid "Configure &Date && Time…"
 msgstr "&Tarix və vaxt ayarları..."
 
-#: actionmanager.cpp:757
+#: actionmanager.cpp:761
 #, fuzzy, kde-format
 #| msgid "Manage View &Filters..."
 msgctxt "@action:inmenu"
 msgid "Manage View &Filters…"
 msgstr "&Süzgəclər..."
 
-#: actionmanager.cpp:761
+#: actionmanager.cpp:765
 #, fuzzy, kde-format
 #| msgid "Manage T&ags..."
 msgctxt "@action:inmenu"
 msgid "Manage T&ags…"
 msgstr "Y&arlıqlar..."
 
-#: actionmanager.cpp:768
+#: actionmanager.cpp:772
 #, fuzzy, kde-format
 #| msgid "What's &Next"
 msgctxt "@action:inmenu"
 msgid "What's new"
 msgstr "Sonra &nə etməli"
 
-#: actionmanager.cpp:773
+#: actionmanager.cpp:777
 #, fuzzy, kde-format
 #| msgid "&Configure KOrganizer..."
 msgctxt "@action:inmenu"
 msgid "&Configure KOrganizer…"
 msgstr "KOrganizer-i &tənzimləyin..."
 
-#: actionmanager.cpp:853
+#: actionmanager.cpp:857
 #, fuzzy, kde-format
 #| msgid "1 incidence was imported successfully."
 #| msgid_plural "%1 incidences were imported successfully."
@@ -1402,74 +1402,74 @@ msgid_plural "%1 incidences were imported successfully."
 msgstr[0] "1 hadisə uğurla idxal olundu."
 msgstr[1] "%1 hadisə uğurla idxal olundu."
 
-#: actionmanager.cpp:856
+#: actionmanager.cpp:860
 #, fuzzy, kde-kuit-format
 #| msgid "There was an error while merging the calendar: %1"
 msgctxt "@info"
 msgid "There was an error while merging the calendar: <message>%1</message>"
 msgstr "Təqvimin verilənlərinin birləşdirilməsi zamanı baş verən xəta: %1"
 
-#: actionmanager.cpp:868
+#: actionmanager.cpp:872
 #, fuzzy, kde-format
 #| msgid "New calendar added successfully"
 msgctxt "@info"
 msgid "New calendar added successfully"
 msgstr "Yeni təqvim uğurla əlavə olundu"
 
-#: actionmanager.cpp:870
+#: actionmanager.cpp:874
 #, fuzzy, kde-kuit-format
 #| msgid "Could not add a calendar. Error: %1"
 msgctxt "@info"
 msgid "Could not add a calendar. Error: <message>%1</message>"
 msgstr "Təqvim əlavə oluna bilmədi. Xəta: %1"
 
-#: actionmanager.cpp:936
+#: actionmanager.cpp:940
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Calendar File to Open"
 msgstr "Açmaq üçün təqvim faylını seçin"
 
-#: actionmanager.cpp:972
+#: actionmanager.cpp:976
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Calendar File to Import"
 msgstr "İdxal üçün təqvim faylını seçin"
 
-#: actionmanager.cpp:1004
+#: actionmanager.cpp:1008
 #, fuzzy, kde-kuit-format
 #| msgid "An error occurred: %1"
 msgctxt "@info"
 msgid "An error occurred: <message>%1 (url: %2)</message>"
 msgstr "Xəta baş verdi: %1"
 
-#: actionmanager.cpp:1023
+#: actionmanager.cpp:1027
 #, fuzzy, kde-kuit-format
 #| msgid "Cannot upload calendar to '%1'"
 msgctxt "@info"
 msgid "Cannot upload calendar to <filename>%1</filename>"
 msgstr "Təqvim '%1'-a idxal oluna bilmədi"
 
-#: actionmanager.cpp:1029
+#: actionmanager.cpp:1033
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Saved calendar <filename>%1</filename>"
 msgstr ""
 
-#: actionmanager.cpp:1072
+#: actionmanager.cpp:1076
 #, fuzzy, kde-kuit-format
 #| msgid "Unable to save calendar to the file %1."
 msgctxt "@info"
 msgid "Unable to save calendar to the file <filename>%1</filename>"
 msgstr "Təqvimi %1 faylında sxalamaq mümkün olmadı."
 
-#: actionmanager.cpp:1073
+#: actionmanager.cpp:1077
 #, fuzzy, kde-format
 #| msgid "Error"
 msgctxt "@title:window"
 msgid "Error"
 msgstr "Xəta"
 
-#: actionmanager.cpp:1099
+#: actionmanager.cpp:1103
 #, fuzzy, kde-format
 #| msgid "&Next Day"
 #| msgid_plural "&Next %1 Days"
@@ -1479,140 +1479,140 @@ msgid_plural "&Next %1 Days"
 msgstr[0] "&Növbəti gün"
 msgstr[1] "&Növbəti %1 gün"
 
-#: actionmanager.cpp:1114
+#: actionmanager.cpp:1118
 #, fuzzy, kde-format
 #| msgid "Could not start control module for date and time format."
 msgctxt "@info"
 msgid "Could not start control module for date and time format."
 msgstr "Tarix və Vaxt formatları üçün idarəetmə modulu başladıla bilmədi."
 
-#: actionmanager.cpp:1289
+#: actionmanager.cpp:1293
 #, fuzzy, kde-format
 #| msgid "&Show Event"
 msgctxt "@action:inmenu"
 msgid "&Show Event"
 msgstr "&Tədbirə baxın"
 
-#: actionmanager.cpp:1292
+#: actionmanager.cpp:1296
 #, fuzzy, kde-format
 #| msgid "&Edit Event..."
 msgctxt "@action:inmenu"
 msgid "&Edit Event…"
 msgstr "&Tədbirə düzəliş etmək..."
 
-#: actionmanager.cpp:1295
+#: actionmanager.cpp:1299
 #, fuzzy, kde-format
 #| msgid "&Delete Event"
 msgctxt "@action:inmenu"
 msgid "&Delete Event"
 msgstr "Tədbiri &silin"
 
-#: actionmanager.cpp:1303
+#: actionmanager.cpp:1307
 #, fuzzy, kde-format
 #| msgid "&Show To-do"
 msgctxt "@action:inmenu"
 msgid "&Show To-do"
 msgstr "&Tapşırıqlara baxın"
 
-#: actionmanager.cpp:1306 kontactplugin/korganizer/todosummarywidget.cpp:393
+#: actionmanager.cpp:1310 kontactplugin/korganizer/todosummarywidget.cpp:393
 #, fuzzy, kde-format
 #| msgid "&Edit To-do..."
 msgctxt "@action:inmenu"
 msgid "&Edit To-do…"
 msgstr "&Tapşırığa düzəliş..."
 
-#: actionmanager.cpp:1309 kontactplugin/korganizer/todosummarywidget.cpp:400
+#: actionmanager.cpp:1313 kontactplugin/korganizer/todosummarywidget.cpp:400
 #, fuzzy, kde-format
 #| msgid "&Delete To-do"
 msgctxt "@action:inmenu"
 msgid "&Delete To-do"
 msgstr "&Tapşırığı silin"
 
-#: actionmanager.cpp:1452 actionmanager.cpp:1556
+#: actionmanager.cpp:1456 actionmanager.cpp:1560
 #, fuzzy, kde-format
 #| msgid "Attach as &link"
 msgctxt "@action:inmenu"
 msgid "Attach as &link"
 msgstr "&Keçid  kimi əlavə edin"
 
-#: actionmanager.cpp:1453 actionmanager.cpp:1557
+#: actionmanager.cpp:1457 actionmanager.cpp:1561
 #, fuzzy, kde-format
 #| msgid "Attach &inline"
 msgctxt "@action:inmenu"
 msgid "Attach &inline"
 msgstr "Yazıya əlavə &edin"
 
-#: actionmanager.cpp:1454
+#: actionmanager.cpp:1458
 #, fuzzy, kde-format
 #| msgid "Attach inline &without attachments"
 msgctxt "@action:inmenu"
 msgid "Attach inline &without attachments"
 msgstr "Yazıya qoşmalar &olmadan əlavə edin"
 
-#: actionmanager.cpp:1456 actionmanager.cpp:1559
+#: actionmanager.cpp:1460 actionmanager.cpp:1563
 #, fuzzy, kde-format
 #| msgid "C&ancel"
 msgctxt "@action:inmenu"
 msgid "C&ancel"
 msgstr "İ&mtina"
 
-#: actionmanager.cpp:1494
+#: actionmanager.cpp:1498
 #, fuzzy, kde-format
 #| msgid "Removing attachments from an email might invalidate its signature."
 msgctxt "@info"
 msgid "Removing attachments from an email might invalidate its signature."
 msgstr "Məktubdan qoşmanın silinməsi onun imzasını etibarsız edə bilər."
 
-#: actionmanager.cpp:1495
+#: actionmanager.cpp:1499
 #, fuzzy, kde-format
 #| msgid "Remove Attachments"
 msgctxt "@title:window"
 msgid "Remove Attachments"
 msgstr "Qoşmaları silin"
 
-#: actionmanager.cpp:1644
+#: actionmanager.cpp:1648
 #, fuzzy, kde-format
 #| msgid "Undo: %1"
 msgctxt "@action:inmenu"
 msgid "Undo: %1"
 msgstr "Ləğv edin: %1"
 
-#: actionmanager.cpp:1647
+#: actionmanager.cpp:1651
 #, fuzzy, kde-format
 #| msgid "Undo"
 msgctxt "@action:inmenu"
 msgid "Undo"
 msgstr "Ləğv edin"
 
-#: actionmanager.cpp:1657
+#: actionmanager.cpp:1661
 #, fuzzy, kde-format
 #| msgid "Redo: %1"
 msgctxt "@action:inmenu"
 msgid "Redo: %1"
 msgstr "Təkrarlayın: %1"
 
-#: actionmanager.cpp:1660
+#: actionmanager.cpp:1664
 #, fuzzy, kde-format
 #| msgid "Redo"
 msgctxt "@action:inmenu"
 msgid "Redo"
 msgstr "Təkrar edin"
 
-#: actionmanager.cpp:1663
+#: actionmanager.cpp:1667
 #, fuzzy, kde-format
 #| msgid "Undo"
 msgctxt "@action:button"
 msgid "Undo"
 msgstr "Ləğv edin"
 
-#: actionmanager.cpp:1674
+#: actionmanager.cpp:1678
 #, fuzzy, kde-kuit-format
 #| msgid "URL '%1' is invalid."
 msgctxt "@info"
 msgid "URL <filename>%1</filename> is invalid."
 msgstr "\"%1\" URL-u səhvdir"
 
-#: actionmanager.cpp:1679
+#: actionmanager.cpp:1683
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info"
 #| msgid ""
@@ -1635,20 +1635,20 @@ msgstr ""
 "veriləcəkdir. </p><p>Əgər əlavə etmək seçsəniz sonra yeni təqvim sizin üçün "
 "avtomatik yaradılacaqdır.</p>"
 
-#: actionmanager.cpp:1687
+#: actionmanager.cpp:1691
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Calendar"
 msgstr "Təqvim idxaı edin"
 
-#: actionmanager.cpp:1688
+#: actionmanager.cpp:1692
 #, fuzzy, kde-format
 #| msgid "Merge into existing calendar"
 msgctxt "@action:button"
 msgid "Merge into existing calendar"
 msgstr "Mövcud təqvimdə birləşdirin"
 
-#: actionmanager.cpp:1689
+#: actionmanager.cpp:1693
 #, fuzzy, kde-format
 #| msgid "Add as new calendar"
 msgctxt "@action:button"
