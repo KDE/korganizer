@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:08+0000\n"
+"POT-Creation-Date: 2026-12-03 01:03+0000\n"
 "PO-Revision-Date: 2026-10-27 09:47+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -323,38 +323,38 @@ msgctxt "@info:credit"
 msgid "Fester Zigterman"
 msgstr "Fester Zigterman"
 
-#: actionmanager.cpp:135
+#: actionmanager.cpp:136
 #, kde-format
 msgctxt "@info"
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing %1."
 msgstr "ეს მენიუს ზოლს სრულად დამალავს. მისი ჩვენება %1-ზე დაწოლით შეგიძლიათ."
 
-#: actionmanager.cpp:138
+#: actionmanager.cpp:139
 #, kde-format
 msgctxt "@title:window"
 msgid "Hide menu bar"
 msgstr "მენიუს ზოლის დამალვა"
 
-#: actionmanager.cpp:252
+#: actionmanager.cpp:256
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Import &Calendar…"
 msgstr "&კალენდრის შემოტანა…"
 
-#: actionmanager.cpp:253
+#: actionmanager.cpp:257
 #, kde-format
 msgctxt "@info:status"
 msgid "Import a calendar"
 msgstr "კალენდრის შემოტანა"
 
-#: actionmanager.cpp:254
+#: actionmanager.cpp:258
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Import an iCalendar or vCalendar file"
 msgstr "ICalendar ან vCalender ტიპის ფაილის შემოტანა"
 
-#: actionmanager.cpp:256
+#: actionmanager.cpp:260
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -364,25 +364,25 @@ msgstr ""
 "აირჩიეთ ეს მენიუს პუნქტი, თუ გნებავთ iCalendar ან vCalendar ფაილების "
 "შემცველობის მიმდინარე კალენრის კოლექციაში შემოტანა."
 
-#: actionmanager.cpp:264
+#: actionmanager.cpp:268
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Export as &iCalendar…"
 msgstr "&iCalender-ის გატანა…"
 
-#: actionmanager.cpp:265
+#: actionmanager.cpp:269
 #, kde-format
 msgctxt "@info:status"
 msgid "Export calendar to file"
 msgstr "თქვენი კალენდრის ფაილში გატანა"
 
-#: actionmanager.cpp:266
+#: actionmanager.cpp:270
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Export your calendar to an iCalendar file"
 msgstr "თქვენი კალენდრის iCalender-ის ფაილში გატანა"
 
-#: actionmanager.cpp:267
+#: actionmanager.cpp:271
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -391,25 +391,25 @@ msgstr ""
 "საშუალებას გაძლევთ, თქვენი სრული კალენდრის კოლექცია ერთ iCalendar-ის ფაილში "
 "გაიტანოთ."
 
-#: actionmanager.cpp:273
+#: actionmanager.cpp:277
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Archive O&ld Incidences…"
 msgstr "ძველი &ინციდენტების დაარქივება…"
 
-#: actionmanager.cpp:274
+#: actionmanager.cpp:278
 #, kde-format
 msgctxt "@info:status"
 msgid "Archive events and to-dos to a file"
 msgstr "მოვლენებისა და გასაკეთებლების დაარქივება ფაილში"
 
-#: actionmanager.cpp:275
+#: actionmanager.cpp:279
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Archive old events and to-dos to an iCalendar file"
 msgstr "დააარქივეთ ძველი მოვლენები და გასაკეთებლები iCalendar-ის ფაილში"
 
-#: actionmanager.cpp:277
+#: actionmanager.cpp:281
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -421,25 +421,25 @@ msgstr ""
 "მოვლენები და გასაკეთებლები, რომლებიც შეგიძლიათ, iCalendar-ის ფაილში "
 "დააარქივოთ.  ისინი წაიშლება არსებული კალენდრის კოლექციიდან."
 
-#: actionmanager.cpp:285
+#: actionmanager.cpp:289
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Pur&ge Completed To-dos"
 msgstr "დასრულებული გასაკეთებლების &მოსუფთავება"
 
-#: actionmanager.cpp:286
+#: actionmanager.cpp:290
 #, kde-format
 msgctxt "@info:status"
 msgid "Purge completed to-dos"
 msgstr "დასრულებული გასაკეთებლების მოსუფთავება"
 
-#: actionmanager.cpp:287
+#: actionmanager.cpp:291
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove completed to-dos from your calendar"
 msgstr "დასრულებული გასაკეთებლების წაშლა თქვენი კალენდრიდან"
 
-#: actionmanager.cpp:289
+#: actionmanager.cpp:293
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -449,32 +449,32 @@ msgstr ""
 "საშუალებას გაძლევთ, თქვენი კალენდრის კოლექციიდან ყველა დასრულებული "
 "გასაკეთებელი წაშალოთ. ეს ქმედება შეუქცევადია!"
 
-#: actionmanager.cpp:326 actionmanager.cpp:625 actionmanager.cpp:1333
-#: actionmanager.cpp:1371
+#: actionmanager.cpp:330 actionmanager.cpp:629 actionmanager.cpp:1337
+#: actionmanager.cpp:1375
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete"
 msgstr "&წაშლა"
 
-#: actionmanager.cpp:343
+#: actionmanager.cpp:347
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "What's &Next"
 msgstr "რა არის &შემდეგი"
 
-#: actionmanager.cpp:344
+#: actionmanager.cpp:348
 #, kde-format
 msgctxt "@info:status"
 msgid "What's Next View"
 msgstr "რა არის შემდეგი - ხედი"
 
-#: actionmanager.cpp:345
+#: actionmanager.cpp:349
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the What's Next View"
 msgstr "რა არის შემდეგი - ხედზე გადართვა"
 
-#: actionmanager.cpp:347
+#: actionmanager.cpp:351
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -488,25 +488,25 @@ msgstr ""
 "ნაჩვენები იქნება ყველა ღია გასაკეთებელი, დანახვით, მხოლოდ თარიღის "
 "ნავიგატორის პანელზე არჩეულ დღეებში არსებულ მოვლენებს დაინახავთ."
 
-#: actionmanager.cpp:355
+#: actionmanager.cpp:359
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Month"
 msgstr "&თვე"
 
-#: actionmanager.cpp:356
+#: actionmanager.cpp:360
 #, kde-format
 msgctxt "@info:status"
 msgid "Month View"
 msgstr "თვის ხედი"
 
-#: actionmanager.cpp:357
+#: actionmanager.cpp:361
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Month View"
 msgstr "თვის ხედზე გადართვა"
 
-#: actionmanager.cpp:359
+#: actionmanager.cpp:363
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -516,25 +516,25 @@ msgstr ""
 "გადართავს თვის ხედზე, რომელიც ყველა მოვლენას და გასაკეთებელს, ნაცნობ, თვის "
 "კალენდრის განლაგების მსგავსად აჩვენებს."
 
-#: actionmanager.cpp:365
+#: actionmanager.cpp:369
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Agenda"
 msgstr "&დღის წესრიგი"
 
-#: actionmanager.cpp:368
+#: actionmanager.cpp:372
 #, kde-format
 msgctxt "@info:status"
 msgid "Agenda View"
 msgstr "დღის წესრიგის ხედი"
 
-#: actionmanager.cpp:369
+#: actionmanager.cpp:373
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Agenda View"
 msgstr "დღის წესრიგის ხედზე გადართვა"
 
-#: actionmanager.cpp:371
+#: actionmanager.cpp:375
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -546,25 +546,25 @@ msgstr ""
 "გასაკეთებლებს, რომლების დროც დადგა, ქრონოლოგიურად დალაგებულს, რამდენიმე "
 "დღით.  თითოეული მოვლენის ხანგრძლივობის ნახვა დღის განრიგში შეგიძლიათ."
 
-#: actionmanager.cpp:378
+#: actionmanager.cpp:382
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Event List"
 msgstr "&მოვლენების სია"
 
-#: actionmanager.cpp:379
+#: actionmanager.cpp:383
 #, kde-format
 msgctxt "@info:status"
 msgid "List View"
 msgstr "სიის ხედი"
 
-#: actionmanager.cpp:380
+#: actionmanager.cpp:384
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the List View"
 msgstr "მოვლენების სიის ხედზე გადართვა"
 
-#: actionmanager.cpp:382
+#: actionmanager.cpp:386
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -575,25 +575,25 @@ msgstr ""
 "ჟურნალის ჩანაწერს, იმ თარიღებისთვის, რომლებიც თარიღის ნავიგატორში აირჩიეთ, "
 "სიის სახით გაჩვენებთ."
 
-#: actionmanager.cpp:388
+#: actionmanager.cpp:392
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&To-do List"
 msgstr "&განრიგის სია"
 
-#: actionmanager.cpp:389
+#: actionmanager.cpp:393
 #, kde-format
 msgctxt "@info:status"
 msgid "To-do List View"
 msgstr "განრგის სიის ხედი"
 
-#: actionmanager.cpp:390
+#: actionmanager.cpp:394
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the To-do List View"
 msgstr "გასაკეთებლების სიის ხედზე გადართვა"
 
-#: actionmanager.cpp:392
+#: actionmanager.cpp:396
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -603,25 +603,25 @@ msgstr ""
 "გადართავს გასაკეთებლების სიის ხედზე, რომელიც წარმოგიდგენთ ადგილს, სადაც "
 "შეგიძლიათ, თვალყური ადევნოთ ამოცანებს, რომლებიც დასასრულებელი გაქვთ."
 
-#: actionmanager.cpp:398
+#: actionmanager.cpp:402
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Journal"
 msgstr "&ჟურნალი"
 
-#: actionmanager.cpp:399
+#: actionmanager.cpp:403
 #, kde-format
 msgctxt "@info:status"
 msgid "Journal View"
 msgstr "ჟურნალის ხედი"
 
-#: actionmanager.cpp:400
+#: actionmanager.cpp:404
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Journal View"
 msgstr "ჟურნალის ხედზე გადართვა"
 
-#: actionmanager.cpp:402
+#: actionmanager.cpp:406
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -631,25 +631,25 @@ msgstr ""
 "გადართავს ჟურნალის ხედზე, რომელიც წარმოგიდგენთ ადგილს, რომელიც თქვენი "
 "გამოცდილებისა თუ გამოძახილის ჩასაწერად შეგიძლიათ, გამიყენოთ."
 
-#: actionmanager.cpp:408
+#: actionmanager.cpp:412
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Time&line"
 msgstr "&დროის ხაზი"
 
-#: actionmanager.cpp:409
+#: actionmanager.cpp:413
 #, kde-format
 msgctxt "@info:status"
 msgid "Timeline View"
 msgstr "დროის ხაზის ხედი"
 
-#: actionmanager.cpp:410
+#: actionmanager.cpp:414
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Timeline View"
 msgstr "დროის ხაზის ხედზე გადართვა"
 
-#: actionmanager.cpp:412
+#: actionmanager.cpp:416
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -659,25 +659,25 @@ msgstr ""
 "გადართავს დროის ხაზის ხედზე, რომლებიც გაჩვენებთ ყველა მოვლენას მონიშნულ "
 "შუალედში, განტის ხედში. თითოეულ კალენდარს ცალ-ცალკე ხაზზე გაჩვენებთ."
 
-#: actionmanager.cpp:421
+#: actionmanager.cpp:425
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Refresh"
 msgstr "&განახლება"
 
-#: actionmanager.cpp:422
+#: actionmanager.cpp:426
 #, kde-format
 msgctxt "@info:status"
 msgid "Refresh"
 msgstr "განახლება"
 
-#: actionmanager.cpp:423
+#: actionmanager.cpp:427
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Refresh the display"
 msgstr "ეკრანის განახლება"
 
-#: actionmanager.cpp:425
+#: actionmanager.cpp:429
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -687,25 +687,25 @@ msgstr ""
 "ეს ქმედება მიმდინარე კალენდრის ხედს განაახლებს და თავიდან დახატავს. ის არ "
 "ასინქრონებს ან განაახლებს კალენდრის საქაღალდეებს."
 
-#: actionmanager.cpp:434
+#: actionmanager.cpp:438
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "F&ilter"
 msgstr "&ფილტრი"
 
-#: actionmanager.cpp:435
+#: actionmanager.cpp:439
 #, kde-format
 msgctxt "@info:status"
 msgid "Filter incidences"
 msgstr "ინციდენტების გაფილტვრა"
 
-#: actionmanager.cpp:436
+#: actionmanager.cpp:440
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Filter incidences from the calendar"
 msgstr "კალენდრიდან ინციდენტების გაფილტვრა"
 
-#: actionmanager.cpp:438
+#: actionmanager.cpp:442
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -716,85 +716,85 @@ msgstr ""
 "ფილტრები უკვე უნდა არსებობდეს. იხილეთ \"ხედის ფილტრების მართვის\" პუნქტი "
 "მორგების მენიუში."
 
-#: actionmanager.cpp:450
+#: actionmanager.cpp:454
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "In Horizontally"
 msgstr "ჰორიზონტალურში"
 
-#: actionmanager.cpp:455
+#: actionmanager.cpp:459
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Out Horizontally"
 msgstr "ჰორიზონტალურიდან"
 
-#: actionmanager.cpp:460
+#: actionmanager.cpp:464
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "In Vertically"
 msgstr "ვერტიკალურში"
 
-#: actionmanager.cpp:465
+#: actionmanager.cpp:469
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Out Vertically"
 msgstr "ვერტიკალურიდან"
 
-#: actionmanager.cpp:474
+#: actionmanager.cpp:478
 #, kde-format
 msgctxt "@action:inmenu Jump to today"
 msgid "To &Today"
 msgstr "&დღემდე"
 
-#: actionmanager.cpp:475
+#: actionmanager.cpp:479
 #, kde-format
 msgctxt "@action:button"
 msgid "Today"
 msgstr "დღეს"
 
-#: actionmanager.cpp:476
+#: actionmanager.cpp:480
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll to Today"
 msgstr "&დღევანდელ დღეზე გადახვევა"
 
-#: actionmanager.cpp:477 widgets/navigatorbar.cpp:38
+#: actionmanager.cpp:481 widgets/navigatorbar.cpp:38
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view to today"
 msgstr "დღევანდელ დღეზე გადახვევა"
 
-#: actionmanager.cpp:478
+#: actionmanager.cpp:482
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Scrolls the current view to today's date."
 msgstr "მიმდინარე ხედის დღევანდელ თარიღზე გადახვევა."
 
-#: actionmanager.cpp:484
+#: actionmanager.cpp:488
 #, kde-format
 msgctxt "@action:inmenu scroll backward"
 msgid "&Backward"
 msgstr "&უკან"
 
-#: actionmanager.cpp:486
+#: actionmanager.cpp:490
 #, kde-format
 msgctxt "@action:button scroll backward"
 msgid "Back"
 msgstr "უკან"
 
-#: actionmanager.cpp:487
+#: actionmanager.cpp:491
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll Backward"
 msgstr "&უკან გადახვევა"
 
-#: actionmanager.cpp:488
+#: actionmanager.cpp:492
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view backward"
 msgstr "ხედის უკან გადახვევა"
 
-#: actionmanager.cpp:490
+#: actionmanager.cpp:494
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -803,31 +803,31 @@ msgid ""
 msgstr ""
 "გადაახვევს უკან დღით, კვირით ან წლით, მიმდინარე კალენდრის ხედის მიხედვით."
 
-#: actionmanager.cpp:497
+#: actionmanager.cpp:501
 #, kde-format
 msgctxt "@action:inmenu scroll forward"
 msgid "&Forward"
 msgstr "&წინ"
 
-#: actionmanager.cpp:499
+#: actionmanager.cpp:503
 #, kde-format
 msgctxt "@action:button scroll forward"
 msgid "Forward"
 msgstr "წინ"
 
-#: actionmanager.cpp:500
+#: actionmanager.cpp:504
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll Forward"
 msgstr "წინ გადახვევა"
 
-#: actionmanager.cpp:501
+#: actionmanager.cpp:505
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view forward"
 msgstr "ხედის წინ გადახვევა"
 
-#: actionmanager.cpp:503
+#: actionmanager.cpp:507
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -836,56 +836,56 @@ msgid ""
 msgstr ""
 "გადაახვევს წინ დღით, კვირით ან წლით, მიმდინარე კალენდრის ხედის მიხედვით."
 
-#: actionmanager.cpp:509
+#: actionmanager.cpp:513
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Day"
 msgstr "&დღე"
 
-#: actionmanager.cpp:510
+#: actionmanager.cpp:514
 #, kde-format
 msgctxt "@action:inmenu agenda view show 1 day at a time"
 msgid "Day"
 msgstr "დღე"
 
-#: actionmanager.cpp:511
+#: actionmanager.cpp:515
 #, kde-format
 msgctxt "@info:status"
 msgid "View 1 day at a time"
 msgstr "ერთბაშად 1 დღის ნახვა"
 
-#: actionmanager.cpp:512
+#: actionmanager.cpp:516
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show 1 day at a time in Agenda View"
 msgstr "დღის განრიგში 1 დღის ჩვენება"
 
-#: actionmanager.cpp:513
+#: actionmanager.cpp:517
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show only 1 day at a time in Agenda View."
 msgstr ""
 "ჩართეთ ეს პარამეტრი, თუ დღის წესრიგის ხედში, მხოლოდ, 1 დღის ნახვა გნებავთ."
 
-#: actionmanager.cpp:520
+#: actionmanager.cpp:524
 #, kde-format
 msgctxt "@action:inmenu agenda view show a few days at a time"
 msgid "&Next Days"
 msgstr "&შემდეგი დღე"
 
-#: actionmanager.cpp:521
+#: actionmanager.cpp:525
 #, kde-format
 msgctxt "@info:status"
 msgid "View a few days at a time"
 msgstr "რამდენიმე დღის ნახვა ერთდროულად"
 
-#: actionmanager.cpp:522
+#: actionmanager.cpp:526
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the next few days at a time in Agenda View"
 msgstr "დღის განრიგში შემდეგი რამდენიმე დღის ჩვენება"
 
-#: actionmanager.cpp:525
+#: actionmanager.cpp:529
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -899,13 +899,13 @@ msgstr ""
 "<interface>ხედები->ზოგადი</interface> ნაჩვენები დღეების რაოდენობის "
 "მოსარგებად."
 
-#: actionmanager.cpp:532
+#: actionmanager.cpp:536
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "W&eek Schedule"
 msgstr "კვირის განრიგი"
 
-#: actionmanager.cpp:533
+#: actionmanager.cpp:537
 #, kde-format
 msgctxt ""
 "@action:inmenu agenda view show the weekly schedule days only (eg. no "
@@ -913,7 +913,7 @@ msgctxt ""
 msgid "Week Schedule"
 msgstr "კვირის განრიგი"
 
-#: actionmanager.cpp:534
+#: actionmanager.cpp:538
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -922,7 +922,7 @@ msgstr ""
 "მთელი კვირის ჩვენება შეიცავს, მხოლოდ, დღეებს, რომლებიც თქვენს ყოველკვირეულ "
 "განრიგშია"
 
-#: actionmanager.cpp:536
+#: actionmanager.cpp:540
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -932,7 +932,7 @@ msgstr ""
 "მთელი კვირის ჩვენება დღის წესრიგის ხედში იმ დღეების ამოღებით, რომლებიც "
 "თქვენს ყოველკვირეულ გეგმაში არაა (ანუ, შაბათკვირა ამოღებულია)"
 
-#: actionmanager.cpp:539
+#: actionmanager.cpp:543
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -949,56 +949,56 @@ msgstr ""
 "<para>როგორც წესი, ეს ხედი განკუთვნილია კვირის საჩვენებლად შაბათ-კვირის "
 "დღეების გარეშე.</para>"
 
-#: actionmanager.cpp:548
+#: actionmanager.cpp:552
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Week"
 msgstr "&კვირა"
 
-#: actionmanager.cpp:549
+#: actionmanager.cpp:553
 #, kde-format
 msgctxt "@action:inmenu agenda view show a week at a time"
 msgid "Week"
 msgstr "კვირა"
 
-#: actionmanager.cpp:550
+#: actionmanager.cpp:554
 #, kde-format
 msgctxt "@info:status"
 msgid "View a week at a time"
 msgstr "კვირის ნახვა"
 
-#: actionmanager.cpp:551
+#: actionmanager.cpp:555
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show 1 week at a time in Agenda View"
 msgstr "დღის წესრიგის ხედში 1 კვირის ჩვენება"
 
-#: actionmanager.cpp:552
+#: actionmanager.cpp:556
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show a week at a time in Agenda View."
 msgstr ""
 "აირჩიეთ ეს პარამეტრი, თუ გნებავთ, დღის წესრიგის ხედში მთელი კვირა გაჩვენოთ."
 
-#: actionmanager.cpp:559
+#: actionmanager.cpp:563
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New E&vent…"
 msgstr "ახალი &მოვლენა…"
 
-#: actionmanager.cpp:560
+#: actionmanager.cpp:564
 #, kde-format
 msgctxt "@info:status"
 msgid "Create a new Event"
 msgstr "ახალი მოვლენის შექმნა"
 
-#: actionmanager.cpp:561
+#: actionmanager.cpp:565
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new Event"
 msgstr "ახალი მოვლენის შექმნა"
 
-#: actionmanager.cpp:563
+#: actionmanager.cpp:567
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1008,25 +1008,25 @@ msgstr ""
 "გაუშვებს ფანჯარას, რომელიც საშუალებას გაძლევთ, შექმნათ, ახალი მოვლენა, "
 "შემხსენებლებით, დამსწრეებით, გამეორებებით და ა.შ."
 
-#: actionmanager.cpp:569
+#: actionmanager.cpp:573
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New &To-do…"
 msgstr "&ახალი განრიგი…"
 
-#: actionmanager.cpp:570
+#: actionmanager.cpp:574
 #, kde-format
 msgctxt "@info:status"
 msgid "Create a new To-do"
 msgstr "ახალი განრიგის შექმნა"
 
-#: actionmanager.cpp:571
+#: actionmanager.cpp:575
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new To-do"
 msgstr "ახალი განრიგის შექმნა"
 
-#: actionmanager.cpp:573
+#: actionmanager.cpp:577
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1036,91 +1036,91 @@ msgstr ""
 "გაუშვებს ფანჯარას, რომელიც საშუალებას გაძლევთ, შექმნათ, ახალი გასაკეთებელი, "
 "შემხსენებლებით, დამსწრეებით, გამეორებებით და ა.შ."
 
-#: actionmanager.cpp:580
+#: actionmanager.cpp:584
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New Su&b-to-do…"
 msgstr "ახალი &ქვეგანრიგი…"
 
-#: actionmanager.cpp:588
+#: actionmanager.cpp:592
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New &Journal…"
 msgstr "&ახალი ჟურნალი…"
 
-#: actionmanager.cpp:589
+#: actionmanager.cpp:593
 #, kde-format
 msgctxt "@info:status"
 msgid "Create a new Journal"
 msgstr "ახალი ჟურნალის შექმნა"
 
-#: actionmanager.cpp:590
+#: actionmanager.cpp:594
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new Journal"
 msgstr "ახალი ჟურნალის შექმნა"
 
-#: actionmanager.cpp:591
+#: actionmanager.cpp:595
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Starts a dialog that allows you to create a new Journal entry."
 msgstr "გაჩვენებთ ფანჯარას, სადაც ახალი ჟურნალის ჩანაწერის შექმნა შეგიძლიათ."
 
-#: actionmanager.cpp:596
+#: actionmanager.cpp:600
 #, kde-format
 msgctxt "@action:inmenu Jump to date"
 msgid "&Pick a Date"
 msgstr "აი&რჩიეთ თარიღი"
 
-#: actionmanager.cpp:597
+#: actionmanager.cpp:601
 #, kde-format
 msgctxt "@action:button"
 msgid "Date"
 msgstr "თარიღი"
 
-#: actionmanager.cpp:598
+#: actionmanager.cpp:602
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll the view to user selected dates"
 msgstr "გადაახვიეთ მომხმარებლის არჩეული თარიღების სანახავად"
 
-#: actionmanager.cpp:599
+#: actionmanager.cpp:603
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view to user selected dates"
 msgstr "გადაახვიეთ მომხმარებლის არჩეული თარიღების სანახავად"
 
-#: actionmanager.cpp:600
+#: actionmanager.cpp:604
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Opens a date selection dialog for quickly navigating the view."
 msgstr "გახსნის თარიღის არჩევის დიალოგს ხედში ადვილი ნავიგაციისთვის."
 
-#: actionmanager.cpp:605
+#: actionmanager.cpp:609
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure View…"
 msgstr "ხედის მორგება…"
 
-#: actionmanager.cpp:606
+#: actionmanager.cpp:610
 #, kde-format
 msgctxt "@action:button"
 msgid "Configure"
 msgstr "მორგება"
 
-#: actionmanager.cpp:607
+#: actionmanager.cpp:611
 #, kde-format
 msgctxt "@info:status"
 msgid "Configure the multi-calendar view"
 msgstr "მრავალკალენდრიანი ხედის მორგება"
 
-#: actionmanager.cpp:608
+#: actionmanager.cpp:612
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Configure the multi-calendar view"
 msgstr "მრავალკალენდრიანი ხედის მორგება"
 
-#: actionmanager.cpp:610
+#: actionmanager.cpp:614
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1133,21 +1133,21 @@ msgstr ""
 "მხარდაჭერილი. იხილეთ ერთზე მეტი კალენდრის პარამეტრები მენიუში ხედები->გეგმის "
 "ხედის მორგება."
 
-#: actionmanager.cpp:617 actionmanager.cpp:1327 actionmanager.cpp:1369
+#: actionmanager.cpp:621 actionmanager.cpp:1331 actionmanager.cpp:1373
 #: koeventpopupmenu.cpp:39
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show"
 msgstr "&ჩვენება"
 
-#: actionmanager.cpp:621 actionmanager.cpp:1330 actionmanager.cpp:1370
+#: actionmanager.cpp:625 actionmanager.cpp:1334 actionmanager.cpp:1374
 #: koeventpopupmenu.cpp:41
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit…"
 msgstr "&ჩასწორება…"
 
-#: actionmanager.cpp:630
+#: actionmanager.cpp:634
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Make Sub-to-do Independent"
@@ -1157,121 +1157,121 @@ msgstr "ქვეგასაკეთებლის დამოუკიდ�
 #. mCalendarView, SLOT(toggleAlarm()),
 #. mACollection, "activate_alarm" );
 #. ************************* SCHEDULE MENU *******************************
-#: actionmanager.cpp:642
+#: actionmanager.cpp:646
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Publish Item Information…"
 msgstr "ელემენტის ინფორმაციის &გამოცემა…"
 
-#: actionmanager.cpp:649
+#: actionmanager.cpp:653
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send &Invitation to Attendees"
 msgstr "დამსწრეებისთვის &მოსაწვევის გაგზავნა"
 
-#: actionmanager.cpp:657
+#: actionmanager.cpp:661
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Re&quest Update"
 msgstr "&განახლების მოთხოვნა"
 
-#: actionmanager.cpp:665
+#: actionmanager.cpp:669
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send &Cancellation to Attendees"
 msgstr "გაუქმების გაგზავნა &დამსწრეებისთვის"
 
-#: actionmanager.cpp:673
+#: actionmanager.cpp:677
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send Status &Update"
 msgstr "სტატუსის &განახლების გაგზავნა"
 
-#: actionmanager.cpp:681
+#: actionmanager.cpp:685
 #, kde-format
 msgctxt "@action:inmenu counter proposal"
 msgid "Request Chan&ge"
 msgstr "ცვლილების &მოთხოვნა"
 
-#: actionmanager.cpp:689
+#: actionmanager.cpp:693
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Mail Free Busy Information…"
 msgstr "თავისუფალი/დაკავებულის ინფორმაციის &ელფოსტით გაგზავნა…"
 
-#: actionmanager.cpp:694
+#: actionmanager.cpp:698
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Send as iCalendar…"
 msgstr "&iCalendar-ის სახით გაგზავნა…"
 
-#: actionmanager.cpp:701
+#: actionmanager.cpp:705
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Upload Free Busy Information"
 msgstr "თავისუფალი/დაკავებულის ინფორმაციის &ატვირთვა"
 
-#: actionmanager.cpp:707
+#: actionmanager.cpp:711
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Address Book"
 msgstr "&მისამართების წიგნი"
 
-#: actionmanager.cpp:715
+#: actionmanager.cpp:719
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Date Navigator"
 msgstr "თარიღის ნავიგატორის ჩვენება"
 
-#: actionmanager.cpp:719
+#: actionmanager.cpp:723
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show To-do List"
 msgstr "განრიგის სიის ჩვენება"
 
-#: actionmanager.cpp:723
+#: actionmanager.cpp:727
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Item Viewer"
 msgstr "ელემენტის დათვალიერების ჩვენება"
 
-#: actionmanager.cpp:739
+#: actionmanager.cpp:743
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Calendar Manager"
 msgstr "კალენდრის მმართველის ჩვენება"
 
-#: actionmanager.cpp:753
+#: actionmanager.cpp:757
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure &Date && Time…"
 msgstr "&თარიღისა და დროის მორგება…"
 
-#: actionmanager.cpp:757
+#: actionmanager.cpp:761
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage View &Filters…"
 msgstr "ხედის &ფილტრების მართვა…"
 
-#: actionmanager.cpp:761
+#: actionmanager.cpp:765
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage T&ags…"
 msgstr "&ჭდეების მართვა…"
 
-#: actionmanager.cpp:768
+#: actionmanager.cpp:772
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "What's new"
 msgstr "რა არის ახალი"
 
-#: actionmanager.cpp:773
+#: actionmanager.cpp:777
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Configure KOrganizer…"
 msgstr "KOrganizer-ის &მორგება…"
 
-#: actionmanager.cpp:853
+#: actionmanager.cpp:857
 #, kde-format
 msgctxt "@info"
 msgid "1 incidence was imported successfully."
@@ -1279,67 +1279,67 @@ msgid_plural "%1 incidences were imported successfully."
 msgstr[0] "1 ინციდენტი წარმატებით იქნა შემოტანილი."
 msgstr[1] "%1 ინციდენტი წარმატებით იქნა შემოტანილი."
 
-#: actionmanager.cpp:856
+#: actionmanager.cpp:860
 #, kde-kuit-format
 msgctxt "@info"
 msgid "There was an error while merging the calendar: <message>%1</message>"
 msgstr "შეცდომა კალენდრების შერწყმისას: <message>%1</message>"
 
-#: actionmanager.cpp:868
+#: actionmanager.cpp:872
 #, kde-format
 msgctxt "@info"
 msgid "New calendar added successfully"
 msgstr "ახალი კალენდრის დამატება წარმატებულია"
 
-#: actionmanager.cpp:870
+#: actionmanager.cpp:874
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Could not add a calendar. Error: <message>%1</message>"
 msgstr "კალენდრის დამატება შეუძლებელია. შეცდომა: <message>%1</message>"
 
-#: actionmanager.cpp:936
+#: actionmanager.cpp:940
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Calendar File to Open"
 msgstr "აირჩიეთ გასახსნელი კალენდრის ფაილი"
 
-#: actionmanager.cpp:972
+#: actionmanager.cpp:976
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Calendar File to Import"
 msgstr "აირჩიეთ შემოსატანი კალენდრს ფაილი"
 
-#: actionmanager.cpp:1004
+#: actionmanager.cpp:1008
 #, kde-kuit-format
 msgctxt "@info"
 msgid "An error occurred: <message>%1 (url: %2)</message>"
 msgstr "შეცდომა: <message>%1 (url: %2)</message>"
 
-#: actionmanager.cpp:1023
+#: actionmanager.cpp:1027
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot upload calendar to <filename>%1</filename>"
 msgstr "კალენდრის <filename>%1</filename>-ზე ატვირთვა შეუძლებელია"
 
-#: actionmanager.cpp:1029
+#: actionmanager.cpp:1033
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Saved calendar <filename>%1</filename>"
 msgstr "კალენდარი <filename>%1</filename> შენახულია"
 
-#: actionmanager.cpp:1072
+#: actionmanager.cpp:1076
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Unable to save calendar to the file <filename>%1</filename>"
 msgstr "კალენდრის ფაილში <filename>%1</filename> შენახვა შეუძლებელია"
 
-#: actionmanager.cpp:1073
+#: actionmanager.cpp:1077
 #, kde-format
 msgctxt "@title:window"
 msgid "Error"
 msgstr "შეცდომა"
 
-#: actionmanager.cpp:1099
+#: actionmanager.cpp:1103
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Next Day"
@@ -1347,73 +1347,73 @@ msgid_plural "&Next %1 Days"
 msgstr[0] "&შემდეგი დღე"
 msgstr[1] "&შემდეგი %1 დღე"
 
-#: actionmanager.cpp:1114
+#: actionmanager.cpp:1118
 #, kde-format
 msgctxt "@info"
 msgid "Could not start control module for date and time format."
 msgstr "დროისა და თარიღის ფორმატის კონტროლის მოდულის გაშვება შეუძლებელია."
 
-#: actionmanager.cpp:1289
+#: actionmanager.cpp:1293
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show Event"
 msgstr "&მოვლენის ჩვენება"
 
-#: actionmanager.cpp:1292
+#: actionmanager.cpp:1296
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit Event…"
 msgstr "&მოვლენის ჩასწორება…"
 
-#: actionmanager.cpp:1295
+#: actionmanager.cpp:1299
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete Event"
 msgstr "მოვლენის &წაშლა"
 
-#: actionmanager.cpp:1303
+#: actionmanager.cpp:1307
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show To-do"
 msgstr "&გეგმის ჩვენება"
 
-#: actionmanager.cpp:1306 kontactplugin/korganizer/todosummarywidget.cpp:393
+#: actionmanager.cpp:1310 kontactplugin/korganizer/todosummarywidget.cpp:393
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit To-do…"
 msgstr "&გეგმის ჩასწორება…"
 
-#: actionmanager.cpp:1309 kontactplugin/korganizer/todosummarywidget.cpp:400
+#: actionmanager.cpp:1313 kontactplugin/korganizer/todosummarywidget.cpp:400
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete To-do"
 msgstr "&გეგმის წაშლა"
 
-#: actionmanager.cpp:1452 actionmanager.cpp:1556
+#: actionmanager.cpp:1456 actionmanager.cpp:1560
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Attach as &link"
 msgstr "&ბმულად მიბმა"
 
-#: actionmanager.cpp:1453 actionmanager.cpp:1557
+#: actionmanager.cpp:1457 actionmanager.cpp:1561
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Attach &inline"
 msgstr "&ხაზშივე მიბმა"
 
-#: actionmanager.cpp:1454
+#: actionmanager.cpp:1458
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Attach inline &without attachments"
 msgstr "ხაზში ჩასმა &მიმაგრების გარეშე"
 
-#: actionmanager.cpp:1456 actionmanager.cpp:1559
+#: actionmanager.cpp:1460 actionmanager.cpp:1563
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "C&ancel"
 msgstr "გაუქმება"
 
-#: actionmanager.cpp:1494
+#: actionmanager.cpp:1498
 #, kde-format
 msgctxt "@info"
 msgid "Removing attachments from an email might invalidate its signature."
@@ -1421,49 +1421,49 @@ msgstr ""
 "ელფოსტიდან მიმაგრებული ფაილების წაშლამ შეიძლება მისი ხელმოწერა არასწორი "
 "გახადოს."
 
-#: actionmanager.cpp:1495
+#: actionmanager.cpp:1499
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove Attachments"
 msgstr "მიმაგრებული ფაილების კოპირება"
 
-#: actionmanager.cpp:1644
+#: actionmanager.cpp:1648
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Undo: %1"
 msgstr "დაბრუნება: %1"
 
-#: actionmanager.cpp:1647
+#: actionmanager.cpp:1651
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Undo"
 msgstr "დაბრუნება"
 
-#: actionmanager.cpp:1657
+#: actionmanager.cpp:1661
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Redo: %1"
 msgstr "გამეორება: %1"
 
-#: actionmanager.cpp:1660
+#: actionmanager.cpp:1664
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Redo"
 msgstr "გამეორება"
 
-#: actionmanager.cpp:1663
+#: actionmanager.cpp:1667
 #, kde-format
 msgctxt "@action:button"
 msgid "Undo"
 msgstr "დაბრუნება"
 
-#: actionmanager.cpp:1674
+#: actionmanager.cpp:1678
 #, kde-kuit-format
 msgctxt "@info"
 msgid "URL <filename>%1</filename> is invalid."
 msgstr "ბმული <filename>%1</filename> არასწორია."
 
-#: actionmanager.cpp:1679
+#: actionmanager.cpp:1683
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1478,19 +1478,19 @@ msgstr ""
 "სამიზნე კალენდარი აირჩიოთ.</para><para>თუ აირჩევთ დამატებას, ახალ კალენდარს "
 "ავტომატურად შეგიქმნით.</para>"
 
-#: actionmanager.cpp:1687
+#: actionmanager.cpp:1691
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Calendar"
 msgstr "კალენდრის შემოტანა"
 
-#: actionmanager.cpp:1688
+#: actionmanager.cpp:1692
 #, kde-format
 msgctxt "@action:button"
 msgid "Merge into existing calendar"
 msgstr "არსებულ კალენდარში შერწყმა"
 
-#: actionmanager.cpp:1689
+#: actionmanager.cpp:1693
 #, kde-format
 msgctxt "@action:button"
 msgid "Add as new calendar"

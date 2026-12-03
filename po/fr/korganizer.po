@@ -24,7 +24,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:08+0000\n"
+"POT-Creation-Date: 2026-12-03 01:03+0000\n"
 "PO-Revision-Date: 2026-10-28 09:01+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -351,7 +351,7 @@ msgctxt "@info:credit"
 msgid "Fester Zigterman"
 msgstr "Fester Zigterman"
 
-#: actionmanager.cpp:135
+#: actionmanager.cpp:136
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -360,31 +360,31 @@ msgstr ""
 "Ceci masquera complètement la barre de menus. Vous pouvez l'afficher à "
 "nouveau en appuyant sur la touche %1."
 
-#: actionmanager.cpp:138
+#: actionmanager.cpp:139
 #, kde-format
 msgctxt "@title:window"
 msgid "Hide menu bar"
 msgstr "Masquer la barre de menus"
 
-#: actionmanager.cpp:252
+#: actionmanager.cpp:256
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Import &Calendar…"
 msgstr "Importer un a&genda..."
 
-#: actionmanager.cpp:253
+#: actionmanager.cpp:257
 #, kde-format
 msgctxt "@info:status"
 msgid "Import a calendar"
 msgstr "Importer un agenda"
 
-#: actionmanager.cpp:254
+#: actionmanager.cpp:258
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Import an iCalendar or vCalendar file"
 msgstr "Importer un fichier iCalendar ou vCalendar"
 
-#: actionmanager.cpp:256
+#: actionmanager.cpp:260
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -394,25 +394,25 @@ msgstr ""
 "Sélectionnez cette option si vous souhaitez importer le contenu d'un fichier "
 "iCalendar ou vCalendar dans votre collection d'agendas actuelle."
 
-#: actionmanager.cpp:264
+#: actionmanager.cpp:268
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Export as &iCalendar…"
 msgstr "Exporter comme un élément &iCalendar..."
 
-#: actionmanager.cpp:265
+#: actionmanager.cpp:269
 #, kde-format
 msgctxt "@info:status"
 msgid "Export calendar to file"
 msgstr "Exporter l'agenda dans un fichier"
 
-#: actionmanager.cpp:266
+#: actionmanager.cpp:270
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Export your calendar to an iCalendar file"
 msgstr "Exporte votre agenda vers un fichier iCalendar"
 
-#: actionmanager.cpp:267
+#: actionmanager.cpp:271
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -421,19 +421,19 @@ msgstr ""
 "Vous permet d'exporter votre collection entière d'agendas dans un fichier "
 "iCalendar."
 
-#: actionmanager.cpp:273
+#: actionmanager.cpp:277
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Archive O&ld Incidences…"
 msgstr "Archiver &les anciennes incidences..."
 
-#: actionmanager.cpp:274
+#: actionmanager.cpp:278
 #, kde-format
 msgctxt "@info:status"
 msgid "Archive events and to-dos to a file"
 msgstr "Archiver les évènements et les tâches à faire dans un fichier"
 
-#: actionmanager.cpp:275
+#: actionmanager.cpp:279
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Archive old events and to-dos to an iCalendar file"
@@ -441,7 +441,7 @@ msgstr ""
 "Archiver les anciens évènements et les tâches à faire dans un fichier "
 "« iCalendar »"
 
-#: actionmanager.cpp:277
+#: actionmanager.cpp:281
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -454,25 +454,25 @@ msgstr ""
 "fichier « iCalendar ». Ils seront supprimés de votre collection d'agendas "
 "existante."
 
-#: actionmanager.cpp:285
+#: actionmanager.cpp:289
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Pur&ge Completed To-dos"
 msgstr "Pur&ger les tâches à faire terminées"
 
-#: actionmanager.cpp:286
+#: actionmanager.cpp:290
 #, kde-format
 msgctxt "@info:status"
 msgid "Purge completed to-dos"
 msgstr "Purger les tâches terminées"
 
-#: actionmanager.cpp:287
+#: actionmanager.cpp:291
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove completed to-dos from your calendar"
 msgstr "Supprime les tâches terminées de votre agenda"
 
-#: actionmanager.cpp:289
+#: actionmanager.cpp:293
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -482,32 +482,32 @@ msgstr ""
 "Vous permet de supprimer toutes les tâches terminées de votre collection "
 "d'agendas. Il est impossible d'annuler cette action !"
 
-#: actionmanager.cpp:326 actionmanager.cpp:625 actionmanager.cpp:1333
-#: actionmanager.cpp:1371
+#: actionmanager.cpp:330 actionmanager.cpp:629 actionmanager.cpp:1337
+#: actionmanager.cpp:1375
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete"
 msgstr "&Supprimer"
 
-#: actionmanager.cpp:343
+#: actionmanager.cpp:347
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "What's &Next"
 msgstr "Quoi de &neuf"
 
-#: actionmanager.cpp:344
+#: actionmanager.cpp:348
 #, kde-format
 msgctxt "@info:status"
 msgid "What's Next View"
 msgstr "Vue « Suite du programme »"
 
-#: actionmanager.cpp:345
+#: actionmanager.cpp:349
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the What's Next View"
 msgstr "Basculer vers la vue Suite du programme"
 
-#: actionmanager.cpp:347
+#: actionmanager.cpp:351
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -521,26 +521,26 @@ msgstr ""
 "les tâches ouvertes seront affichées, mais seuls les évènements des jours "
 "sélectionnés dans la barre latérale du navigateur par date seront affichés."
 
-#: actionmanager.cpp:355
+#: actionmanager.cpp:359
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Month"
 msgstr "&Mois"
 
 # unreviewed-context
-#: actionmanager.cpp:356
+#: actionmanager.cpp:360
 #, kde-format
 msgctxt "@info:status"
 msgid "Month View"
 msgstr "Vue mensuelle"
 
-#: actionmanager.cpp:357
+#: actionmanager.cpp:361
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Month View"
 msgstr "Bascule vers la vue mensuelle"
 
-#: actionmanager.cpp:359
+#: actionmanager.cpp:363
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -550,27 +550,27 @@ msgstr ""
 "Bascule vers la vue mensuelle, qui affiche tous les évènements et tâches à "
 "réaliser sous la forme d'un agenda mensuel classique."
 
-#: actionmanager.cpp:365
+#: actionmanager.cpp:369
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Agenda"
 msgstr "&Agenda"
 
 # unreviewed-context
-#: actionmanager.cpp:368
+#: actionmanager.cpp:372
 #, kde-format
 msgctxt "@info:status"
 msgid "Agenda View"
 msgstr "Vue agenda"
 
 # unreviewed-context
-#: actionmanager.cpp:369
+#: actionmanager.cpp:373
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Agenda View"
 msgstr "Bascule vers la vue agenda"
 
-#: actionmanager.cpp:371
+#: actionmanager.cpp:375
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -582,26 +582,26 @@ msgstr ""
 "une journée ou davantage, dans l'ordre chronologique. Vous pouvez également "
 "consulter la durée de chaque évènement dans l'emploi du temps du jour."
 
-#: actionmanager.cpp:378
+#: actionmanager.cpp:382
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Event List"
 msgstr "Liste des évèn&ements"
 
 # unreviewed-context
-#: actionmanager.cpp:379
+#: actionmanager.cpp:383
 #, kde-format
 msgctxt "@info:status"
 msgid "List View"
 msgstr "Vue liste"
 
-#: actionmanager.cpp:380
+#: actionmanager.cpp:384
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the List View"
 msgstr "Bascule vers la vue liste"
 
-#: actionmanager.cpp:382
+#: actionmanager.cpp:386
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -612,25 +612,25 @@ msgstr ""
 "entrées dans le journal pour les dates sélectionnées dans le navigateur par "
 "date sous forme de liste."
 
-#: actionmanager.cpp:388
+#: actionmanager.cpp:392
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&To-do List"
 msgstr "Liste de &tâches à faire"
 
-#: actionmanager.cpp:389
+#: actionmanager.cpp:393
 #, kde-format
 msgctxt "@info:status"
 msgid "To-do List View"
 msgstr "Vue liste des tâches"
 
-#: actionmanager.cpp:390
+#: actionmanager.cpp:394
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the To-do List View"
 msgstr "Bascule vers la vue liste des tâches"
 
-#: actionmanager.cpp:392
+#: actionmanager.cpp:396
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -640,25 +640,25 @@ msgstr ""
 "Bascule vers la vue liste des tâches, ou vous pouvez suivre les tâches que "
 "vous devez réaliser."
 
-#: actionmanager.cpp:398
+#: actionmanager.cpp:402
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Journal"
 msgstr "&Journal"
 
-#: actionmanager.cpp:399
+#: actionmanager.cpp:403
 #, kde-format
 msgctxt "@info:status"
 msgid "Journal View"
 msgstr "Vue journal"
 
-#: actionmanager.cpp:400
+#: actionmanager.cpp:404
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Journal View"
 msgstr "Bascule vers la vue journal"
 
-#: actionmanager.cpp:402
+#: actionmanager.cpp:406
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -668,25 +668,25 @@ msgstr ""
 "Bascule vers la vue journal, où vous pouvez noter vos réflexions, vos "
 "occurrences ou expériences."
 
-#: actionmanager.cpp:408
+#: actionmanager.cpp:412
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Time&line"
 msgstr "Chrono&logie"
 
-#: actionmanager.cpp:409
+#: actionmanager.cpp:413
 #, kde-format
 msgctxt "@info:status"
 msgid "Timeline View"
 msgstr "Vue chronologique"
 
-#: actionmanager.cpp:410
+#: actionmanager.cpp:414
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Timeline View"
 msgstr "Bascule vers la vue chronologique"
 
-#: actionmanager.cpp:412
+#: actionmanager.cpp:416
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -697,25 +697,25 @@ msgstr ""
 "l'intervalle sélectionné dans un diagramme de Gantt. Chaque agenda est "
 "affiché sur une ligne distincte."
 
-#: actionmanager.cpp:421
+#: actionmanager.cpp:425
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Refresh"
 msgstr "&Rafraichir"
 
-#: actionmanager.cpp:422
+#: actionmanager.cpp:426
 #, kde-format
 msgctxt "@info:status"
 msgid "Refresh"
 msgstr "Rafraichir"
 
-#: actionmanager.cpp:423
+#: actionmanager.cpp:427
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Refresh the display"
 msgstr "Rafraichir l'affichage"
 
-#: actionmanager.cpp:425
+#: actionmanager.cpp:429
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -725,25 +725,25 @@ msgstr ""
 "Cette action rafraichira et redessinera la vue d'agenda actuelle. Elle ne "
 "synchronise pas et ne met pas à jour les dossiers d'agendas."
 
-#: actionmanager.cpp:434
+#: actionmanager.cpp:438
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "F&ilter"
 msgstr "Fi&ltrer"
 
-#: actionmanager.cpp:435
+#: actionmanager.cpp:439
 #, kde-format
 msgctxt "@info:status"
 msgid "Filter incidences"
 msgstr "Filtrer les évènements"
 
-#: actionmanager.cpp:436
+#: actionmanager.cpp:440
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Filter incidences from the calendar"
 msgstr "Filtre les évènements provenant de cet agenda"
 
-#: actionmanager.cpp:438
+#: actionmanager.cpp:442
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -754,85 +754,85 @@ msgstr ""
 "filtres doivent être créés au préalable. Consultez l'option « Gérer les "
 "filtres de vues » dans le menu Configuration."
 
-#: actionmanager.cpp:450
+#: actionmanager.cpp:454
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "In Horizontally"
 msgstr "En dedans horizontalement"
 
-#: actionmanager.cpp:455
+#: actionmanager.cpp:459
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Out Horizontally"
 msgstr "En dehors horizontalement"
 
-#: actionmanager.cpp:460
+#: actionmanager.cpp:464
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "In Vertically"
 msgstr "Zoom avant vertical"
 
-#: actionmanager.cpp:465
+#: actionmanager.cpp:469
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Out Vertically"
 msgstr "En dehors verticalement"
 
-#: actionmanager.cpp:474
+#: actionmanager.cpp:478
 #, kde-format
 msgctxt "@action:inmenu Jump to today"
 msgid "To &Today"
 msgstr "Vers au&jourd'hui"
 
-#: actionmanager.cpp:475
+#: actionmanager.cpp:479
 #, kde-format
 msgctxt "@action:button"
 msgid "Today"
 msgstr "Aujourd'hui"
 
-#: actionmanager.cpp:476
+#: actionmanager.cpp:480
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll to Today"
 msgstr "Aller à aujourd'hui"
 
-#: actionmanager.cpp:477 widgets/navigatorbar.cpp:38
+#: actionmanager.cpp:481 widgets/navigatorbar.cpp:38
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view to today"
 msgstr "Fait défiler la vue jusqu'à aujourd'hui"
 
-#: actionmanager.cpp:478
+#: actionmanager.cpp:482
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Scrolls the current view to today's date."
 msgstr "Fait défiler la vue courante jusqu'à la date d'aujourd'hui."
 
-#: actionmanager.cpp:484
+#: actionmanager.cpp:488
 #, kde-format
 msgctxt "@action:inmenu scroll backward"
 msgid "&Backward"
 msgstr "En a&rrière"
 
-#: actionmanager.cpp:486
+#: actionmanager.cpp:490
 #, kde-format
 msgctxt "@action:button scroll backward"
 msgid "Back"
 msgstr "En arrière"
 
-#: actionmanager.cpp:487
+#: actionmanager.cpp:491
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll Backward"
 msgstr "Revenir en arrière"
 
-#: actionmanager.cpp:488
+#: actionmanager.cpp:492
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view backward"
 msgstr "Faire reculer la vue"
 
-#: actionmanager.cpp:490
+#: actionmanager.cpp:494
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -842,31 +842,31 @@ msgstr ""
 "Fait reculer la vue d'un jour, d'une semaine, d'un mois ou d'une année en "
 "fonction de la vue d'agenda actuelle."
 
-#: actionmanager.cpp:497
+#: actionmanager.cpp:501
 #, kde-format
 msgctxt "@action:inmenu scroll forward"
 msgid "&Forward"
 msgstr "En a&vant"
 
-#: actionmanager.cpp:499
+#: actionmanager.cpp:503
 #, kde-format
 msgctxt "@action:button scroll forward"
 msgid "Forward"
 msgstr "En avant"
 
-#: actionmanager.cpp:500
+#: actionmanager.cpp:504
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll Forward"
 msgstr "Aller en avant"
 
-#: actionmanager.cpp:501
+#: actionmanager.cpp:505
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view forward"
 msgstr "Faire avancer la vue"
 
-#: actionmanager.cpp:503
+#: actionmanager.cpp:507
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -876,31 +876,31 @@ msgstr ""
 "Fait avancer la vue d'un jour, d'une semaine, d'un mois ou d'une année en "
 "fonction de la vue d'agenda actuelle."
 
-#: actionmanager.cpp:509
+#: actionmanager.cpp:513
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Day"
 msgstr "&Jour"
 
-#: actionmanager.cpp:510
+#: actionmanager.cpp:514
 #, kde-format
 msgctxt "@action:inmenu agenda view show 1 day at a time"
 msgid "Day"
 msgstr "Jour"
 
-#: actionmanager.cpp:511
+#: actionmanager.cpp:515
 #, kde-format
 msgctxt "@info:status"
 msgid "View 1 day at a time"
 msgstr "Afficher un jour à la fois"
 
-#: actionmanager.cpp:512
+#: actionmanager.cpp:516
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show 1 day at a time in Agenda View"
 msgstr "Affiche un jour à la fois dans la vue d'agenda"
 
-#: actionmanager.cpp:513
+#: actionmanager.cpp:517
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show only 1 day at a time in Agenda View."
@@ -910,25 +910,25 @@ msgstr ""
 
 # unreviewed-context
 # unreviewed-context
-#: actionmanager.cpp:520
+#: actionmanager.cpp:524
 #, kde-format
 msgctxt "@action:inmenu agenda view show a few days at a time"
 msgid "&Next Days"
 msgstr "Les jours suiva&nts"
 
-#: actionmanager.cpp:521
+#: actionmanager.cpp:525
 #, kde-format
 msgctxt "@info:status"
 msgid "View a few days at a time"
 msgstr "Afficher quelques jours à la fois"
 
-#: actionmanager.cpp:522
+#: actionmanager.cpp:526
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the next few days at a time in Agenda View"
 msgstr "Affiche les quelques jours suivants à la fois dans la vue d'agenda"
 
-#: actionmanager.cpp:525
+#: actionmanager.cpp:529
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -943,13 +943,13 @@ msgstr ""
 "Configuration générale</interface> pour ajuster le nombre de jours à "
 "afficher."
 
-#: actionmanager.cpp:532
+#: actionmanager.cpp:536
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "W&eek Schedule"
 msgstr "&Horaire hebdomadaire"
 
-#: actionmanager.cpp:533
+#: actionmanager.cpp:537
 #, kde-format
 msgctxt ""
 "@action:inmenu agenda view show the weekly schedule days only (eg. no "
@@ -957,7 +957,7 @@ msgctxt ""
 msgid "Week Schedule"
 msgstr "Horaire hebdomadaire"
 
-#: actionmanager.cpp:534
+#: actionmanager.cpp:538
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -966,7 +966,7 @@ msgstr ""
 "Afficher une semaine à la fois en affichant les jours inclus uniquement dans "
 "votre horaire hebdomadaire "
 
-#: actionmanager.cpp:536
+#: actionmanager.cpp:540
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -977,7 +977,7 @@ msgstr ""
 "non inclus dans votre horaire hebdomadaire (Par exemple, les weekends sont "
 "exclus)"
 
-#: actionmanager.cpp:539
+#: actionmanager.cpp:543
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -994,32 +994,32 @@ msgstr ""
 "interface>.<para>Généralement, cet affichage est destiné à l'affichage de la "
 "semaine sans les jours de weekend.</para>"
 
-#: actionmanager.cpp:548
+#: actionmanager.cpp:552
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Week"
 msgstr "&Semaine"
 
-#: actionmanager.cpp:549
+#: actionmanager.cpp:553
 #, kde-format
 msgctxt "@action:inmenu agenda view show a week at a time"
 msgid "Week"
 msgstr "Semaine"
 
-#: actionmanager.cpp:550
+#: actionmanager.cpp:554
 #, kde-format
 msgctxt "@info:status"
 msgid "View a week at a time"
 msgstr "Afficher une semaine à la fois"
 
 # unreviewed-context
-#: actionmanager.cpp:551
+#: actionmanager.cpp:555
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show 1 week at a time in Agenda View"
 msgstr "Affiche une semaine à la fois dans la vue d'agenda"
 
-#: actionmanager.cpp:552
+#: actionmanager.cpp:556
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show a week at a time in Agenda View."
@@ -1027,25 +1027,25 @@ msgstr ""
 "Sélectionnez cette option pour afficher une semaine à la fois dans la vue "
 "d'agenda."
 
-#: actionmanager.cpp:559
+#: actionmanager.cpp:563
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New E&vent…"
 msgstr "Nouvel é&vènement..."
 
-#: actionmanager.cpp:560
+#: actionmanager.cpp:564
 #, kde-format
 msgctxt "@info:status"
 msgid "Create a new Event"
 msgstr "Créer un nouvel évènement"
 
-#: actionmanager.cpp:561
+#: actionmanager.cpp:565
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new Event"
 msgstr "Crée un nouvel évènement"
 
-#: actionmanager.cpp:563
+#: actionmanager.cpp:567
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1055,25 +1055,25 @@ msgstr ""
 "Ouvre une fenêtre qui vous permet de créer un nouvel évènement avec des "
 "rappels, des participants, une périodicité et bien plus encore."
 
-#: actionmanager.cpp:569
+#: actionmanager.cpp:573
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New &To-do…"
 msgstr "Nouvelle &tâche à faire..."
 
-#: actionmanager.cpp:570
+#: actionmanager.cpp:574
 #, kde-format
 msgctxt "@info:status"
 msgid "Create a new To-do"
 msgstr "Créer une nouvelle tâche"
 
-#: actionmanager.cpp:571
+#: actionmanager.cpp:575
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new To-do"
 msgstr "Crée une nouvelle tâche"
 
-#: actionmanager.cpp:573
+#: actionmanager.cpp:577
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1083,31 +1083,31 @@ msgstr ""
 "Ouvre une fenêtre qui vous permet de créer une nouvelle tâche avec des "
 "rappels, des participants, une périodicité et bien plus encore."
 
-#: actionmanager.cpp:580
+#: actionmanager.cpp:584
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New Su&b-to-do…"
 msgstr "Nouvelle sous-tâc&he..."
 
-#: actionmanager.cpp:588
+#: actionmanager.cpp:592
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New &Journal…"
 msgstr "Nouveau &journal..."
 
-#: actionmanager.cpp:589
+#: actionmanager.cpp:593
 #, kde-format
 msgctxt "@info:status"
 msgid "Create a new Journal"
 msgstr "Créer un nouveau journal"
 
-#: actionmanager.cpp:590
+#: actionmanager.cpp:594
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new Journal"
 msgstr "Crée un nouveau journal"
 
-#: actionmanager.cpp:591
+#: actionmanager.cpp:595
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Starts a dialog that allows you to create a new Journal entry."
@@ -1115,31 +1115,31 @@ msgstr ""
 "Ouvre une fenêtre vous permettant de créer une nouvelle entrée dans le "
 "journal."
 
-#: actionmanager.cpp:596
+#: actionmanager.cpp:600
 #, kde-format
 msgctxt "@action:inmenu Jump to date"
 msgid "&Pick a Date"
 msgstr "Sélec&tionnez une date"
 
-#: actionmanager.cpp:597
+#: actionmanager.cpp:601
 #, kde-format
 msgctxt "@action:button"
 msgid "Date"
 msgstr "Date"
 
-#: actionmanager.cpp:598
+#: actionmanager.cpp:602
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll the view to user selected dates"
 msgstr "Fait défiler la vue jusqu'aux dates sélectionnées par l'utilisateur"
 
-#: actionmanager.cpp:599
+#: actionmanager.cpp:603
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view to user selected dates"
 msgstr "Fait défiler la vue jusqu'aux dates sélectionnées par l'utilisateur"
 
-#: actionmanager.cpp:600
+#: actionmanager.cpp:604
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Opens a date selection dialog for quickly navigating the view."
@@ -1148,31 +1148,31 @@ msgstr ""
 "dans la vue."
 
 # unreviewed-context
-#: actionmanager.cpp:605
+#: actionmanager.cpp:609
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure View…"
 msgstr "Configurer l'affichage..."
 
-#: actionmanager.cpp:606
+#: actionmanager.cpp:610
 #, kde-format
 msgctxt "@action:button"
 msgid "Configure"
 msgstr "Configurer"
 
-#: actionmanager.cpp:607
+#: actionmanager.cpp:611
 #, kde-format
 msgctxt "@info:status"
 msgid "Configure the multi-calendar view"
 msgstr "Configurer l'affichage en agendas multiples"
 
-#: actionmanager.cpp:608
+#: actionmanager.cpp:612
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Configure the multi-calendar view"
 msgstr "Configurer l'affichage en agendas multiples"
 
-#: actionmanager.cpp:610
+#: actionmanager.cpp:614
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1185,21 +1185,21 @@ msgstr ""
 "multiples est prise en charge. Veuillez consulter les options des agendas "
 "multiples dans la configuration  Affichage / Affichage d'agendas."
 
-#: actionmanager.cpp:617 actionmanager.cpp:1327 actionmanager.cpp:1369
+#: actionmanager.cpp:621 actionmanager.cpp:1331 actionmanager.cpp:1373
 #: koeventpopupmenu.cpp:39
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show"
 msgstr "Affic&her"
 
-#: actionmanager.cpp:621 actionmanager.cpp:1330 actionmanager.cpp:1370
+#: actionmanager.cpp:625 actionmanager.cpp:1334 actionmanager.cpp:1374
 #: koeventpopupmenu.cpp:41
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit…"
 msgstr "&Édition…"
 
-#: actionmanager.cpp:630
+#: actionmanager.cpp:634
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Make Sub-to-do Independent"
@@ -1209,121 +1209,121 @@ msgstr "Rendre la sous-tâche à faire &indépendante"
 #. mCalendarView, SLOT(toggleAlarm()),
 #. mACollection, "activate_alarm" );
 #. ************************* SCHEDULE MENU *******************************
-#: actionmanager.cpp:642
+#: actionmanager.cpp:646
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Publish Item Information…"
 msgstr "&Publier les informations de l'élément..."
 
-#: actionmanager.cpp:649
+#: actionmanager.cpp:653
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send &Invitation to Attendees"
 msgstr "Envoyer une &invitation aux participants"
 
-#: actionmanager.cpp:657
+#: actionmanager.cpp:661
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Re&quest Update"
 msgstr "&Demander une mise à jour"
 
-#: actionmanager.cpp:665
+#: actionmanager.cpp:669
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send &Cancellation to Attendees"
 msgstr "Envoyer une annulation aux parti&cipants"
 
-#: actionmanager.cpp:673
+#: actionmanager.cpp:677
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send Status &Update"
 msgstr "Envoyer la mise à jo&ur de l'état"
 
-#: actionmanager.cpp:681
+#: actionmanager.cpp:685
 #, kde-format
 msgctxt "@action:inmenu counter proposal"
 msgid "Request Chan&ge"
 msgstr "Demander une &modification"
 
-#: actionmanager.cpp:689
+#: actionmanager.cpp:693
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Mail Free Busy Information…"
 msgstr "Envoyer par courriel les informations de disponibilité..."
 
-#: actionmanager.cpp:694
+#: actionmanager.cpp:698
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Send as iCalendar…"
 msgstr "Envoyer &comme élément « iCalendar »..."
 
-#: actionmanager.cpp:701
+#: actionmanager.cpp:705
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Upload Free Busy Information"
 msgstr "&Envoyer les informations de disponibilité"
 
-#: actionmanager.cpp:707
+#: actionmanager.cpp:711
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Address Book"
 msgstr "Carnet d'&adresses"
 
-#: actionmanager.cpp:715
+#: actionmanager.cpp:719
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Date Navigator"
 msgstr "Afficher le navigateur de dates"
 
-#: actionmanager.cpp:719
+#: actionmanager.cpp:723
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show To-do List"
 msgstr "Afficher la liste des tâches à faire"
 
-#: actionmanager.cpp:723
+#: actionmanager.cpp:727
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Item Viewer"
 msgstr "Afficher l'afficheur des éléments"
 
-#: actionmanager.cpp:739
+#: actionmanager.cpp:743
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Calendar Manager"
 msgstr "Afficher le gestionnaire d'agendas"
 
-#: actionmanager.cpp:753
+#: actionmanager.cpp:757
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure &Date && Time…"
 msgstr "Configurer la &date et l'heure..."
 
-#: actionmanager.cpp:757
+#: actionmanager.cpp:761
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage View &Filters…"
 msgstr "Gérer les &filtres d'affichage..."
 
-#: actionmanager.cpp:761
+#: actionmanager.cpp:765
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage T&ags…"
 msgstr "Gérer les é&tiquettes..."
 
-#: actionmanager.cpp:768
+#: actionmanager.cpp:772
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "What's new"
 msgstr "Quoi de neuf"
 
-#: actionmanager.cpp:773
+#: actionmanager.cpp:777
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Configure KOrganizer…"
 msgstr "&Configurer KOrganizer..."
 
-#: actionmanager.cpp:853
+#: actionmanager.cpp:857
 #, kde-format
 msgctxt "@info"
 msgid "1 incidence was imported successfully."
@@ -1331,50 +1331,50 @@ msgid_plural "%1 incidences were imported successfully."
 msgstr[0] "Une incidence a été importé avec succès."
 msgstr[1] "%1 incidences ont été importés avec succès."
 
-#: actionmanager.cpp:856
+#: actionmanager.cpp:860
 #, kde-kuit-format
 msgctxt "@info"
 msgid "There was an error while merging the calendar: <message>%1</message>"
 msgstr ""
 "Une erreur est survenue lors de la fusion de l'agenda : <message>%1</message>"
 
-#: actionmanager.cpp:868
+#: actionmanager.cpp:872
 #, kde-format
 msgctxt "@info"
 msgid "New calendar added successfully"
 msgstr "Nouvel agenda ajouté avec succès"
 
-#: actionmanager.cpp:870
+#: actionmanager.cpp:874
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Could not add a calendar. Error: <message>%1</message>"
 msgstr "Impossible d'ajouter un agenda. Erreur : <message>%1</message>"
 
-#: actionmanager.cpp:936
+#: actionmanager.cpp:940
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Calendar File to Open"
 msgstr "Sélectionnez le fichier d'agenda à ouvrir"
 
-#: actionmanager.cpp:972
+#: actionmanager.cpp:976
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Calendar File to Import"
 msgstr "Sélectionnez le fichier d'agenda à importer"
 
-#: actionmanager.cpp:1004
+#: actionmanager.cpp:1008
 #, kde-kuit-format
 msgctxt "@info"
 msgid "An error occurred: <message>%1 (url: %2)</message>"
 msgstr "Une erreur est survenue : <message>%1 (URL : %2)</message>"
 
-#: actionmanager.cpp:1023
+#: actionmanager.cpp:1027
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot upload calendar to <filename>%1</filename>"
 msgstr "Impossible d'envoyer l'agenda vers <filename>%1</filename>."
 
-#: actionmanager.cpp:1029
+#: actionmanager.cpp:1033
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Saved calendar <filename>%1</filename>"
@@ -1382,14 +1382,14 @@ msgstr "Agenda enregistré <message>%1</message>"
 
 # unreviewed-context
 # unreviewed-context
-#: actionmanager.cpp:1072
+#: actionmanager.cpp:1076
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Unable to save calendar to the file <filename>%1</filename>"
 msgstr ""
 "Impossible d'enregistrer l'agenda dans le fichier <filename>%1</filename>."
 
-#: actionmanager.cpp:1073
+#: actionmanager.cpp:1077
 #, kde-format
 msgctxt "@title:window"
 msgid "Error"
@@ -1397,7 +1397,7 @@ msgstr "Erreur"
 
 # unreviewed-context
 # unreviewed-context
-#: actionmanager.cpp:1099
+#: actionmanager.cpp:1103
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Next Day"
@@ -1405,74 +1405,74 @@ msgid_plural "&Next %1 Days"
 msgstr[0] "Jour suiva&nt"
 msgstr[1] "%1 jours suiva&nts"
 
-#: actionmanager.cpp:1114
+#: actionmanager.cpp:1118
 #, kde-format
 msgctxt "@info"
 msgid "Could not start control module for date and time format."
 msgstr ""
 "Impossible de démarrer le module contrôlant le format de date et d'heure."
 
-#: actionmanager.cpp:1289
+#: actionmanager.cpp:1293
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show Event"
 msgstr "&Afficher l'évènement"
 
-#: actionmanager.cpp:1292
+#: actionmanager.cpp:1296
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit Event…"
 msgstr "Modifi&er un évènement..."
 
-#: actionmanager.cpp:1295
+#: actionmanager.cpp:1299
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete Event"
 msgstr "&Supprimer un évènement"
 
-#: actionmanager.cpp:1303
+#: actionmanager.cpp:1307
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show To-do"
 msgstr "&Afficher une tâche à faire"
 
-#: actionmanager.cpp:1306 kontactplugin/korganizer/todosummarywidget.cpp:393
+#: actionmanager.cpp:1310 kontactplugin/korganizer/todosummarywidget.cpp:393
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit To-do…"
 msgstr "Modifi&er une tâche à faire..."
 
-#: actionmanager.cpp:1309 kontactplugin/korganizer/todosummarywidget.cpp:400
+#: actionmanager.cpp:1313 kontactplugin/korganizer/todosummarywidget.cpp:400
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete To-do"
 msgstr "&Supprimer une tâche"
 
-#: actionmanager.cpp:1452 actionmanager.cpp:1556
+#: actionmanager.cpp:1456 actionmanager.cpp:1560
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Attach as &link"
 msgstr "Joindre comme &lien"
 
-#: actionmanager.cpp:1453 actionmanager.cpp:1557
+#: actionmanager.cpp:1457 actionmanager.cpp:1561
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Attach &inline"
 msgstr "Joindre de façon &intégrée"
 
-#: actionmanager.cpp:1454
+#: actionmanager.cpp:1458
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Attach inline &without attachments"
 msgstr "Inclure le contenu intégré &sans pièce jointe"
 
-#: actionmanager.cpp:1456 actionmanager.cpp:1559
+#: actionmanager.cpp:1460 actionmanager.cpp:1563
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "C&ancel"
 msgstr "&Annuler"
 
-#: actionmanager.cpp:1494
+#: actionmanager.cpp:1498
 #, kde-format
 msgctxt "@info"
 msgid "Removing attachments from an email might invalidate its signature."
@@ -1480,7 +1480,7 @@ msgstr ""
 "La suppression des pièces jointes d'un courriel pourrait rendre sa signature "
 "non valable."
 
-#: actionmanager.cpp:1495
+#: actionmanager.cpp:1499
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove Attachments"
@@ -1488,43 +1488,43 @@ msgstr "Supprimer les pièces jointes"
 
 # unreviewed-context
 # unreviewed-context
-#: actionmanager.cpp:1644
+#: actionmanager.cpp:1648
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Undo: %1"
 msgstr "Annuler : %1"
 
-#: actionmanager.cpp:1647
+#: actionmanager.cpp:1651
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Undo"
 msgstr "Annuler"
 
-#: actionmanager.cpp:1657
+#: actionmanager.cpp:1661
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Redo: %1"
 msgstr "Refaire : %1"
 
-#: actionmanager.cpp:1660
+#: actionmanager.cpp:1664
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Redo"
 msgstr "Refaire"
 
-#: actionmanager.cpp:1663
+#: actionmanager.cpp:1667
 #, kde-format
 msgctxt "@action:button"
 msgid "Undo"
 msgstr "Annuler"
 
-#: actionmanager.cpp:1674
+#: actionmanager.cpp:1678
 #, kde-kuit-format
 msgctxt "@info"
 msgid "URL <filename>%1</filename> is invalid."
 msgstr "L'URL <filename>%1</filename> est non valable."
 
-#: actionmanager.cpp:1679
+#: actionmanager.cpp:1683
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1539,19 +1539,19 @@ msgstr ""
 "alors, vous pourrez sélectionner l'agenda cible.</para><para>Si vous "
 "sélectionnez de l'ajouter, un nouvel agenda sera créé automatiquement.</para>"
 
-#: actionmanager.cpp:1687
+#: actionmanager.cpp:1691
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Calendar"
 msgstr "Importer un agenda"
 
-#: actionmanager.cpp:1688
+#: actionmanager.cpp:1692
 #, kde-format
 msgctxt "@action:button"
 msgid "Merge into existing calendar"
 msgstr "Fusionner dans un agenda existant"
 
-#: actionmanager.cpp:1689
+#: actionmanager.cpp:1693
 #, kde-format
 msgctxt "@action:button"
 msgid "Add as new calendar"
