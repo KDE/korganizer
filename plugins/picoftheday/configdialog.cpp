@@ -12,6 +12,7 @@
 
 #include <KConfig>
 #include <KLocalizedString>
+#include <kconfig_version.h>
 
 #include <KConfigGroup>
 #include <QButtonGroup>
@@ -92,7 +93,11 @@ void ConfigDialog::save()
     KConfig _config(QStringLiteral("korganizerrc"), KConfig::NoGlobals);
     KConfigGroup config(&_config, QStringLiteral("Calendar/Picoftheday Plugin"));
     config.writeEntry("AspectRatioMode", mAspectRatioGroup->checkedId());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 }
 
 void ConfigDialog::slotOk()

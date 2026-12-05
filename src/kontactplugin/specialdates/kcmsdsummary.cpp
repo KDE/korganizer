@@ -14,6 +14,7 @@
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KPluginFactory>
+#include <kconfig_version.h>
 
 K_PLUGIN_CLASS_WITH_JSON(KCMSDSummary, "kcmsdsummary.json")
 
@@ -112,7 +113,11 @@ void KCMSDSummary::save()
 
     group.writeEntry("SpecialsFromCalendar", mShowSpecialsFromCalBox->isChecked());
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
     setNeedsSave(false);
 }
 

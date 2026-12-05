@@ -12,6 +12,7 @@
 #include <KConfig>
 #include <KLocalizedString>
 #include <QLocale>
+#include <kconfig_version.h>
 
 #include <KConfigGroup>
 #include <QCheckBox>
@@ -89,7 +90,11 @@ void ConfigDialog::save()
     group.writeEntry("ShowParsha", mParshaBox->isChecked());
     group.writeEntry("ShowChol_HaMoed", mCholBox->isChecked());
     group.writeEntry("ShowOmer", mOmerBox->isChecked());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 void ConfigDialog::slotOk()

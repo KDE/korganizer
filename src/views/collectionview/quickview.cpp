@@ -11,6 +11,7 @@
 
 #include <KConfigGroup>
 #include <KSharedConfig>
+#include <kconfig_version.h>
 
 #include <KWindowConfig>
 #include <QDialogButtonBox>
@@ -105,7 +106,11 @@ void Quickview::writeConfig()
     const QList<int> list = mAgendaView->splitter()->sizes();
     group.writeEntry("Separator", list);
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 #include "moc_quickview.cpp"

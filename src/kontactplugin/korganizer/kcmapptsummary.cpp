@@ -13,6 +13,7 @@
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KPluginFactory>
+#include <kconfig_version.h>
 
 #include <QButtonGroup>
 
@@ -115,7 +116,11 @@ void KCMApptSummary::save()
     group.writeEntry("BirthdaysFromCalendar", mShowBirthdaysFromCal->isChecked());
     group.writeEntry("AnniversariesFromCalendar", mShowAnniversariesFromCal->isChecked());
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
     setNeedsSave(false);
 }
 

@@ -42,6 +42,7 @@
 #include <Akonadi/ICalImporter>
 
 #include <KCalendarCore/Person>
+#include <kconfig_version.h>
 
 #include <KIO/FileCopyJob>
 #include <KJobWidgets>
@@ -927,9 +928,21 @@ void ActionManager::writeSettings()
     selectionSaver.saveState(selectionGroup);
 
     KConfigGroup selectionViewGroup = config->group(QStringLiteral("GlobalCollectionView"));
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    selectionGroup.syncNow();
+#else
     selectionGroup.sync();
+#endif
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    selectionViewGroup.syncNow();
+#else
     selectionViewGroup.sync();
+#endif
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config->syncNow();
+#else
     config->sync();
+#endif
 }
 
 void ActionManager::file_open()

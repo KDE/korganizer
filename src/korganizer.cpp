@@ -29,6 +29,7 @@
 #include <KShortcutsDialog>
 #include <KStandardAction>
 #include <KToolBar>
+#include <kconfig_version.h>
 
 #include <QLabel>
 #include <QStatusBar>
@@ -149,7 +150,11 @@ void KOrganizer::writeSettings()
 {
     KSharedConfig::Ptr config = KSharedConfig::openConfig();
     mActionManager->writeSettings();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config->syncNow();
+#else
     config->sync();
+#endif
 }
 
 void KOrganizer::initActions()

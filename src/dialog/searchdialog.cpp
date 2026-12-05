@@ -23,6 +23,7 @@
 #include <KSharedConfig>
 #include <KWindowConfig>
 #include <QWindow>
+#include <kconfig_version.h>
 
 #include <QDialogButtonBox>
 #include <QPushButton>
@@ -363,7 +364,11 @@ void SearchDialog::writeConfig()
     KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(mySearchDialogConfigGroupName));
     KWindowConfig::saveWindowSize(windowHandle(), group);
     m_listView->writeSettings(group);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 
     KSharedConfig::Ptr config = KSharedConfig::openConfig();
     KConfigGroup settings = config->group(QStringLiteral("Search"));
@@ -384,7 +389,11 @@ void SearchDialog::writeConfig()
     settings.writeEntry("DateRangeIncludeAllTodosInsideRange", m_ui->includeUndatedTodos->isChecked());
     settings.writeEntry("DateRangeIncludeAllIncidencesMatchedByViewFilter", m_ui->unfiltered->isChecked());
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config->syncNow();
+#else
     config->sync();
+#endif
 }
 
 void SearchDialog::slotHelpRequested()

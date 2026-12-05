@@ -63,6 +63,7 @@
 #include <KCalendarCore/Exceptions>
 #include <KCalendarCore/FileStorage>
 #include <KCalendarCore/ICalFormat>
+#include <kconfig_version.h>
 
 #include <TextAddonsWidgets/WhatsNewNgDialog>
 
@@ -522,7 +523,11 @@ void CalendarView::writeSettings()
     KConfigGroup viewsConfig(config, QStringLiteral("Views"));
     viewsConfig.writeEntry("ShownDatesCount", mDateNavigator->selectedDates().count());
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config->syncNow();
+#else
     config->sync();
+#endif
 }
 
 void CalendarView::readFilterSettings(KConfig *config)

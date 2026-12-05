@@ -14,6 +14,7 @@
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KPluginFactory>
+#include <kconfig_version.h>
 
 K_PLUGIN_CLASS_WITH_JSON(KCMTodoSummary, "kcmtodosummary.json")
 
@@ -103,7 +104,11 @@ void KCMTodoSummary::save()
     group.writeEntry("OpenEnded", mHideOpenEndedBox->isChecked());
     group.writeEntry("NotStarted", mHideUnstartedBox->isChecked());
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
     setNeedsSave(false);
 }
 
