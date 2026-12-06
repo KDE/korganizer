@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-14 11:15+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2026-10-15 04:28+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -18,62 +18,62 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.10\n"
 
-#: datenums/configdialog.cpp:28
+#: datenums/configdialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Day Numbers"
 msgstr "დღის რიცხვების მორგება"
 
-#: datenums/configdialog.cpp:43
+#: datenums/configdialog.cpp:44
 #, kde-format
 msgctxt "@title:group"
 msgid "Show Date Number"
 msgstr "თარიღის რიცხვის ჩვენება"
 
-#: datenums/configdialog.cpp:48
+#: datenums/configdialog.cpp:49
 #, kde-format
 msgctxt "@option:radio"
 msgid "Show day number"
 msgstr "დღის რიცხვის ჩვენება"
 
-#: datenums/configdialog.cpp:49
+#: datenums/configdialog.cpp:50
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the year's day number"
 msgstr "წელიწადის დღის ნომრის ჩვენება"
 
-#: datenums/configdialog.cpp:50
+#: datenums/configdialog.cpp:51
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show the day number of the current year."
 msgstr "ჩართეთ ეს, თუ გნებავთ მიმდინარე წლის დღის ნომრის ჩვენება."
 
-#: datenums/configdialog.cpp:53
+#: datenums/configdialog.cpp:54
 #, kde-format
 msgctxt "@option:radio"
 msgid "Show days to end of year"
 msgstr "წლის ბოლომდე დარჩენილი დღეების ჩვენება"
 
-#: datenums/configdialog.cpp:54
+#: datenums/configdialog.cpp:55
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the number of days remaining in the year"
 msgstr "ამ წელში დარჩენილი დღეების რაოდენობის ჩვენება"
 
-#: datenums/configdialog.cpp:55
+#: datenums/configdialog.cpp:56
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select this option to show the number of days remaining in the current year."
 msgstr "ჩართეთ ეს, მიმდინარე წელში დარჩენილი დღეების რაოდენობის საჩვენებლად."
 
-#: datenums/configdialog.cpp:58
+#: datenums/configdialog.cpp:59
 #, kde-format
 msgctxt "@option:radio"
 msgid "Show both"
 msgstr "ორივეს ჩვენება"
 
-#: datenums/configdialog.cpp:59
+#: datenums/configdialog.cpp:60
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -81,7 +81,7 @@ msgid ""
 msgstr ""
 "ორივეს, წლის დღის ნომრისა და წელში დარჩენილი დღეების რაოდენობის ჩვენება"
 
-#: datenums/configdialog.cpp:61
+#: datenums/configdialog.cpp:62
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -181,25 +181,25 @@ msgstr ""
 "%1\n"
 "%2"
 
-#: hebrewcalendar/configdialog.cpp:28
+#: hebrewcalendar/configdialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Holidays"
 msgstr "დასვენების დღეების მორგება"
 
-#: hebrewcalendar/configdialog.cpp:42
+#: hebrewcalendar/configdialog.cpp:43
 #, kde-format
 msgctxt "@option:check"
 msgid "Use Israeli holidays"
 msgstr "ისრაელის დასვენების დღეების გამოყენება"
 
-#: hebrewcalendar/configdialog.cpp:43
+#: hebrewcalendar/configdialog.cpp:44
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include Israeli holidays"
 msgstr "ისრაელის დასვენების დღეების ჩასმა"
 
-#: hebrewcalendar/configdialog.cpp:44
+#: hebrewcalendar/configdialog.cpp:45
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -209,55 +209,55 @@ msgstr ""
 "აირჩიეთ ეს პარამეტრი ისრაელის დასვენების დღეების, ნაციონალური, არარელიგიური "
 "დასვენების დღეების ჩათვლით, საჩვენებლად."
 
-#: hebrewcalendar/configdialog.cpp:48
+#: hebrewcalendar/configdialog.cpp:49
 #, kde-format
 msgctxt "@option:check"
 msgid "Show weekly parsha"
 msgstr "ყოველკვირეული თავის ჩვენება"
 
-#: hebrewcalendar/configdialog.cpp:49
+#: hebrewcalendar/configdialog.cpp:50
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include weekly parsha days"
 msgstr "ყოველკვირეული თავის დღეების ჩასმა"
 
-#: hebrewcalendar/configdialog.cpp:50
+#: hebrewcalendar/configdialog.cpp:51
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show weekly parsha days."
 msgstr "ჩართეთ, თუ გნებავთ ყოველკვირეული თავის დღეების ჩვენება."
 
-#: hebrewcalendar/configdialog.cpp:54
+#: hebrewcalendar/configdialog.cpp:55
 #, kde-format
 msgctxt "@option:check"
 msgid "Show day of Omer"
 msgstr "ომერის დღის ჩვენება"
 
-#: hebrewcalendar/configdialog.cpp:55
+#: hebrewcalendar/configdialog.cpp:56
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include days of the Omer"
 msgstr "ომერის დღეების ჩასმა"
 
-#: hebrewcalendar/configdialog.cpp:56
+#: hebrewcalendar/configdialog.cpp:57
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show days of the Omer period."
 msgstr "ჩართეთ, თუ გნებავთ ომერის პერიოდის დღეების ჩვენება."
 
-#: hebrewcalendar/configdialog.cpp:60
+#: hebrewcalendar/configdialog.cpp:61
 #, kde-format
 msgctxt "@option:check"
 msgid "Show Chol HaMoed"
 msgstr "ხოლ ჰამოედის ჩვენება"
 
-#: hebrewcalendar/configdialog.cpp:61
+#: hebrewcalendar/configdialog.cpp:62
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include days of the Chol HaMoed"
 msgstr "ხოლ ჰამოედის დღეების ჩასმა"
 
-#: hebrewcalendar/configdialog.cpp:62
+#: hebrewcalendar/configdialog.cpp:63
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show days of the Chol HaMoed."
@@ -863,31 +863,31 @@ msgstr "ვეიელეხი"
 msgid "Haazinu"
 msgstr "ჰააზინუ"
 
-#: lunarphases/configdialog.cpp:26
+#: lunarphases/configdialog.cpp:27
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Lunar Phases"
 msgstr "მთვარის ფაზების მორგება"
 
-#: lunarphases/configdialog.cpp:41
+#: lunarphases/configdialog.cpp:42
 #, kde-format
 msgctxt "@title:group"
 msgid "Choose your hemisphere"
 msgstr "აირჩიეთ თქვენი ნახევარსფერო"
 
-#: lunarphases/configdialog.cpp:46
+#: lunarphases/configdialog.cpp:47
 #, kde-format
 msgctxt "@option:radio"
 msgid "Northern Hemisphere"
 msgstr "ჩრდილოეთი ნახევარსფერო"
 
-#: lunarphases/configdialog.cpp:47
+#: lunarphases/configdialog.cpp:48
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the lunar phases for the northern hemisphere"
 msgstr "მთვარის ფაზების ჩვენება ჩრდილოეთ ნახევარსფეროსთვის"
 
-#: lunarphases/configdialog.cpp:48
+#: lunarphases/configdialog.cpp:49
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -897,19 +897,19 @@ msgstr ""
 "ჩართეთ ეს პარამეტრი მთვარის ფაზების საჩვენებლად, თუ თქვენ ჩრდილოეთ "
 "ნახევარსფეროში ცხოვრობთ."
 
-#: lunarphases/configdialog.cpp:51
+#: lunarphases/configdialog.cpp:52
 #, kde-format
 msgctxt "@option:radio"
 msgid "Southern Hemisphere"
 msgstr "სამხრეთი ნახევარსფერო"
 
-#: lunarphases/configdialog.cpp:52
+#: lunarphases/configdialog.cpp:53
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the lunar phases for the southern hemisphere"
 msgstr "მთვარის ფაზების ჩვენება სამხრეთ ნახევარსფეროსთვის"
 
-#: lunarphases/configdialog.cpp:53
+#: lunarphases/configdialog.cpp:54
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -930,25 +930,25 @@ msgstr ""
 "შუადღისთვის, სისტემის დროის სარტყლისთვის გამოითვლება. ნახევარმთვარის და "
 "გიბუსის ფაზები ნაჩვენები არაა."
 
-#: picoftheday/configdialog.cpp:28
+#: picoftheday/configdialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Picture of the Day"
 msgstr "მოირგეთ დღის სურათი"
 
-#: picoftheday/configdialog.cpp:42
+#: picoftheday/configdialog.cpp:43
 #, kde-format
 msgctxt "@title:group"
 msgid "Thumbnail Aspect Ratio Mode"
 msgstr "მინიატურის ასპექტის ფარდობის რეჟიმი"
 
-#: picoftheday/configdialog.cpp:46
+#: picoftheday/configdialog.cpp:47
 #, kde-format
 msgctxt "@option:radio"
 msgid "Ignore aspect ratio"
 msgstr "ასპექტის ფარდობის იგნორი"
 
-#: picoftheday/configdialog.cpp:47
+#: picoftheday/configdialog.cpp:48
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -957,7 +957,7 @@ msgstr ""
 "მინიატურის გადიდება საჭიროებისამებრ სივრცის შესავსებად გვერდების ფარდობის "
 "უგულებელყოფით"
 
-#: picoftheday/configdialog.cpp:49
+#: picoftheday/configdialog.cpp:50
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -966,20 +966,20 @@ msgstr ""
 "მინიატურის მასშტაბი თავისუფლად შეიცვლება. ასპექტის ფარდობა შენარჩუნებული არ "
 "იქნება."
 
-#: picoftheday/configdialog.cpp:53
+#: picoftheday/configdialog.cpp:54
 #, kde-format
 msgctxt "@option:radio"
 msgid "Keep aspect ratio"
 msgstr "საწყისი ფარდობის შენარჩუნება"
 
-#: picoftheday/configdialog.cpp:54
+#: picoftheday/configdialog.cpp:55
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scale the thumbnail as large as possible with the same aspect ratio"
 msgstr ""
 "მინიატურის გადიდება რაც შეიძლება დიდად, გვერდების ფარდობის შენარჩუნებით"
 
-#: picoftheday/configdialog.cpp:56
+#: picoftheday/configdialog.cpp:57
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -989,20 +989,20 @@ msgstr ""
 "მინიატურა მითითებულ ოთხკუთხედში ჩასმულ ოთხკუთხედამდე გაიწელება იმხელაზე, "
 "რამხელაც ეს შესაძლებელია, ასპექტის ფარდობის შენარჩუნებით."
 
-#: picoftheday/configdialog.cpp:61
+#: picoftheday/configdialog.cpp:62
 #, kde-format
 msgctxt "@option:radio"
 msgid "Keep aspect ratio by expanding"
 msgstr "ასპექტის ფარდობის შენარჩუნება მათი გაფართოების გზით"
 
-#: picoftheday/configdialog.cpp:62
+#: picoftheday/configdialog.cpp:63
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scale the thumbnail to fill the space, possibly cropping the image"
 msgstr ""
 "მინიატურის მასშტაბი სივრცის შესავსებად, გამოსახულების ამოჭრის შესაძლებლობით"
 
-#: picoftheday/configdialog.cpp:64
+#: picoftheday/configdialog.cpp:65
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""

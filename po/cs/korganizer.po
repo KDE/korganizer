@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:03+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-10-28 22:54+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -332,7 +332,7 @@ msgctxt "@info:credit"
 msgid "Fester Zigterman"
 msgstr "Fester Zigterman"
 
-#: actionmanager.cpp:136
+#: actionmanager.cpp:137
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -340,31 +340,31 @@ msgid ""
 msgstr ""
 "Toto úplně skryje panel nabídky. Můžete ji opětovně zobrazit pomocí %1."
 
-#: actionmanager.cpp:139
+#: actionmanager.cpp:140
 #, kde-format
 msgctxt "@title:window"
 msgid "Hide menu bar"
 msgstr "Skrýt nabídku"
 
-#: actionmanager.cpp:256
+#: actionmanager.cpp:257
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Import &Calendar…"
 msgstr "Importovat &kalendář…"
 
-#: actionmanager.cpp:257
+#: actionmanager.cpp:258
 #, kde-format
 msgctxt "@info:status"
 msgid "Import a calendar"
 msgstr "Importovat kalendář"
 
-#: actionmanager.cpp:258
+#: actionmanager.cpp:259
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Import an iCalendar or vCalendar file"
 msgstr "Importovat soubor iCalendar nebo vCalendar"
 
-#: actionmanager.cpp:260
+#: actionmanager.cpp:261
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -374,25 +374,25 @@ msgstr ""
 "Tuto položku nabídky vyberte, pokud chcete importovat obsah souboru "
 "iCalendar nebo vCalendar do své aktuální sbírky kalendářů."
 
-#: actionmanager.cpp:268
+#: actionmanager.cpp:269
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Export as &iCalendar…"
 msgstr "Exportovat jako &iCalendar…"
 
-#: actionmanager.cpp:269
+#: actionmanager.cpp:270
 #, kde-format
 msgctxt "@info:status"
 msgid "Export calendar to file"
 msgstr "Exportovat kalendář do souboru"
 
-#: actionmanager.cpp:270
+#: actionmanager.cpp:271
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Export your calendar to an iCalendar file"
 msgstr "Exportovat svůj kalendář do souboru iCalendar"
 
-#: actionmanager.cpp:271
+#: actionmanager.cpp:272
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -400,25 +400,25 @@ msgid ""
 msgstr ""
 "Umožňuje exportovat celou sbírku kalendářů do jednoho souboru iCalendar."
 
-#: actionmanager.cpp:277
+#: actionmanager.cpp:278
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Archive O&ld Incidences…"
 msgstr "Archiv starých po&ložek…"
 
-#: actionmanager.cpp:278
+#: actionmanager.cpp:279
 #, kde-format
 msgctxt "@info:status"
 msgid "Archive events and to-dos to a file"
 msgstr "Archivovat události  úkoly do souboru"
 
-#: actionmanager.cpp:279
+#: actionmanager.cpp:280
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Archive old events and to-dos to an iCalendar file"
 msgstr "Archivovat staré události a úkoly do souboru iCalendar"
 
-#: actionmanager.cpp:281
+#: actionmanager.cpp:282
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -430,25 +430,25 @@ msgstr ""
 "události a úkoly, které chcete archivovat do souboru iCalendar.  Budou "
 "odstraněny z vaší stávající sbírky kalendářů."
 
-#: actionmanager.cpp:289
+#: actionmanager.cpp:290
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Pur&ge Completed To-dos"
 msgstr "Proč&istit dokončené úkoly"
 
-#: actionmanager.cpp:290
+#: actionmanager.cpp:291
 #, kde-format
 msgctxt "@info:status"
 msgid "Purge completed to-dos"
 msgstr "Pročistit dokončené úkoly"
 
-#: actionmanager.cpp:291
+#: actionmanager.cpp:292
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove completed to-dos from your calendar"
 msgstr "Odebrat dokončené úkoly z kalendáře"
 
-#: actionmanager.cpp:293
+#: actionmanager.cpp:294
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -458,32 +458,32 @@ msgstr ""
 "Umožňuje odstranit všechny dokončené úkoly z vaší sbírky kalendářů. Tuto "
 "akci nelze vrátit zpět!"
 
-#: actionmanager.cpp:330 actionmanager.cpp:629 actionmanager.cpp:1337
-#: actionmanager.cpp:1375
+#: actionmanager.cpp:331 actionmanager.cpp:630 actionmanager.cpp:1350
+#: actionmanager.cpp:1388
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete"
 msgstr "&Smazat"
 
-#: actionmanager.cpp:347
+#: actionmanager.cpp:348
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "What's &Next"
 msgstr "Co &bude dál"
 
-#: actionmanager.cpp:348
+#: actionmanager.cpp:349
 #, kde-format
 msgctxt "@info:status"
 msgid "What's Next View"
 msgstr "Zobrazení Co bude dál"
 
-#: actionmanager.cpp:349
+#: actionmanager.cpp:350
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the What's Next View"
 msgstr "Přepnout na zobrazení Co bude dál"
 
-#: actionmanager.cpp:351
+#: actionmanager.cpp:352
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -497,25 +497,25 @@ msgstr ""
 "všechny otevřené úkoly, ale pouze události z dní vybraných v postranním "
 "panelu Navigátor."
 
-#: actionmanager.cpp:359
+#: actionmanager.cpp:360
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Month"
 msgstr "&Měsíc"
 
-#: actionmanager.cpp:360
+#: actionmanager.cpp:361
 #, kde-format
 msgctxt "@info:status"
 msgid "Month View"
 msgstr "Zobrazení měsíce"
 
-#: actionmanager.cpp:361
+#: actionmanager.cpp:362
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Month View"
 msgstr "Přepnout na zobrazení měsíce"
 
-#: actionmanager.cpp:363
+#: actionmanager.cpp:364
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -525,25 +525,25 @@ msgstr ""
 "Přepne do měsíčního zobrazení, které zobrazuje všechny události a úkoly ve "
 "známém měsíčním kalendáři."
 
-#: actionmanager.cpp:369
+#: actionmanager.cpp:370
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Agenda"
 msgstr "&Agenda"
 
-#: actionmanager.cpp:372
+#: actionmanager.cpp:373
 #, kde-format
 msgctxt "@info:status"
 msgid "Agenda View"
 msgstr "Zobrazení agendy"
 
-#: actionmanager.cpp:373
+#: actionmanager.cpp:374
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Agenda View"
 msgstr "Přepnout na zobrazení agendy"
 
-#: actionmanager.cpp:375
+#: actionmanager.cpp:376
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -555,25 +555,25 @@ msgstr ""
 "provedení pro jeden nebo více dní, seřazené chronologicky.  Můžete také "
 "vidět délku každé události v denním rozvrhu."
 
-#: actionmanager.cpp:382
+#: actionmanager.cpp:383
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Event List"
 msgstr "S&eznam událostí"
 
-#: actionmanager.cpp:383
+#: actionmanager.cpp:384
 #, kde-format
 msgctxt "@info:status"
 msgid "List View"
 msgstr "Zobrazení seznamu"
 
-#: actionmanager.cpp:384
+#: actionmanager.cpp:385
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the List View"
 msgstr "Přepnout na zobrazení seznamu"
 
-#: actionmanager.cpp:386
+#: actionmanager.cpp:387
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -583,25 +583,25 @@ msgstr ""
 "Přepne do zobrazení seznamu, které zobrazuje všechny vaše úkoly, události a "
 "zápisy do deníku pro data vybraná v Navigátoru jako seznam."
 
-#: actionmanager.cpp:392
+#: actionmanager.cpp:393
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&To-do List"
 msgstr "Se&znam úkolů"
 
-#: actionmanager.cpp:393
+#: actionmanager.cpp:394
 #, kde-format
 msgctxt "@info:status"
 msgid "To-do List View"
 msgstr "Zobrazení úkolů"
 
-#: actionmanager.cpp:394
+#: actionmanager.cpp:395
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the To-do List View"
 msgstr "Přepnout na zobrazení úkolů"
 
-#: actionmanager.cpp:396
+#: actionmanager.cpp:397
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -611,25 +611,25 @@ msgstr ""
 "Přepne do zobrazení seznamu úkolů, kde můžete sledovat úkoly, které je třeba "
 "provést."
 
-#: actionmanager.cpp:402
+#: actionmanager.cpp:403
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Journal"
 msgstr "&Deník"
 
-#: actionmanager.cpp:403
+#: actionmanager.cpp:404
 #, kde-format
 msgctxt "@info:status"
 msgid "Journal View"
 msgstr "Zobrazení deníku"
 
-#: actionmanager.cpp:404
+#: actionmanager.cpp:405
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Journal View"
 msgstr "Přepnout na zobrazení deníku"
 
-#: actionmanager.cpp:406
+#: actionmanager.cpp:407
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -639,25 +639,25 @@ msgstr ""
 "Přepne do zobrazení deníku, kde můžete zaznamenávat své úvahy, události nebo "
 "zážitky."
 
-#: actionmanager.cpp:412
+#: actionmanager.cpp:413
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Time&line"
 msgstr "Časová &osa"
 
-#: actionmanager.cpp:413
+#: actionmanager.cpp:414
 #, kde-format
 msgctxt "@info:status"
 msgid "Timeline View"
 msgstr "Zobrazení časové osy"
 
-#: actionmanager.cpp:414
+#: actionmanager.cpp:415
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Timeline View"
 msgstr "Přepnout na zobrazení časové osy"
 
-#: actionmanager.cpp:416
+#: actionmanager.cpp:417
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -668,25 +668,25 @@ msgstr ""
 "časové období v Ganttově zobrazení. Každý kalendář je zobrazen v samostatném "
 "řádku."
 
-#: actionmanager.cpp:425
+#: actionmanager.cpp:426
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Refresh"
 msgstr "O&bnovit"
 
-#: actionmanager.cpp:426
+#: actionmanager.cpp:427
 #, kde-format
 msgctxt "@info:status"
 msgid "Refresh"
 msgstr "Obnovit"
 
-#: actionmanager.cpp:427
+#: actionmanager.cpp:428
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Refresh the display"
 msgstr "Obnovit zobrazení"
 
-#: actionmanager.cpp:429
+#: actionmanager.cpp:430
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -696,25 +696,25 @@ msgstr ""
 "Tato akce obnoví a překreslí aktuální zobrazení kalendáře. Nesynchronizuje "
 "ani neaktualizuje žádné složky kalendáře."
 
-#: actionmanager.cpp:438
+#: actionmanager.cpp:439
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "F&ilter"
 msgstr "F&iltr"
 
-#: actionmanager.cpp:439
+#: actionmanager.cpp:440
 #, kde-format
 msgctxt "@info:status"
 msgid "Filter incidences"
 msgstr "Filtr položek"
 
-#: actionmanager.cpp:440
+#: actionmanager.cpp:441
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Filter incidences from the calendar"
 msgstr "Filtr položek z kalendáře"
 
-#: actionmanager.cpp:442
+#: actionmanager.cpp:443
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -725,85 +725,85 @@ msgstr ""
 "je nutné nejprve vytvořit. Viz možnost \"Spravovat filtry zobrazení\" v "
 "nabídce Nastavení."
 
-#: actionmanager.cpp:454
+#: actionmanager.cpp:455
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "In Horizontally"
 msgstr "Přiblížit vodorovně"
 
-#: actionmanager.cpp:459
+#: actionmanager.cpp:460
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Out Horizontally"
 msgstr "Oddálit vodorovně"
 
-#: actionmanager.cpp:464
+#: actionmanager.cpp:465
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "In Vertically"
 msgstr "Přiblížit svisle"
 
-#: actionmanager.cpp:469
+#: actionmanager.cpp:470
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Out Vertically"
 msgstr "Oddálit svisle"
 
-#: actionmanager.cpp:478
+#: actionmanager.cpp:479
 #, kde-format
 msgctxt "@action:inmenu Jump to today"
 msgid "To &Today"
 msgstr "Přejí&t na dnešek"
 
-#: actionmanager.cpp:479
+#: actionmanager.cpp:480
 #, kde-format
 msgctxt "@action:button"
 msgid "Today"
 msgstr "Dnes"
 
-#: actionmanager.cpp:480
+#: actionmanager.cpp:481
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll to Today"
 msgstr "Přejít na dnešek"
 
-#: actionmanager.cpp:481 widgets/navigatorbar.cpp:38
+#: actionmanager.cpp:482 widgets/navigatorbar.cpp:38
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view to today"
 msgstr "Přejít na dnešní datum"
 
-#: actionmanager.cpp:482
+#: actionmanager.cpp:483
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Scrolls the current view to today's date."
 msgstr "Posune aktuální zobrazení na dnešní datum."
 
-#: actionmanager.cpp:488
+#: actionmanager.cpp:489
 #, kde-format
 msgctxt "@action:inmenu scroll backward"
 msgid "&Backward"
 msgstr "&Zpět"
 
-#: actionmanager.cpp:490
+#: actionmanager.cpp:491
 #, kde-format
 msgctxt "@action:button scroll backward"
 msgid "Back"
 msgstr "Zpět"
 
-#: actionmanager.cpp:491
+#: actionmanager.cpp:492
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll Backward"
 msgstr "Přejít zpět"
 
-#: actionmanager.cpp:492
+#: actionmanager.cpp:493
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view backward"
 msgstr "Posunout zobrazení zpět"
 
-#: actionmanager.cpp:494
+#: actionmanager.cpp:495
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -813,31 +813,31 @@ msgstr ""
 "Posunout zobrazení zpět o den, týden, měsíc nebo rok, v závislosti na "
 "aktuálním zobrazení kalendáře."
 
-#: actionmanager.cpp:501
+#: actionmanager.cpp:502
 #, kde-format
 msgctxt "@action:inmenu scroll forward"
 msgid "&Forward"
 msgstr "&Vpřed"
 
-#: actionmanager.cpp:503
+#: actionmanager.cpp:504
 #, kde-format
 msgctxt "@action:button scroll forward"
 msgid "Forward"
 msgstr "Vpřed"
 
-#: actionmanager.cpp:504
+#: actionmanager.cpp:505
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll Forward"
 msgstr "Přejít vpřed"
 
-#: actionmanager.cpp:505
+#: actionmanager.cpp:506
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view forward"
 msgstr "Posunout zobrazení vpřed"
 
-#: actionmanager.cpp:507
+#: actionmanager.cpp:508
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -847,56 +847,56 @@ msgstr ""
 "Posunout zobrazení vpřed o den, týden, měsíc nebo rok, v závislosti na "
 "aktuálním zobrazení kalendáře."
 
-#: actionmanager.cpp:513
+#: actionmanager.cpp:514
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Day"
 msgstr "&Den"
 
-#: actionmanager.cpp:514
+#: actionmanager.cpp:515
 #, kde-format
 msgctxt "@action:inmenu agenda view show 1 day at a time"
 msgid "Day"
 msgstr "Den"
 
-#: actionmanager.cpp:515
+#: actionmanager.cpp:516
 #, kde-format
 msgctxt "@info:status"
 msgid "View 1 day at a time"
 msgstr "Zobrazit 1 den najednou"
 
-#: actionmanager.cpp:516
+#: actionmanager.cpp:517
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show 1 day at a time in Agenda View"
 msgstr "Zobrazit 1 den v zobrazení agendy"
 
-#: actionmanager.cpp:517
+#: actionmanager.cpp:518
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show only 1 day at a time in Agenda View."
 msgstr ""
 "Tuto možnost vyberte, chcete-li v zobrazení agendy zobrazit pouze jeden den."
 
-#: actionmanager.cpp:524
+#: actionmanager.cpp:525
 #, kde-format
 msgctxt "@action:inmenu agenda view show a few days at a time"
 msgid "&Next Days"
 msgstr "Další d&ny"
 
-#: actionmanager.cpp:525
+#: actionmanager.cpp:526
 #, kde-format
 msgctxt "@info:status"
 msgid "View a few days at a time"
 msgstr "Zobrazit několik dní najednou"
 
-#: actionmanager.cpp:526
+#: actionmanager.cpp:527
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the next few days at a time in Agenda View"
 msgstr "Zobrazit několik následujících dní najednou v zobrazení agendy"
 
-#: actionmanager.cpp:529
+#: actionmanager.cpp:530
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -910,13 +910,13 @@ msgstr ""
 "placeholder> na stránce nastavení <interface>Zobrazení->Všeobecné</"
 "interface>, abyste upravili počet zobrazených dní."
 
-#: actionmanager.cpp:536
+#: actionmanager.cpp:537
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "W&eek Schedule"
 msgstr "Týd&enní rozvrh"
 
-#: actionmanager.cpp:537
+#: actionmanager.cpp:538
 #, kde-format
 msgctxt ""
 "@action:inmenu agenda view show the weekly schedule days only (eg. no "
@@ -924,7 +924,7 @@ msgctxt ""
 msgid "Week Schedule"
 msgstr "Týdenní rozvrh"
 
-#: actionmanager.cpp:538
+#: actionmanager.cpp:539
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -933,7 +933,7 @@ msgstr ""
 "Zobrazit týden po týdnu a zobrazit pouze dny zahrnuté ve vašem týdenním "
 "rozvrhu"
 
-#: actionmanager.cpp:540
+#: actionmanager.cpp:541
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -943,7 +943,7 @@ msgstr ""
 "Zobrazit týden po týdnu v zobrazení agendy, s výjimkou dnů, které nejsou "
 "zahrnuty ve vašem týdenním rozvrhu (tj. víkendy jsou vyloučeny)"
 
-#: actionmanager.cpp:543
+#: actionmanager.cpp:544
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -959,56 +959,56 @@ msgstr ""
 "<interface>Datum a čas->Místní</interface>. <para>Toto zobrazení je obvykle "
 "určeno k zobrazení týdne bez víkendových dnů.</para>"
 
-#: actionmanager.cpp:552
+#: actionmanager.cpp:553
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Week"
 msgstr "Týde&n"
 
-#: actionmanager.cpp:553
+#: actionmanager.cpp:554
 #, kde-format
 msgctxt "@action:inmenu agenda view show a week at a time"
 msgid "Week"
 msgstr "Týden"
 
-#: actionmanager.cpp:554
+#: actionmanager.cpp:555
 #, kde-format
 msgctxt "@info:status"
 msgid "View a week at a time"
 msgstr "Zobrazit týden najednou"
 
-#: actionmanager.cpp:555
+#: actionmanager.cpp:556
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show 1 week at a time in Agenda View"
 msgstr "Zobrazit 1 týden v zobrazení agendy"
 
-#: actionmanager.cpp:556
+#: actionmanager.cpp:557
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show a week at a time in Agenda View."
 msgstr ""
 "Tuto možnost vyberte, chcete-li v zobrazení agendy zobrazit vždy jeden týden."
 
-#: actionmanager.cpp:563
+#: actionmanager.cpp:564
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New E&vent…"
 msgstr "No&vá událost…"
 
-#: actionmanager.cpp:564
+#: actionmanager.cpp:565
 #, kde-format
 msgctxt "@info:status"
 msgid "Create a new Event"
 msgstr "Vytvořit novou událost"
 
-#: actionmanager.cpp:565
+#: actionmanager.cpp:566
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new Event"
 msgstr "Vytvořit novou událost"
 
-#: actionmanager.cpp:567
+#: actionmanager.cpp:568
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1018,25 +1018,25 @@ msgstr ""
 "Spustí dialogové okno, ve kterém můžete vytvořit novou událost s "
 "připomínkami, účastníky, opakováním a dalšími funkcemi."
 
-#: actionmanager.cpp:573
+#: actionmanager.cpp:574
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New &To-do…"
 msgstr "Nový úko&l…"
 
-#: actionmanager.cpp:574
+#: actionmanager.cpp:575
 #, kde-format
 msgctxt "@info:status"
 msgid "Create a new To-do"
 msgstr "Klikněte pro přidání nového úkolu"
 
-#: actionmanager.cpp:575
+#: actionmanager.cpp:576
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new To-do"
 msgstr "Klikněte pro přidání nového úkolu"
 
-#: actionmanager.cpp:577
+#: actionmanager.cpp:578
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1046,62 +1046,62 @@ msgstr ""
 "Spustí dialogové okno, ve kterém můžete vytvořit nový úkol s připomínkami, "
 "účastníky, opakováním a dalšími funkcemi."
 
-#: actionmanager.cpp:584
+#: actionmanager.cpp:585
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New Su&b-to-do…"
 msgstr "Nový po&dúkol…"
 
-#: actionmanager.cpp:592
+#: actionmanager.cpp:593
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New &Journal…"
 msgstr "Nový &deník…"
 
-#: actionmanager.cpp:593
+#: actionmanager.cpp:594
 #, kde-format
 msgctxt "@info:status"
 msgid "Create a new Journal"
 msgstr "Vytvořit nový deník"
 
-#: actionmanager.cpp:594
+#: actionmanager.cpp:595
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new Journal"
 msgstr "Vytvořit nový deník"
 
-#: actionmanager.cpp:595
+#: actionmanager.cpp:596
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Starts a dialog that allows you to create a new Journal entry."
 msgstr ""
 "Spustí dialogové okno, ve kterém můžete vytvořit nový záznam do deníku."
 
-#: actionmanager.cpp:600
+#: actionmanager.cpp:601
 #, kde-format
 msgctxt "@action:inmenu Jump to date"
 msgid "&Pick a Date"
 msgstr "&Vybrat datum"
 
-#: actionmanager.cpp:601
+#: actionmanager.cpp:602
 #, kde-format
 msgctxt "@action:button"
 msgid "Date"
 msgstr "Datum"
 
-#: actionmanager.cpp:602
+#: actionmanager.cpp:603
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll the view to user selected dates"
 msgstr "Posunout zobrazení na uživatelem vybraná data"
 
-#: actionmanager.cpp:603
+#: actionmanager.cpp:604
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view to user selected dates"
 msgstr "Posunout zobrazení na uživatelem vybraná data"
 
-#: actionmanager.cpp:604
+#: actionmanager.cpp:605
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Opens a date selection dialog for quickly navigating the view."
@@ -1109,31 +1109,31 @@ msgstr ""
 "Otevře dialogové okno pro výběr data, které umožňuje rychlou navigaci v "
 "zobrazení."
 
-#: actionmanager.cpp:609
+#: actionmanager.cpp:610
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure View…"
 msgstr "Nastavit zobrazení…"
 
-#: actionmanager.cpp:610
+#: actionmanager.cpp:611
 #, kde-format
 msgctxt "@action:button"
 msgid "Configure"
 msgstr "Nastavit"
 
-#: actionmanager.cpp:611
+#: actionmanager.cpp:612
 #, kde-format
 msgctxt "@info:status"
 msgid "Configure the multi-calendar view"
 msgstr "Nastavit zobrazení více kalendářů"
 
-#: actionmanager.cpp:612
+#: actionmanager.cpp:613
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Configure the multi-calendar view"
 msgstr "Nastavit zobrazení více kalendářů"
 
-#: actionmanager.cpp:614
+#: actionmanager.cpp:615
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1146,21 +1146,21 @@ msgstr ""
 "Viz možnosti Zobrazení více kalendářů v nastavení Zobrazení->Zobrazení "
 "agendy."
 
-#: actionmanager.cpp:621 actionmanager.cpp:1331 actionmanager.cpp:1373
+#: actionmanager.cpp:622 actionmanager.cpp:1344 actionmanager.cpp:1386
 #: koeventpopupmenu.cpp:39
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show"
 msgstr "&Zobrazit"
 
-#: actionmanager.cpp:625 actionmanager.cpp:1334 actionmanager.cpp:1374
+#: actionmanager.cpp:626 actionmanager.cpp:1347 actionmanager.cpp:1387
 #: koeventpopupmenu.cpp:41
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit…"
 msgstr "&Upravit…"
 
-#: actionmanager.cpp:634
+#: actionmanager.cpp:635
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Make Sub-to-do Independent"
@@ -1170,121 +1170,121 @@ msgstr "Vytvořit sa&mostatný podúkol"
 #. mCalendarView, SLOT(toggleAlarm()),
 #. mACollection, "activate_alarm" );
 #. ************************* SCHEDULE MENU *******************************
-#: actionmanager.cpp:646
+#: actionmanager.cpp:647
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Publish Item Information…"
 msgstr "&Publikovat informace o položce…"
 
-#: actionmanager.cpp:653
+#: actionmanager.cpp:654
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send &Invitation to Attendees"
 msgstr "Ode&slat pozvánku účastníkům"
 
-#: actionmanager.cpp:661
+#: actionmanager.cpp:662
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Re&quest Update"
 msgstr "Žá&dost o aktualizaci"
 
-#: actionmanager.cpp:669
+#: actionmanager.cpp:670
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send &Cancellation to Attendees"
 msgstr "Odeslat &zrušení účastníkům"
 
-#: actionmanager.cpp:677
+#: actionmanager.cpp:678
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send Status &Update"
 msgstr "Odeslat aktualizaci stav&u"
 
-#: actionmanager.cpp:685
+#: actionmanager.cpp:686
 #, kde-format
 msgctxt "@action:inmenu counter proposal"
 msgid "Request Chan&ge"
 msgstr "Žádost o z&měnu"
 
-#: actionmanager.cpp:693
+#: actionmanager.cpp:694
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Mail Free Busy Information…"
 msgstr "Odeslat i&nformace o obsazenosti e-mailem…"
 
-#: actionmanager.cpp:698
+#: actionmanager.cpp:699
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Send as iCalendar…"
 msgstr "&Odeslat jako iCalendar…"
 
-#: actionmanager.cpp:705
+#: actionmanager.cpp:706
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Upload Free Busy Information"
 msgstr "&Nahrát informace o obsazenosti"
 
-#: actionmanager.cpp:711
+#: actionmanager.cpp:712
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Address Book"
 msgstr "Knih&a adres"
 
-#: actionmanager.cpp:719
+#: actionmanager.cpp:720
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Date Navigator"
 msgstr "Zobrazit navigátora"
 
-#: actionmanager.cpp:723
+#: actionmanager.cpp:724
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show To-do List"
 msgstr "Zobrazit seznam úkolů"
 
-#: actionmanager.cpp:727
+#: actionmanager.cpp:728
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Item Viewer"
 msgstr "Zobrazit prohlížeč položek"
 
-#: actionmanager.cpp:743
+#: actionmanager.cpp:744
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Calendar Manager"
 msgstr "Zobrazit správce kalendáře"
 
-#: actionmanager.cpp:757
+#: actionmanager.cpp:758
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure &Date && Time…"
 msgstr "Nastavit da&tum a čas…"
 
-#: actionmanager.cpp:761
+#: actionmanager.cpp:762
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage View &Filters…"
 msgstr "Spravovat &filtry zobrazení…"
 
-#: actionmanager.cpp:765
+#: actionmanager.cpp:766
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage T&ags…"
 msgstr "Spravova&t značky…"
 
-#: actionmanager.cpp:772
+#: actionmanager.cpp:773
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "What's new"
 msgstr "Co je nového"
 
-#: actionmanager.cpp:777
+#: actionmanager.cpp:778
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Configure KOrganizer…"
 msgstr "&Nastavit KOrganizer…"
 
-#: actionmanager.cpp:857
+#: actionmanager.cpp:858
 #, kde-format
 msgctxt "@info"
 msgid "1 incidence was imported successfully."
@@ -1293,67 +1293,67 @@ msgstr[0] "1 položka byla úspěšně importována."
 msgstr[1] "%1 položky byly úspěšně importovány."
 msgstr[2] "%1 položek bylo úspěšně importováno."
 
-#: actionmanager.cpp:860
+#: actionmanager.cpp:861
 #, kde-kuit-format
 msgctxt "@info"
 msgid "There was an error while merging the calendar: <message>%1</message>"
 msgstr "Při slučování kalendáře došlo k chybě: <message>%1</message>"
 
-#: actionmanager.cpp:872
+#: actionmanager.cpp:873
 #, kde-format
 msgctxt "@info"
 msgid "New calendar added successfully"
 msgstr "Nový kalendář byl úspěšně přidán"
 
-#: actionmanager.cpp:874
+#: actionmanager.cpp:875
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Could not add a calendar. Error: <message>%1</message>"
 msgstr "Nelze přidat kalendář. Chyba: <message>%1</message>"
 
-#: actionmanager.cpp:940
+#: actionmanager.cpp:953
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Calendar File to Open"
 msgstr "Vyberte soubor kalendáře k otevření"
 
-#: actionmanager.cpp:976
+#: actionmanager.cpp:989
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Calendar File to Import"
 msgstr "Vyberte soubor kalendáře pro import"
 
-#: actionmanager.cpp:1008
+#: actionmanager.cpp:1021
 #, kde-kuit-format
 msgctxt "@info"
 msgid "An error occurred: <message>%1 (url: %2)</message>"
 msgstr "Došlo k chybě: <message>%1 (url: %2)</message>"
 
-#: actionmanager.cpp:1027
+#: actionmanager.cpp:1040
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot upload calendar to <filename>%1</filename>"
 msgstr "Nelze odeslat kalendář do <filename>%1</filename>"
 
-#: actionmanager.cpp:1033
+#: actionmanager.cpp:1046
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Saved calendar <filename>%1</filename>"
 msgstr "Kalendář do <filename>%1</filename> uložen"
 
-#: actionmanager.cpp:1076
+#: actionmanager.cpp:1089
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Unable to save calendar to the file <filename>%1</filename>"
 msgstr "Kalendář do souboru <filename>%1</filename> nelze uložit"
 
-#: actionmanager.cpp:1077
+#: actionmanager.cpp:1090
 #, kde-format
 msgctxt "@title:window"
 msgid "Error"
 msgstr "Chyba"
 
-#: actionmanager.cpp:1103
+#: actionmanager.cpp:1116
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Next Day"
@@ -1362,121 +1362,121 @@ msgstr[0] "Další de&n"
 msgstr[1] "Další %1 d&ny"
 msgstr[2] "Dalších %1 d&nů"
 
-#: actionmanager.cpp:1118
+#: actionmanager.cpp:1131
 #, kde-format
 msgctxt "@info"
 msgid "Could not start control module for date and time format."
 msgstr "Nelze spustit ovládací modul pro formát data a času."
 
-#: actionmanager.cpp:1293
+#: actionmanager.cpp:1306
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show Event"
 msgstr "&Zobrazit událost"
 
-#: actionmanager.cpp:1296
+#: actionmanager.cpp:1309
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit Event…"
 msgstr "&Upravit událost…"
 
-#: actionmanager.cpp:1299
+#: actionmanager.cpp:1312
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete Event"
 msgstr "&Smazat událost"
 
-#: actionmanager.cpp:1307
+#: actionmanager.cpp:1320
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show To-do"
 msgstr "&Zobrazit úkol"
 
-#: actionmanager.cpp:1310 kontactplugin/korganizer/todosummarywidget.cpp:393
+#: actionmanager.cpp:1323 kontactplugin/korganizer/todosummarywidget.cpp:393
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit To-do…"
 msgstr "&Upravit úkol…"
 
-#: actionmanager.cpp:1313 kontactplugin/korganizer/todosummarywidget.cpp:400
+#: actionmanager.cpp:1326 kontactplugin/korganizer/todosummarywidget.cpp:400
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete To-do"
 msgstr "&Smazat úkol"
 
-#: actionmanager.cpp:1456 actionmanager.cpp:1560
+#: actionmanager.cpp:1469 actionmanager.cpp:1573
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Attach as &link"
 msgstr "Připojit jako &odkaz"
 
-#: actionmanager.cpp:1457 actionmanager.cpp:1561
+#: actionmanager.cpp:1470 actionmanager.cpp:1574
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Attach &inline"
 msgstr "Připojit v&ložený"
 
-#: actionmanager.cpp:1458
+#: actionmanager.cpp:1471
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Attach inline &without attachments"
 msgstr "Připojit vložený &bez příloh"
 
-#: actionmanager.cpp:1460 actionmanager.cpp:1563
+#: actionmanager.cpp:1473 actionmanager.cpp:1576
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "C&ancel"
 msgstr "&Zrušit"
 
-#: actionmanager.cpp:1498
+#: actionmanager.cpp:1511
 #, kde-format
 msgctxt "@info"
 msgid "Removing attachments from an email might invalidate its signature."
 msgstr "Odstranění příloh z e-mailu může zneplatnit jeho podpis."
 
-#: actionmanager.cpp:1499
+#: actionmanager.cpp:1512
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove Attachments"
 msgstr "Odstranit přílohy"
 
-#: actionmanager.cpp:1648
+#: actionmanager.cpp:1661
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Undo: %1"
 msgstr "Zpět: %1"
 
-#: actionmanager.cpp:1651
+#: actionmanager.cpp:1664
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Undo"
 msgstr "Zpět"
 
-#: actionmanager.cpp:1661
+#: actionmanager.cpp:1674
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Redo: %1"
 msgstr "Znovu: %1"
 
-#: actionmanager.cpp:1664
+#: actionmanager.cpp:1677
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Redo"
 msgstr "Znovu"
 
-#: actionmanager.cpp:1667
+#: actionmanager.cpp:1680
 #, kde-format
 msgctxt "@action:button"
 msgid "Undo"
 msgstr "Zpět"
 
-#: actionmanager.cpp:1678
+#: actionmanager.cpp:1691
 #, kde-kuit-format
 msgctxt "@info"
 msgid "URL <filename>%1</filename> is invalid."
 msgstr "URL <filename>%1</filename> je neplatná."
 
-#: actionmanager.cpp:1683
+#: actionmanager.cpp:1696
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1492,19 +1492,19 @@ msgstr ""
 "para><para>Pokud vyberete možnost přidat, bude pro vás automaticky vytvořen "
 "nový kalendář.</para>"
 
-#: actionmanager.cpp:1691
+#: actionmanager.cpp:1704
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Calendar"
 msgstr "Importovat kalendář"
 
-#: actionmanager.cpp:1692
+#: actionmanager.cpp:1705
 #, kde-format
 msgctxt "@action:button"
 msgid "Merge into existing calendar"
 msgstr "Sloučit do stávajícího kalendáře"
 
-#: actionmanager.cpp:1693
+#: actionmanager.cpp:1706
 #, kde-format
 msgctxt "@action:button"
 msgid "Add as new calendar"
@@ -1759,7 +1759,7 @@ msgctxt "@info"
 msgid "Delete calendar failed: <message>%1</message>"
 msgstr "Odstranění kalendáře se nezdařilo: <message>%1</message>"
 
-#: calendarview.cpp:269
+#: calendarview.cpp:270
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1770,7 +1770,7 @@ msgstr ""
 "událost, úkol, nebo záznam v deníku, abyste si zde mohli prohlédnout jeho "
 "podrobnosti.</para>"
 
-#: calendarview.cpp:273
+#: calendarview.cpp:274
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1780,19 +1780,19 @@ msgstr ""
 "Zde si můžete prohlédnout podrobnosti událostí, záznamů v deníku nebo úkolů "
 "vybraných v hlavním okně aplikace KOrganizer."
 
-#: calendarview.cpp:708
+#: calendarview.cpp:713
 #, kde-format
 msgctxt "@info/plain"
 msgid "Todo completed: %1 (%2)"
 msgstr "Úkoly dokončeny: %1 (%2)"
 
-#: calendarview.cpp:717
+#: calendarview.cpp:722
 #, kde-format
 msgctxt "@info/plain"
 msgid "Journal of %1"
 msgstr "Deník z %1"
 
-#: calendarview.cpp:766
+#: calendarview.cpp:771
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1802,99 +1802,99 @@ msgstr ""
 "Položka <resource>%1</resource> je filtrována podle vašich aktuálních "
 "pravidel filtrování, proto bude skryta a nezobrazí se v zobrazení."
 
-#: calendarview.cpp:846 kontactplugin/korganizer/apptsummarywidget.cpp:230
+#: calendarview.cpp:851 kontactplugin/korganizer/apptsummarywidget.cpp:230
 #: kontactplugin/korganizer/todosummarywidget.cpp:359
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to permanently remove the item \"%1\"?"
 msgstr "Opravdu chcete trvale odstranit položku \"%1\"?"
 
-#: calendarview.cpp:847 kontactplugin/korganizer/apptsummarywidget.cpp:231
+#: calendarview.cpp:852 kontactplugin/korganizer/apptsummarywidget.cpp:231
 #: kontactplugin/korganizer/todosummarywidget.cpp:360
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Item?"
 msgstr "Smazat položku?"
 
-#: calendarview.cpp:922
+#: calendarview.cpp:927
 #, kde-format
 msgctxt "@info"
 msgid "Paste failed: unable to determine a valid target date."
 msgstr "Vložení se nezdařilo: nelze určit platné cílové datum."
 
-#: calendarview.cpp:1338
+#: calendarview.cpp:1343
 #, kde-format
 msgctxt "@info/plain"
 msgid "Make sub-to-dos independent"
 msgstr "Udělat podúkoly nezávislými"
 
-#: calendarview.cpp:1392
+#: calendarview.cpp:1397
 #, kde-format
 msgctxt "@info/plain"
 msgid "Toggle Reminder"
 msgstr "Přepnout upomínky"
 
-#: calendarview.cpp:1397
+#: calendarview.cpp:1402
 #, kde-kuit-format
 msgctxt "@info alarm enabled"
 msgid "<message>%1</message> reminder is enabled"
 msgstr "Upomínka na <message>%1</message> je povolena"
 
-#: calendarview.cpp:1399
+#: calendarview.cpp:1404
 #, kde-kuit-format
 msgctxt "@info alarm disabled"
 msgid "<message>%1</message> reminder is disabled"
 msgstr "Upomínka na <message>%1</message> je deaktivována"
 
-#: calendarview.cpp:1402
+#: calendarview.cpp:1407
 #, kde-kuit-format
 msgctxt "@info alarm toggle failed"
 msgid "<message>%1</message> reminder toggle failed"
 msgstr "<message>%1</message> – přepnutí připomenutí se nezdařilo"
 
-#: calendarview.cpp:1433 calendarview.cpp:1491
+#: calendarview.cpp:1438 calendarview.cpp:1496
 #, kde-format
 msgctxt "@info/plain"
 msgid "Toggle To-do Completed"
 msgstr "Přepnout úkoly na hotové"
 
-#: calendarview.cpp:1437
+#: calendarview.cpp:1442
 #, kde-kuit-format
 msgctxt "@info percentage completed"
 msgid "To-do <message>%1</message> %2 percent completed"
 msgstr "Úkol <message>%1</message> z %2 procent dokončen"
 
-#: calendarview.cpp:1440
+#: calendarview.cpp:1445
 #, kde-kuit-format
 msgctxt "@info completed"
 msgid "To-do <message>%1</message> failed to change completion"
 msgstr "Úkol <message>%1</message> se nepodařilo změnit"
 
-#: calendarview.cpp:1543
+#: calendarview.cpp:1548
 #, kde-format
 msgctxt "@info"
 msgid "\"%1\" was successfully copied to %2."
 msgstr "\"%1\" byl úspěšně zkopírován do %2."
 
-#: calendarview.cpp:1544
+#: calendarview.cpp:1549
 #, kde-format
 msgctxt "@title:window"
 msgid "Copying Succeeded"
 msgstr "Kopírování úspěšné"
 
-#: calendarview.cpp:1548
+#: calendarview.cpp:1553
 #, kde-format
 msgctxt "@info"
 msgid "Unable to copy the item \"%1\" to %2."
 msgstr "Nelze zkopírovat položku \"%1\" do %2."
 
-#: calendarview.cpp:1549 calendarview.cpp:2527
+#: calendarview.cpp:1554 calendarview.cpp:2532
 #, kde-format
 msgctxt "@title:window"
 msgid "Copying Failed"
 msgstr "Kopírování selhalo"
 
-#: calendarview.cpp:1608
+#: calendarview.cpp:1613
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1904,50 +1904,50 @@ msgstr ""
 "Nelze odstranit položku \"%1\" z původního kalendáře. Kopie této položky "
 "však byla umístěna do %2"
 
-#: calendarview.cpp:1612 calendarview.cpp:1628 calendarview.cpp:2562
+#: calendarview.cpp:1617 calendarview.cpp:1633 calendarview.cpp:2567
 #, kde-format
 msgctxt "@title:window"
 msgid "Moving Failed"
 msgstr "Přesun selhal"
 
-#: calendarview.cpp:1617
+#: calendarview.cpp:1622
 #, kde-format
 msgctxt "@info"
 msgid "\"%1\" was successfully moved from %2 to %3."
 msgstr "\"%1\" bylo úspěšně přesunuto z %2 do %3."
 
-#: calendarview.cpp:1618
+#: calendarview.cpp:1623
 #, kde-format
 msgctxt "@title:window"
 msgid "Moving Succeeded"
 msgstr "Přesun úspěšný"
 
-#: calendarview.cpp:1624
+#: calendarview.cpp:1629
 #, kde-format
 msgctxt "@info"
 msgid "Unable to add the item \"%1\" into %2. This item has not been moved."
 msgstr "Nelze přidat položku \"%1\" do %2. Tato položka nebyla přesunuta."
 
-#: calendarview.cpp:1663
+#: calendarview.cpp:1668
 #, kde-format
 msgctxt "@info"
 msgid "Do you want to dissociate the occurrence on %1 from the recurrence?"
 msgstr "Chcete oddělit výskyt v %1 od opakování?"
 
-#: calendarview.cpp:1667 calendarview.cpp:1680 calendarview.cpp:2343
-#: calendarview.cpp:2402 calendarview.cpp:2432
+#: calendarview.cpp:1672 calendarview.cpp:1685 calendarview.cpp:2348
+#: calendarview.cpp:2407 calendarview.cpp:2437
 #, kde-format
 msgctxt "@title:window"
 msgid "KOrganizer Confirmation"
 msgstr "KOrganizer - potvrzení"
 
-#: calendarview.cpp:1668
+#: calendarview.cpp:1673
 #, kde-format
 msgctxt "@action:button"
 msgid "&Dissociate"
 msgstr "O&ddělit"
 
-#: calendarview.cpp:1675
+#: calendarview.cpp:1680
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1956,79 +1956,79 @@ msgid ""
 msgstr ""
 "Chcete oddělit výskyt v %1 od opakování nebo také oddělit budoucí výskyty?"
 
-#: calendarview.cpp:1681
+#: calendarview.cpp:1686
 #, kde-format
 msgctxt "@action:button"
 msgid "&Only Dissociate This One"
 msgstr "&Oddělit pouze tento jeden"
 
-#: calendarview.cpp:1682
+#: calendarview.cpp:1687
 #, kde-format
 msgctxt "@action:button"
 msgid "&Also Dissociate Future Ones"
 msgstr "Oddělit t&aké budoucí"
 
-#: calendarview.cpp:1700
+#: calendarview.cpp:1705
 #, kde-format
 msgctxt "@info/plain"
 msgid "Dissociate future occurrences"
 msgstr "Oddělit budoucí výskyty"
 
-#: calendarview.cpp:1702
+#: calendarview.cpp:1707
 #, kde-format
 msgctxt "@info/plain"
 msgid "Dissociate occurrence"
 msgstr "Oddělit výskyt"
 
-#: calendarview.cpp:1709
+#: calendarview.cpp:1714
 #, kde-format
 msgctxt "@info"
 msgid "Dissociating the future occurrences failed."
 msgstr "Oddělení budoucích výskytů selhalo."
 
-#: calendarview.cpp:1709 calendarview.cpp:1711
+#: calendarview.cpp:1714 calendarview.cpp:1716
 #, kde-format
 msgctxt "@title:window"
 msgid "Dissociating Failed"
 msgstr "Oddělení selhalo"
 
-#: calendarview.cpp:1711
+#: calendarview.cpp:1716
 #, kde-format
 msgctxt "@info"
 msgid "Dissociating the occurrence failed."
 msgstr "Oddělení výskytu se nezdařilo."
 
-#: calendarview.cpp:1854
+#: calendarview.cpp:1859
 #, kde-format
 msgctxt "@title:window"
 msgid "KOrganizer"
 msgstr "KOrganizer"
 
-#: calendarview.cpp:1873
+#: calendarview.cpp:1878
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Calendar to File"
 msgstr "Exportovat kalendář do souboru"
 
-#: calendarview.cpp:1886
+#: calendarview.cpp:1891
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Do you want to overwrite <filename>%1</filename>?"
 msgstr "Chcete přepsat <filename>%1</filename>?"
 
-#: calendarview.cpp:1887
+#: calendarview.cpp:1892
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Calendar"
 msgstr "Exportovat kalendář"
 
-#: calendarview.cpp:1901
+#: calendarview.cpp:1906
 #, kde-format
 msgctxt "@info save failure cause unknown"
 msgid "Reason unknown"
 msgstr "Neznámý důvod"
 
-#: calendarview.cpp:1903
+#: calendarview.cpp:1908
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2036,13 +2036,13 @@ msgid ""
 msgstr ""
 "Nelze zapsat soubor iCalendar <filename>%1</filename>: <message>%2</message>"
 
-#: calendarview.cpp:2012 calendarview.cpp:2057
+#: calendarview.cpp:2017 calendarview.cpp:2062
 #, kde-format
 msgctxt "@info/plain"
 msgid "No filter"
 msgstr "Žádný filtr"
 
-#: calendarview.cpp:2338
+#: calendarview.cpp:2343
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2054,19 +2054,19 @@ msgstr ""
 "položku a všechny její podúkoly učinit nezávislými, nebo ji smazat i se "
 "všemi podúkoly?"
 
-#: calendarview.cpp:2344
+#: calendarview.cpp:2349
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete Only This"
 msgstr "Smazat pouze tuto"
 
-#: calendarview.cpp:2345 calendarview.cpp:2403
+#: calendarview.cpp:2350 calendarview.cpp:2408
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete All"
 msgstr "Smazat vše"
 
-#: calendarview.cpp:2377
+#: calendarview.cpp:2382
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2076,13 +2076,13 @@ msgstr ""
 "Položka <resource>%1</resource> je označena jako pouze pro čtení a nelze ji "
 "odstranit; pravděpodobně patří do kalendáře pouze pro čtení."
 
-#: calendarview.cpp:2380
+#: calendarview.cpp:2385
 #, kde-format
 msgctxt "@title:window"
 msgid "Removing not possible"
 msgstr "Odstranění není možné"
 
-#: calendarview.cpp:2399
+#: calendarview.cpp:2404
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2092,13 +2092,13 @@ msgstr ""
 "Položka kalendáře <resource>%1</resource> se opakuje v několika termínech. "
 "Opravdu ji chcete smazat i se všemi opakováními?"
 
-#: calendarview.cpp:2410
+#: calendarview.cpp:2415
 #, kde-format
 msgctxt "@action:button"
 msgid "Also Delete &Future"
 msgstr "Smazat i &budoucí"
 
-#: calendarview.cpp:2414
+#: calendarview.cpp:2419
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2109,7 +2109,7 @@ msgstr ""
 "Položka kalendáře <resource>%1</resource> se opakuje v několika termínech. "
 "Chcete smazat pouze aktuální termín %2, budoucí termíny nebo všechny termíny?"
 
-#: calendarview.cpp:2421
+#: calendarview.cpp:2426
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2119,25 +2119,25 @@ msgstr ""
 "Položka kalendáře <resource>%1</resource> se opakuje v několika termínech. "
 "Chcete smazat pouze aktuální termín %2 nebo všechny termíny?"
 
-#: calendarview.cpp:2433
+#: calendarview.cpp:2438
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete C&urrent"
 msgstr "Smazat so&učasnou"
 
-#: calendarview.cpp:2435
+#: calendarview.cpp:2440
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete &All"
 msgstr "Sm&azat vše"
 
-#: calendarview.cpp:2466 calendarview.cpp:2473
+#: calendarview.cpp:2471 calendarview.cpp:2478
 #, kde-format
 msgctxt "@info/plain"
 msgid "Delete \"%1\""
 msgstr "Smazat \"%1\""
 
-#: calendarview.cpp:2505
+#: calendarview.cpp:2510
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -2146,49 +2146,49 @@ msgstr ""
 "Všechny kalendáře jsou ve Správci kalendářů nezaškrtnuté. Žádné úkoly nebyly "
 "smazány."
 
-#: calendarview.cpp:2510 calendarview.cpp:2792
+#: calendarview.cpp:2515 calendarview.cpp:2797
 #, kde-format
 msgctxt "@info"
 msgid "There are no completed to-dos to purge."
 msgstr "Neexistují žádné dokončené úkoly, které by bylo možné odstranit."
 
-#: calendarview.cpp:2515
+#: calendarview.cpp:2520
 #, kde-format
 msgctxt "@info"
 msgid "Delete all completed to-dos from checked calendars?"
 msgstr "Smazat všechny dokončené úkoly z označených kalendářů?"
 
-#: calendarview.cpp:2516
+#: calendarview.cpp:2521
 #, kde-format
 msgctxt "@title:window"
 msgid "Purge To-dos"
 msgstr "Pročistit úkoly"
 
-#: calendarview.cpp:2517
+#: calendarview.cpp:2522
 #, kde-format
 msgctxt "@action:button"
 msgid "Purge"
 msgstr "Pročištění"
 
-#: calendarview.cpp:2527
+#: calendarview.cpp:2532
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Unable to copy item <resource>%1</resource>."
 msgstr "Nelze zkopírovat položku <resource>%1</resource>."
 
-#: calendarview.cpp:2562
+#: calendarview.cpp:2567
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Unable to move item <resource>%1</resource>."
 msgstr "Nelze přesunout položku <resource>%1</resource>."
 
-#: calendarview.cpp:2784
+#: calendarview.cpp:2789
 #, kde-kuit-format
 msgctxt "@info"
 msgid "0 completed to-dos were purged.<nl/>"
 msgstr "Nebyly odstraněny žádné dokončené úkoly.<nl/>"
 
-#: calendarview.cpp:2786 calendarview.cpp:2797
+#: calendarview.cpp:2791 calendarview.cpp:2802
 #, kde-format, kde-kuit-format
 msgctxt "@info"
 msgid "%1 to-do was ignored because it has uncompleted or read-only children."
@@ -2203,7 +2203,7 @@ msgstr[2] ""
 "%1 úkolů bylo ignorováno, protože mají podúkoly nedokončené nebo pouze pro "
 "čtení."
 
-#: calendarview.cpp:2790 calendarview.cpp:2795
+#: calendarview.cpp:2795 calendarview.cpp:2800
 #, kde-format
 msgctxt "@info"
 msgid "%1 completed to-do was purged."
@@ -2212,13 +2212,13 @@ msgstr[0] "%1 dokončený úkol byl odstraněn."
 msgstr[1] "%1 dokončené úkoly byly odstraněny."
 msgstr[2] "%1 dokončených úkolů bylo odstraněno."
 
-#: calendarview.cpp:2802
+#: calendarview.cpp:2807
 #, kde-kuit-format
 msgctxt "@info"
 msgid "An error occurred while purging completed to-dos: <message>%1</message>"
 msgstr "Při mazání dokončených úkolů došlo k chybě: <message>%1</message>"
 
-#: calendarview.cpp:2863
+#: calendarview.cpp:2868
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2230,7 +2230,7 @@ msgstr ""
 "<para>Chcete-li zobrazit nově vytvořenou událost, povolte její kalendář ve "
 "správci kalendáře.</para>"
 
-#: calendarview.cpp:2867
+#: calendarview.cpp:2872
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2511,31 +2511,31 @@ msgstr ""
 "zobrazí zobrazení úkolů, agendy nebo deníku (podle situace) a obrazovka se "
 "posune tak, aby byla událost viditelná."
 
-#: dialog/searchdialog.cpp:40
+#: dialog/searchdialog.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Find in Calendars"
 msgstr "Najít v kalendářích"
 
-#: dialog/searchdialog.cpp:73
+#: dialog/searchdialog.cpp:74
 #, kde-format
 msgctxt "@action:button search in calendar"
 msgid "&Search"
 msgstr "&Hledat"
 
-#: dialog/searchdialog.cpp:75
+#: dialog/searchdialog.cpp:76
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Start the search"
 msgstr "Spustit vyhledávání"
 
-#: dialog/searchdialog.cpp:76
+#: dialog/searchdialog.cpp:77
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Press this button to start the search."
 msgstr "Stiskněte toto tlačítko pro spuštění vyhledávání."
 
-#: dialog/searchdialog.cpp:146
+#: dialog/searchdialog.cpp:147
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -2545,19 +2545,19 @@ msgstr ""
 "Neplatný výraz. Nelze provést hledání. Zadejte prosím výraz použitím "
 "zástupných znaků '*' a '?', kde je jich potřeba."
 
-#: dialog/searchdialog.cpp:158
+#: dialog/searchdialog.cpp:159
 #, kde-format
 msgctxt "@info"
 msgid "No items were found that match your search pattern."
 msgstr "Nebyly nalezeny žádné položky odpovídající vašemu vyhledávacímu vzoru."
 
-#: dialog/searchdialog.cpp:159
+#: dialog/searchdialog.cpp:160
 #, kde-format
 msgctxt "@title:window"
 msgid "Search Results"
 msgstr "Výsledky hledání"
 
-#: dialog/searchdialog.cpp:174
+#: dialog/searchdialog.cpp:175
 #, kde-format
 msgctxt "@label"
 msgid "%1 match"
@@ -2944,9 +2944,9 @@ msgid ""
 "You will be presented with a dialog where you can create a new journal entry."
 msgstr "Zobrazí se vám okno, kde budete moci vytvořit nový záznam deníku."
 
-#: kontactplugin/korganizer/kcmapptsummary.cpp:66
-#: kontactplugin/korganizer/kcmtodosummary.cpp:53
-#: kontactplugin/specialdates/kcmsdsummary.cpp:53
+#: kontactplugin/korganizer/kcmapptsummary.cpp:67
+#: kontactplugin/korganizer/kcmtodosummary.cpp:54
+#: kontactplugin/specialdates/kcmsdsummary.cpp:54
 #, kde-format
 msgid " day"
 msgid_plural " days"
@@ -3819,23 +3819,23 @@ msgctxt "@info:credit"
 msgid "Tobias Koenig"
 msgstr "Tobias Koenig"
 
-#: korganizer.cpp:77 korganizer_part.cpp:59 korganizer_part.cpp:76
+#: korganizer.cpp:78 korganizer_part.cpp:59 korganizer_part.cpp:76
 #, kde-format
 msgid "KOrganizer"
 msgstr "KOrganizer"
 
-#: korganizer.cpp:266
+#: korganizer.cpp:271
 #, kde-format
 msgid "New Calendar"
 msgstr "Nový kalendář"
 
-#: korganizer.cpp:270
+#: korganizer.cpp:275
 #, kde-format
 msgctxt "the calendar is read-only"
 msgid "read-only"
 msgstr "pouze ke čtení"
 
-#: korganizer.cpp:273
+#: korganizer.cpp:278
 #, kde-format
 msgid "Calendar"
 msgstr "Kalendář"

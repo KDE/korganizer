@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-14 11:15+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2026-11-20 16:53+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -25,50 +25,50 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Accelerator-Marker: &\n"
 
-#: datenums/configdialog.cpp:28
+#: datenums/configdialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Day Numbers"
 msgstr "Configuració dels números de dia"
 
-#: datenums/configdialog.cpp:43
+#: datenums/configdialog.cpp:44
 #, kde-format
 msgctxt "@title:group"
 msgid "Show Date Number"
 msgstr "Mostra el número de data"
 
-#: datenums/configdialog.cpp:48
+#: datenums/configdialog.cpp:49
 #, kde-format
 msgctxt "@option:radio"
 msgid "Show day number"
 msgstr "Mostra el número de dia"
 
-#: datenums/configdialog.cpp:49
+#: datenums/configdialog.cpp:50
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the year's day number"
 msgstr "Mostra el número de dia de l'any"
 
-#: datenums/configdialog.cpp:50
+#: datenums/configdialog.cpp:51
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show the day number of the current year."
 msgstr ""
 "Seleccioneu aquesta opció per a mostrar el número del dia de l'any actual."
 
-#: datenums/configdialog.cpp:53
+#: datenums/configdialog.cpp:54
 #, kde-format
 msgctxt "@option:radio"
 msgid "Show days to end of year"
 msgstr "Mostra els dies fins a final d'any"
 
-#: datenums/configdialog.cpp:54
+#: datenums/configdialog.cpp:55
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the number of days remaining in the year"
 msgstr "Mostra el nombre de dies restants a l'any"
 
-#: datenums/configdialog.cpp:55
+#: datenums/configdialog.cpp:56
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -77,13 +77,13 @@ msgstr ""
 "Seleccioneu aquesta opció per a mostrar el nombre de dies restants a l'any "
 "actual."
 
-#: datenums/configdialog.cpp:58
+#: datenums/configdialog.cpp:59
 #, kde-format
 msgctxt "@option:radio"
 msgid "Show both"
 msgstr "Mostra'ls tots dos"
 
-#: datenums/configdialog.cpp:59
+#: datenums/configdialog.cpp:60
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -91,7 +91,7 @@ msgid ""
 msgstr ""
 "Mostra tant el número de dia de l'any i el nombre de dies restants a l'any"
 
-#: datenums/configdialog.cpp:61
+#: datenums/configdialog.cpp:62
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -191,25 +191,25 @@ msgstr ""
 "%1\n"
 "%2"
 
-#: hebrewcalendar/configdialog.cpp:28
+#: hebrewcalendar/configdialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Holidays"
 msgstr "Configuració dels festius"
 
-#: hebrewcalendar/configdialog.cpp:42
+#: hebrewcalendar/configdialog.cpp:43
 #, kde-format
 msgctxt "@option:check"
 msgid "Use Israeli holidays"
 msgstr "Usa els festius israelians"
 
-#: hebrewcalendar/configdialog.cpp:43
+#: hebrewcalendar/configdialog.cpp:44
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include Israeli holidays"
 msgstr "Inclou els festius israelians"
 
-#: hebrewcalendar/configdialog.cpp:44
+#: hebrewcalendar/configdialog.cpp:45
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -219,56 +219,56 @@ msgstr ""
 "Seleccioneu aquesta opció per a mostrar els festius d'Israel, inclosos els "
 "festius nacionals no religiosos."
 
-#: hebrewcalendar/configdialog.cpp:48
+#: hebrewcalendar/configdialog.cpp:49
 #, kde-format
 msgctxt "@option:check"
 msgid "Show weekly parsha"
 msgstr "Mostra el «parsha» setmanal"
 
-#: hebrewcalendar/configdialog.cpp:49
+#: hebrewcalendar/configdialog.cpp:50
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include weekly parsha days"
 msgstr "Inclou els dies «parsha» setmanals"
 
-#: hebrewcalendar/configdialog.cpp:50
+#: hebrewcalendar/configdialog.cpp:51
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show weekly parsha days."
 msgstr ""
 "Seleccioneu aquesta opció per a mostrar els dies «parsha» setmanalment."
 
-#: hebrewcalendar/configdialog.cpp:54
+#: hebrewcalendar/configdialog.cpp:55
 #, kde-format
 msgctxt "@option:check"
 msgid "Show day of Omer"
 msgstr "Mostra el dia d'Omer"
 
-#: hebrewcalendar/configdialog.cpp:55
+#: hebrewcalendar/configdialog.cpp:56
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include days of the Omer"
 msgstr "Inclou els dies d'Omer"
 
-#: hebrewcalendar/configdialog.cpp:56
+#: hebrewcalendar/configdialog.cpp:57
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show days of the Omer period."
 msgstr "Seleccioneu aquesta opció per a mostrar els dies del període d'Omer."
 
-#: hebrewcalendar/configdialog.cpp:60
+#: hebrewcalendar/configdialog.cpp:61
 #, kde-format
 msgctxt "@option:check"
 msgid "Show Chol HaMoed"
 msgstr "Mostra el Chol HaMoed"
 
-#: hebrewcalendar/configdialog.cpp:61
+#: hebrewcalendar/configdialog.cpp:62
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include days of the Chol HaMoed"
 msgstr "Inclou els dies de Chol HaMoed"
 
-#: hebrewcalendar/configdialog.cpp:62
+#: hebrewcalendar/configdialog.cpp:63
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show days of the Chol HaMoed."
@@ -874,31 +874,31 @@ msgstr "Vayelech"
 msgid "Haazinu"
 msgstr "Haazinu"
 
-#: lunarphases/configdialog.cpp:26
+#: lunarphases/configdialog.cpp:27
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Lunar Phases"
 msgstr "Configuració de les fases lunars"
 
-#: lunarphases/configdialog.cpp:41
+#: lunarphases/configdialog.cpp:42
 #, kde-format
 msgctxt "@title:group"
 msgid "Choose your hemisphere"
 msgstr "Trieu l'hemisferi"
 
-#: lunarphases/configdialog.cpp:46
+#: lunarphases/configdialog.cpp:47
 #, kde-format
 msgctxt "@option:radio"
 msgid "Northern Hemisphere"
 msgstr "Hemisferi nord"
 
-#: lunarphases/configdialog.cpp:47
+#: lunarphases/configdialog.cpp:48
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the lunar phases for the northern hemisphere"
 msgstr "Mostra les fases lunars de l'hemisferi nord"
 
-#: lunarphases/configdialog.cpp:48
+#: lunarphases/configdialog.cpp:49
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -908,19 +908,19 @@ msgstr ""
 "Seleccioneu aquesta opció per a mostrar les fases lunars si viviu a "
 "l'hemisferi nord."
 
-#: lunarphases/configdialog.cpp:51
+#: lunarphases/configdialog.cpp:52
 #, kde-format
 msgctxt "@option:radio"
 msgid "Southern Hemisphere"
 msgstr "Hemisferi sud"
 
-#: lunarphases/configdialog.cpp:52
+#: lunarphases/configdialog.cpp:53
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the lunar phases for the southern hemisphere"
 msgstr "Mostra les fases lunars de l'hemisferi sud"
 
-#: lunarphases/configdialog.cpp:53
+#: lunarphases/configdialog.cpp:54
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -941,25 +941,25 @@ msgstr ""
 "Minvant). La fase es calcula al migdia en el fus horari del sistema. No es "
 "mostren les fases creixents i giboses."
 
-#: picoftheday/configdialog.cpp:28
+#: picoftheday/configdialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Picture of the Day"
 msgstr "Configuració de la imatge del dia"
 
-#: picoftheday/configdialog.cpp:42
+#: picoftheday/configdialog.cpp:43
 #, kde-format
 msgctxt "@title:group"
 msgid "Thumbnail Aspect Ratio Mode"
 msgstr "Mode de relació d'aspecte de les miniatures"
 
-#: picoftheday/configdialog.cpp:46
+#: picoftheday/configdialog.cpp:47
 #, kde-format
 msgctxt "@option:radio"
 msgid "Ignore aspect ratio"
 msgstr "Ignora la relació d'aspecte"
 
-#: picoftheday/configdialog.cpp:47
+#: picoftheday/configdialog.cpp:48
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -968,7 +968,7 @@ msgstr ""
 "Escala la miniatura segons sigui necessari per omplir l'espai, ignorant la "
 "relació d'aspecte"
 
-#: picoftheday/configdialog.cpp:49
+#: picoftheday/configdialog.cpp:50
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -976,20 +976,20 @@ msgid ""
 msgstr ""
 "La miniatura s'escalarà lliurement. No es mantindrà la relació d'aspecte."
 
-#: picoftheday/configdialog.cpp:53
+#: picoftheday/configdialog.cpp:54
 #, kde-format
 msgctxt "@option:radio"
 msgid "Keep aspect ratio"
 msgstr "Mantén la relació d'aspecte"
 
-#: picoftheday/configdialog.cpp:54
+#: picoftheday/configdialog.cpp:55
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scale the thumbnail as large as possible with the same aspect ratio"
 msgstr ""
 "Escala la miniatura el més gran possible amb la mateixa relació d'aspecte"
 
-#: picoftheday/configdialog.cpp:56
+#: picoftheday/configdialog.cpp:57
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -999,20 +999,20 @@ msgstr ""
 "La miniatura s'escalarà a un rectangle tan gran com sigui possible dins d'un "
 "rectangle donat, mantenint la relació d'aspecte."
 
-#: picoftheday/configdialog.cpp:61
+#: picoftheday/configdialog.cpp:62
 #, kde-format
 msgctxt "@option:radio"
 msgid "Keep aspect ratio by expanding"
 msgstr "Mantén la relació d'aspecte per expansió"
 
-#: picoftheday/configdialog.cpp:62
+#: picoftheday/configdialog.cpp:63
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scale the thumbnail to fill the space, possibly cropping the image"
 msgstr ""
 "Escala la miniatura per omplir l'espai, possiblement retallant la imatge"
 
-#: picoftheday/configdialog.cpp:64
+#: picoftheday/configdialog.cpp:65
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""

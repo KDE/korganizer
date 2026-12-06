@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:03+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-10-27 12:17+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -329,7 +329,7 @@ msgctxt "@info:credit"
 msgid "Fester Zigterman"
 msgstr "Fester Zigterman"
 
-#: actionmanager.cpp:136
+#: actionmanager.cpp:137
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -338,31 +338,31 @@ msgstr ""
 "За допомогою цього пункту можна повністю сховати смужку меню. Наказати "
 "програмі знову показувати цю смужку можна клавіатурним скороченням %1."
 
-#: actionmanager.cpp:139
+#: actionmanager.cpp:140
 #, kde-format
 msgctxt "@title:window"
 msgid "Hide menu bar"
 msgstr "Приховування смужки меню"
 
-#: actionmanager.cpp:256
+#: actionmanager.cpp:257
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Import &Calendar…"
 msgstr "Імпортувати &календар…"
 
-#: actionmanager.cpp:257
+#: actionmanager.cpp:258
 #, kde-format
 msgctxt "@info:status"
 msgid "Import a calendar"
 msgstr "Імпортування календаря"
 
-#: actionmanager.cpp:258
+#: actionmanager.cpp:259
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Import an iCalendar or vCalendar file"
 msgstr "Імпортувати файл iCalendar або vCalendar"
 
-#: actionmanager.cpp:260
+#: actionmanager.cpp:261
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -372,25 +372,25 @@ msgstr ""
 "Виберіть цей пункт меню, якщо ви бажаєте імпортувати вміст файла не у "
 "форматі iCalendar або vCalendar до вашого поточного календаря."
 
-#: actionmanager.cpp:268
+#: actionmanager.cpp:269
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Export as &iCalendar…"
 msgstr "Експор&тувати як iCalendar…"
 
-#: actionmanager.cpp:269
+#: actionmanager.cpp:270
 #, kde-format
 msgctxt "@info:status"
 msgid "Export calendar to file"
 msgstr "Експортування календаря до файла"
 
-#: actionmanager.cpp:270
+#: actionmanager.cpp:271
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Export your calendar to an iCalendar file"
 msgstr "Експортувати ваш календар до файла iCalendar"
 
-#: actionmanager.cpp:271
+#: actionmanager.cpp:272
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -398,25 +398,25 @@ msgid ""
 msgstr ""
 "Надає вам змогу експортувати усю збірку календаря до одного файла iCalendar."
 
-#: actionmanager.cpp:277
+#: actionmanager.cpp:278
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Archive O&ld Incidences…"
 msgstr "Архівувати &старі події…"
 
-#: actionmanager.cpp:278
+#: actionmanager.cpp:279
 #, kde-format
 msgctxt "@info:status"
 msgid "Archive events and to-dos to a file"
 msgstr "Архівувати записи подій і завдань до файла"
 
-#: actionmanager.cpp:279
+#: actionmanager.cpp:280
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Archive old events and to-dos to an iCalendar file"
 msgstr "Архівувати застарілі записи подій і завдань до файла iCalendar"
 
-#: actionmanager.cpp:281
+#: actionmanager.cpp:282
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -429,25 +429,25 @@ msgstr ""
 "архівувати до файла iCalendar. Архівовані у такий спосіб записи буде "
 "вилучено із вашої наявної збірки подій календаря."
 
-#: actionmanager.cpp:289
+#: actionmanager.cpp:290
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Pur&ge Completed To-dos"
 msgstr "Вилу&чити виконані завдання"
 
-#: actionmanager.cpp:290
+#: actionmanager.cpp:291
 #, kde-format
 msgctxt "@info:status"
 msgid "Purge completed to-dos"
 msgstr "Витерти виконані завдання"
 
-#: actionmanager.cpp:291
+#: actionmanager.cpp:292
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove completed to-dos from your calendar"
 msgstr "Вилучити завершені завдання з вашого календаря"
 
-#: actionmanager.cpp:293
+#: actionmanager.cpp:294
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -457,32 +457,32 @@ msgstr ""
 "Надає вам змогу вилучити усі завершені завдання з вашої збірки календаря. "
 "Наслідки цієї дії неможливо буде скасувати!"
 
-#: actionmanager.cpp:330 actionmanager.cpp:629 actionmanager.cpp:1337
-#: actionmanager.cpp:1375
+#: actionmanager.cpp:331 actionmanager.cpp:630 actionmanager.cpp:1350
+#: actionmanager.cpp:1388
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete"
 msgstr "&Вилучити"
 
-#: actionmanager.cpp:347
+#: actionmanager.cpp:348
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "What's &Next"
 msgstr "Що &наступне"
 
-#: actionmanager.cpp:348
+#: actionmanager.cpp:349
 #, kde-format
 msgctxt "@info:status"
 msgid "What's Next View"
 msgstr "Перегляд наступних подій"
 
-#: actionmanager.cpp:349
+#: actionmanager.cpp:350
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the What's Next View"
 msgstr "Перемкнутися на перегляд наступних подій"
 
-#: actionmanager.cpp:351
+#: actionmanager.cpp:352
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -497,25 +497,25 @@ msgstr ""
 "але ви побачите лише записи подій з днів, які вибрано на бічній панелі "
 "навігатора датами."
 
-#: actionmanager.cpp:359
+#: actionmanager.cpp:360
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Month"
 msgstr "&Місяць"
 
-#: actionmanager.cpp:360
+#: actionmanager.cpp:361
 #, kde-format
 msgctxt "@info:status"
 msgid "Month View"
 msgstr "Перегляд місяця"
 
-#: actionmanager.cpp:361
+#: actionmanager.cpp:362
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Month View"
 msgstr "Перемкнутися на перегляд місяця"
 
-#: actionmanager.cpp:363
+#: actionmanager.cpp:364
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -525,25 +525,25 @@ msgstr ""
 "Перемикає програму у режим перегляду місяця, де буде показано усі події і "
 "поточні завдання у звичному форматі календаря за місяць."
 
-#: actionmanager.cpp:369
+#: actionmanager.cpp:370
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Agenda"
 msgstr "По&рядок денний"
 
-#: actionmanager.cpp:372
+#: actionmanager.cpp:373
 #, kde-format
 msgctxt "@info:status"
 msgid "Agenda View"
 msgstr "Перегляд порядку денного"
 
-#: actionmanager.cpp:373
+#: actionmanager.cpp:374
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Agenda View"
 msgstr "Перемкнутися на перегляд порядку денного"
 
-#: actionmanager.cpp:375
+#: actionmanager.cpp:376
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -556,25 +556,25 @@ msgstr ""
 "упорядковані хронологічно. Ви також зможете побачити тривалість кожної "
 "наступної події у розкладі дня."
 
-#: actionmanager.cpp:382
+#: actionmanager.cpp:383
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Event List"
 msgstr "Список &подій"
 
-#: actionmanager.cpp:383
+#: actionmanager.cpp:384
 #, kde-format
 msgctxt "@info:status"
 msgid "List View"
 msgstr "Перегляд списку"
 
-#: actionmanager.cpp:384
+#: actionmanager.cpp:385
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the List View"
 msgstr "Перемкнутися на перегляд списку"
 
-#: actionmanager.cpp:386
+#: actionmanager.cpp:387
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -585,25 +585,25 @@ msgstr ""
 "події та записи журналу для та, які було позначено на панелі навігатора "
 "датами."
 
-#: actionmanager.cpp:392
+#: actionmanager.cpp:393
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&To-do List"
 msgstr "Список &завдань"
 
-#: actionmanager.cpp:393
+#: actionmanager.cpp:394
 #, kde-format
 msgctxt "@info:status"
 msgid "To-do List View"
 msgstr "Перегляд списку завдань"
 
-#: actionmanager.cpp:394
+#: actionmanager.cpp:395
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the To-do List View"
 msgstr "Перемкнути на перегляд списку завдань"
 
-#: actionmanager.cpp:396
+#: actionmanager.cpp:397
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -613,25 +613,25 @@ msgstr ""
 "Перемикає програму у режим перегляду списку завдань, де ви зможете стежити "
 "за виконанням запланованих завдань."
 
-#: actionmanager.cpp:402
+#: actionmanager.cpp:403
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Journal"
 msgstr "&Журнал"
 
-#: actionmanager.cpp:403
+#: actionmanager.cpp:404
 #, kde-format
 msgctxt "@info:status"
 msgid "Journal View"
 msgstr "Перегляд журналу"
 
-#: actionmanager.cpp:404
+#: actionmanager.cpp:405
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Journal View"
 msgstr "Перемкнути на перегляд журналу"
 
-#: actionmanager.cpp:406
+#: actionmanager.cpp:407
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -641,25 +641,25 @@ msgstr ""
 "Перемикає програму у режим перегляду журналу, який призначено для створення "
 "і перегляду ваших записів щодо подій, досвіду і міркувань."
 
-#: actionmanager.cpp:412
+#: actionmanager.cpp:413
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Time&line"
 msgstr "&Шкала часу"
 
-#: actionmanager.cpp:413
+#: actionmanager.cpp:414
 #, kde-format
 msgctxt "@info:status"
 msgid "Timeline View"
 msgstr "Перегляд розкладу"
 
-#: actionmanager.cpp:414
+#: actionmanager.cpp:415
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the Timeline View"
 msgstr "Перемкнути на перегляд розкладу подій"
 
-#: actionmanager.cpp:416
+#: actionmanager.cpp:417
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -670,25 +670,25 @@ msgstr ""
 "вибраного діапазону часу у вигляді діаграми Ґанта. Кожен з календарів буде "
 "показано окремою лінією."
 
-#: actionmanager.cpp:425
+#: actionmanager.cpp:426
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Refresh"
 msgstr "&Оновити"
 
-#: actionmanager.cpp:426
+#: actionmanager.cpp:427
 #, kde-format
 msgctxt "@info:status"
 msgid "Refresh"
 msgstr "Оновити"
 
-#: actionmanager.cpp:427
+#: actionmanager.cpp:428
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Refresh the display"
 msgstr "Оновити показ"
 
-#: actionmanager.cpp:429
+#: actionmanager.cpp:430
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -699,25 +699,25 @@ msgstr ""
 "перегляду календаря. У результаті виконання дії самі дані тек календарів не "
 "буде синхронізовано або оновлено."
 
-#: actionmanager.cpp:438
+#: actionmanager.cpp:439
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "F&ilter"
 msgstr "Ф&ільтр"
 
-#: actionmanager.cpp:439
+#: actionmanager.cpp:440
 #, kde-format
 msgctxt "@info:status"
 msgid "Filter incidences"
 msgstr "Фільтрувати записи"
 
-#: actionmanager.cpp:440
+#: actionmanager.cpp:441
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Filter incidences from the calendar"
 msgstr "Фільтрувати записи у календарі"
 
-#: actionmanager.cpp:442
+#: actionmanager.cpp:443
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -728,85 +728,85 @@ msgstr ""
 "перегляду. Щоб скористатися цією можливістю, вам слід спочатку визначити "
 "фільтри. Див. пункт «Керування фільтрами перегляду» у меню «Параметри»."
 
-#: actionmanager.cpp:454
+#: actionmanager.cpp:455
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "In Horizontally"
 msgstr "Збільшити горизонтально"
 
-#: actionmanager.cpp:459
+#: actionmanager.cpp:460
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Out Horizontally"
 msgstr "Зменшити горизонтально"
 
-#: actionmanager.cpp:464
+#: actionmanager.cpp:465
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "In Vertically"
 msgstr "Збільшити вертикально"
 
-#: actionmanager.cpp:469
+#: actionmanager.cpp:470
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Out Vertically"
 msgstr "Зменшити вертикально"
 
-#: actionmanager.cpp:478
+#: actionmanager.cpp:479
 #, kde-format
 msgctxt "@action:inmenu Jump to today"
 msgid "To &Today"
 msgstr "&Сьогодні"
 
-#: actionmanager.cpp:479
+#: actionmanager.cpp:480
 #, kde-format
 msgctxt "@action:button"
 msgid "Today"
 msgstr "Сьогодні"
 
-#: actionmanager.cpp:480
+#: actionmanager.cpp:481
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll to Today"
 msgstr "Гортати до сьогоднішнього дня"
 
-#: actionmanager.cpp:481 widgets/navigatorbar.cpp:38
+#: actionmanager.cpp:482 widgets/navigatorbar.cpp:38
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view to today"
 msgstr "Гортати перегляд до сьогоднішнього дня"
 
-#: actionmanager.cpp:482
+#: actionmanager.cpp:483
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Scrolls the current view to today's date."
 msgstr "Гортає поточний перегляд до поточної дати."
 
-#: actionmanager.cpp:488
+#: actionmanager.cpp:489
 #, kde-format
 msgctxt "@action:inmenu scroll backward"
 msgid "&Backward"
 msgstr "&Назад"
 
-#: actionmanager.cpp:490
+#: actionmanager.cpp:491
 #, kde-format
 msgctxt "@action:button scroll backward"
 msgid "Back"
 msgstr "Назад"
 
-#: actionmanager.cpp:491
+#: actionmanager.cpp:492
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll Backward"
 msgstr "Гортати назад"
 
-#: actionmanager.cpp:492
+#: actionmanager.cpp:493
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view backward"
 msgstr "Гортати перегляд назад"
 
-#: actionmanager.cpp:494
+#: actionmanager.cpp:495
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -816,31 +816,31 @@ msgstr ""
 "Гортає перегляд назад на день, тиждень, місяць чи рік, залежно від "
 "параметрів поточної панелі перегляду календаря."
 
-#: actionmanager.cpp:501
+#: actionmanager.cpp:502
 #, kde-format
 msgctxt "@action:inmenu scroll forward"
 msgid "&Forward"
 msgstr "&Вперед"
 
-#: actionmanager.cpp:503
+#: actionmanager.cpp:504
 #, kde-format
 msgctxt "@action:button scroll forward"
 msgid "Forward"
 msgstr "Вперед"
 
-#: actionmanager.cpp:504
+#: actionmanager.cpp:505
 #, kde-format
 msgctxt "@info:status"
 msgid "Scroll Forward"
 msgstr "Гортати вперед"
 
-#: actionmanager.cpp:505
+#: actionmanager.cpp:506
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scroll the view forward"
 msgstr "Гортати перегляд вперед"
 
-#: actionmanager.cpp:507
+#: actionmanager.cpp:508
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -850,31 +850,31 @@ msgstr ""
 "Гортає перегляд вперед на день, тиждень, місяць чи рік, залежно від "
 "параметрів поточної панелі перегляду календаря."
 
-#: actionmanager.cpp:513
+#: actionmanager.cpp:514
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Day"
 msgstr "&День"
 
-#: actionmanager.cpp:514
+#: actionmanager.cpp:515
 #, kde-format
 msgctxt "@action:inmenu agenda view show 1 day at a time"
 msgid "Day"
 msgstr "День"
 
-#: actionmanager.cpp:515
+#: actionmanager.cpp:516
 #, kde-format
 msgctxt "@info:status"
 msgid "View 1 day at a time"
 msgstr "Одночасний перегляд 1 дня"
 
-#: actionmanager.cpp:516
+#: actionmanager.cpp:517
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show 1 day at a time in Agenda View"
 msgstr "Показувати одночасно 1 день на панелі перегляду порядку денного"
 
-#: actionmanager.cpp:517
+#: actionmanager.cpp:518
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show only 1 day at a time in Agenda View."
@@ -882,19 +882,19 @@ msgstr ""
 "Виберіть цей варіант, якщо хочете одночасно бачити лише 1 день на панелі "
 "перегляду порядку денного."
 
-#: actionmanager.cpp:524
+#: actionmanager.cpp:525
 #, kde-format
 msgctxt "@action:inmenu agenda view show a few days at a time"
 msgid "&Next Days"
 msgstr "&Наступні дні"
 
-#: actionmanager.cpp:525
+#: actionmanager.cpp:526
 #, kde-format
 msgctxt "@info:status"
 msgid "View a few days at a time"
 msgstr "Одночасний перегляд декількох днів"
 
-#: actionmanager.cpp:526
+#: actionmanager.cpp:527
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the next few days at a time in Agenda View"
@@ -902,7 +902,7 @@ msgstr ""
 "Виберіть цей варіант, якщо хочете одночасно бачити наступні декілька днів на "
 "панелі перегляду порядку денного"
 
-#: actionmanager.cpp:529
+#: actionmanager.cpp:530
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -916,13 +916,13 @@ msgstr ""
 "допомогою пункту <placeholder>Наступні декілька днів</placeholder> на "
 "сторінці параметрів <interface>Перегляди->Загальне</interface>."
 
-#: actionmanager.cpp:536
+#: actionmanager.cpp:537
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "W&eek Schedule"
 msgstr "Ти&жневий розклад"
 
-#: actionmanager.cpp:537
+#: actionmanager.cpp:538
 #, kde-format
 msgctxt ""
 "@action:inmenu agenda view show the weekly schedule days only (eg. no "
@@ -930,7 +930,7 @@ msgctxt ""
 msgid "Week Schedule"
 msgstr "Тижневий розклад"
 
-#: actionmanager.cpp:538
+#: actionmanager.cpp:539
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -939,7 +939,7 @@ msgstr ""
 "Показувати одночасно тиждень з лише тими днями, які включено до вашого "
 "тижневого розкладу"
 
-#: actionmanager.cpp:540
+#: actionmanager.cpp:541
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -949,7 +949,7 @@ msgstr ""
 "Показувати на панелі порядку денного тиждень без днів, які не включено до "
 "вашого тижневого розкладу (тобто вихідні буде виключено)"
 
-#: actionmanager.cpp:543
+#: actionmanager.cpp:544
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -965,31 +965,31 @@ msgstr ""
 "<interface>Час і дата->Регіональні</interface>.<para>Типово цей режим "
 "перегляду призначено для показу тижня без вихідних.</para>"
 
-#: actionmanager.cpp:552
+#: actionmanager.cpp:553
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Week"
 msgstr "&Тиждень"
 
-#: actionmanager.cpp:553
+#: actionmanager.cpp:554
 #, kde-format
 msgctxt "@action:inmenu agenda view show a week at a time"
 msgid "Week"
 msgstr "Тиждень"
 
-#: actionmanager.cpp:554
+#: actionmanager.cpp:555
 #, kde-format
 msgctxt "@info:status"
 msgid "View a week at a time"
 msgstr "Одночасний перегляд тижня"
 
-#: actionmanager.cpp:555
+#: actionmanager.cpp:556
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show 1 week at a time in Agenda View"
 msgstr "Показувати одночасно 1 тиждень на панелі перегляду порядку денного"
 
-#: actionmanager.cpp:556
+#: actionmanager.cpp:557
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show a week at a time in Agenda View."
@@ -997,25 +997,25 @@ msgstr ""
 "Виберіть цей варіант, якщо хочете одночасно бачити тиждень на панелі "
 "перегляду порядку денного."
 
-#: actionmanager.cpp:563
+#: actionmanager.cpp:564
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New E&vent…"
 msgstr "Нова п&одія…"
 
-#: actionmanager.cpp:564
+#: actionmanager.cpp:565
 #, kde-format
 msgctxt "@info:status"
 msgid "Create a new Event"
 msgstr "Створити нову подію"
 
-#: actionmanager.cpp:565
+#: actionmanager.cpp:566
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new Event"
 msgstr "Створити нову подію"
 
-#: actionmanager.cpp:567
+#: actionmanager.cpp:568
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1025,25 +1025,25 @@ msgstr ""
 "Відкриває діалогове вікно, яке надає вам змогу створити запис події із "
 "нагадуваннями, учасниками, регулярністю та іншими параметрами."
 
-#: actionmanager.cpp:573
+#: actionmanager.cpp:574
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New &To-do…"
 msgstr "Нове &завдання…"
 
-#: actionmanager.cpp:574
+#: actionmanager.cpp:575
 #, kde-format
 msgctxt "@info:status"
 msgid "Create a new To-do"
 msgstr "Створення нового завдання"
 
-#: actionmanager.cpp:575
+#: actionmanager.cpp:576
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create a new To-do"
 msgstr "Створити нове завдання"
 
-#: actionmanager.cpp:577
+#: actionmanager.cpp:578
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1053,91 +1053,91 @@ msgstr ""
 "Відкриває діалогове вікно, яке надає вам змогу створити запис завдання із "
 "нагадуваннями, учасниками, регулярністю та іншими параметрами."
 
-#: actionmanager.cpp:584
+#: actionmanager.cpp:585
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New Su&b-to-do…"
 msgstr "Нове п&ідзавдання…"
 
-#: actionmanager.cpp:592
+#: actionmanager.cpp:593
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New &Journal…"
 msgstr "Новий &журнал…"
 
-#: actionmanager.cpp:593
-#, kde-format
-msgctxt "@info:status"
-msgid "Create a new Journal"
-msgstr "Створити новий журнал"
-
 #: actionmanager.cpp:594
 #, kde-format
-msgctxt "@info:tooltip"
+msgctxt "@info:status"
 msgid "Create a new Journal"
 msgstr "Створити новий журнал"
 
 #: actionmanager.cpp:595
 #, kde-format
+msgctxt "@info:tooltip"
+msgid "Create a new Journal"
+msgstr "Створити новий журнал"
+
+#: actionmanager.cpp:596
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Starts a dialog that allows you to create a new Journal entry."
 msgstr "Відкриває діалогове вікно, яке надає вам змогу створити запис журналу."
 
-#: actionmanager.cpp:600
+#: actionmanager.cpp:601
 #, kde-format
 msgctxt "@action:inmenu Jump to date"
 msgid "&Pick a Date"
 msgstr "&Вибрати дату"
 
-#: actionmanager.cpp:601
+#: actionmanager.cpp:602
 #, kde-format
 msgctxt "@action:button"
 msgid "Date"
 msgstr "Дата"
 
-#: actionmanager.cpp:602
-#, kde-format
-msgctxt "@info:status"
-msgid "Scroll the view to user selected dates"
-msgstr "Гортати перегляд до вибраних користувачем дат"
-
 #: actionmanager.cpp:603
 #, kde-format
-msgctxt "@info:tooltip"
+msgctxt "@info:status"
 msgid "Scroll the view to user selected dates"
 msgstr "Гортати перегляд до вибраних користувачем дат"
 
 #: actionmanager.cpp:604
 #, kde-format
+msgctxt "@info:tooltip"
+msgid "Scroll the view to user selected dates"
+msgstr "Гортати перегляд до вибраних користувачем дат"
+
+#: actionmanager.cpp:605
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Opens a date selection dialog for quickly navigating the view."
 msgstr "Відкриває вікно вибору дати для швидкого переходу на панелі перегляду."
 
-#: actionmanager.cpp:609
+#: actionmanager.cpp:610
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure View…"
 msgstr "Налаштувати перегляд…"
 
-#: actionmanager.cpp:610
+#: actionmanager.cpp:611
 #, kde-format
 msgctxt "@action:button"
 msgid "Configure"
 msgstr "Налаштувати"
 
-#: actionmanager.cpp:611
+#: actionmanager.cpp:612
 #, kde-format
 msgctxt "@info:status"
 msgid "Configure the multi-calendar view"
 msgstr "Налаштувати перегляд з декількома календарями"
 
-#: actionmanager.cpp:612
+#: actionmanager.cpp:613
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Configure the multi-calendar view"
 msgstr "Налаштувати перегляд з декількома календарями"
 
-#: actionmanager.cpp:614
+#: actionmanager.cpp:615
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1151,21 +1151,21 @@ msgstr ""
 "декількома календарями на сторінці параметрів «Перегляди->Перегляди порядку "
 "денного»."
 
-#: actionmanager.cpp:621 actionmanager.cpp:1331 actionmanager.cpp:1373
+#: actionmanager.cpp:622 actionmanager.cpp:1344 actionmanager.cpp:1386
 #: koeventpopupmenu.cpp:39
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show"
 msgstr "&Показати"
 
-#: actionmanager.cpp:625 actionmanager.cpp:1334 actionmanager.cpp:1374
+#: actionmanager.cpp:626 actionmanager.cpp:1347 actionmanager.cpp:1387
 #: koeventpopupmenu.cpp:41
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit…"
 msgstr "З&мінити…"
 
-#: actionmanager.cpp:634
+#: actionmanager.cpp:635
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Make Sub-to-do Independent"
@@ -1175,121 +1175,121 @@ msgstr "З&робити підзавдання незалежним"
 #. mCalendarView, SLOT(toggleAlarm()),
 #. mACollection, "activate_alarm" );
 #. ************************* SCHEDULE MENU *******************************
-#: actionmanager.cpp:646
+#: actionmanager.cpp:647
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Publish Item Information…"
 msgstr "&Оприлюднити інформацію про пункт…"
 
-#: actionmanager.cpp:653
+#: actionmanager.cpp:654
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send &Invitation to Attendees"
 msgstr "Надіслати учасникам &запрошення"
 
-#: actionmanager.cpp:661
+#: actionmanager.cpp:662
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Re&quest Update"
 msgstr "Дати за&пит на оновлення"
 
-#: actionmanager.cpp:669
+#: actionmanager.cpp:670
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send &Cancellation to Attendees"
 msgstr "Надіслати учасникам &скасування"
 
-#: actionmanager.cpp:677
+#: actionmanager.cpp:678
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send Status &Update"
 msgstr "Надіслати &оновлення стану"
 
-#: actionmanager.cpp:685
+#: actionmanager.cpp:686
 #, kde-format
 msgctxt "@action:inmenu counter proposal"
 msgid "Request Chan&ge"
 msgstr "Дати запит на з&міну"
 
-#: actionmanager.cpp:693
+#: actionmanager.cpp:694
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Mail Free Busy Information…"
 msgstr "&Надіслати поштою інформацію про вільний/зайнятий час…"
 
-#: actionmanager.cpp:698
+#: actionmanager.cpp:699
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Send as iCalendar…"
 msgstr "&Надіслати як iCalendar…"
 
-#: actionmanager.cpp:705
+#: actionmanager.cpp:706
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Upload Free Busy Information"
 msgstr "Виванта&жити інформацію про вільний/зайнятий час"
 
-#: actionmanager.cpp:711
+#: actionmanager.cpp:712
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Address Book"
 msgstr "&Адресна книга"
 
-#: actionmanager.cpp:719
+#: actionmanager.cpp:720
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Date Navigator"
 msgstr "Показати навігатор датами"
 
-#: actionmanager.cpp:723
+#: actionmanager.cpp:724
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show To-do List"
 msgstr "Показати список завдань"
 
-#: actionmanager.cpp:727
+#: actionmanager.cpp:728
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Item Viewer"
 msgstr "Показати переглядач подій"
 
-#: actionmanager.cpp:743
+#: actionmanager.cpp:744
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Calendar Manager"
 msgstr "Показувати керування календарями"
 
-#: actionmanager.cpp:757
+#: actionmanager.cpp:758
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure &Date && Time…"
 msgstr "Налаштування &часу та дати…"
 
-#: actionmanager.cpp:761
+#: actionmanager.cpp:762
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage View &Filters…"
 msgstr "Керування &фільтрами перегляду…"
 
-#: actionmanager.cpp:765
+#: actionmanager.cpp:766
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage T&ags…"
 msgstr "Керування &мітками…"
 
-#: actionmanager.cpp:772
+#: actionmanager.cpp:773
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "What's new"
 msgstr "Що нового?"
 
-#: actionmanager.cpp:777
+#: actionmanager.cpp:778
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Configure KOrganizer…"
 msgstr "&Налаштувати KOrganizer…"
 
-#: actionmanager.cpp:857
+#: actionmanager.cpp:858
 #, kde-format
 msgctxt "@info"
 msgid "1 incidence was imported successfully."
@@ -1299,69 +1299,69 @@ msgstr[1] "Успішно імпортовано %1 записи."
 msgstr[2] "Успішно імпортовано %1 записів."
 msgstr[3] "Успішно імпортовано один запис."
 
-#: actionmanager.cpp:860
+#: actionmanager.cpp:861
 #, kde-kuit-format
 msgctxt "@info"
 msgid "There was an error while merging the calendar: <message>%1</message>"
 msgstr ""
 "Під час спроби об’єднати календарі сталася помилка: <message>%1</message>"
 
-#: actionmanager.cpp:872
+#: actionmanager.cpp:873
 #, kde-format
 msgctxt "@info"
 msgid "New calendar added successfully"
 msgstr "Новий календар успішно додано"
 
-#: actionmanager.cpp:874
+#: actionmanager.cpp:875
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Could not add a calendar. Error: <message>%1</message>"
 msgstr ""
 "Не вдалося додати календар. Повідомлення про помилку: <message>%1</message>"
 
-#: actionmanager.cpp:940
+#: actionmanager.cpp:953
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Calendar File to Open"
 msgstr "Виберіть файл календаря, який слід відкрити"
 
-#: actionmanager.cpp:976
+#: actionmanager.cpp:989
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Calendar File to Import"
 msgstr "Виберіть файл календаря, який слід імпортувати"
 
-#: actionmanager.cpp:1008
+#: actionmanager.cpp:1021
 #, kde-kuit-format
 msgctxt "@info"
 msgid "An error occurred: <message>%1 (url: %2)</message>"
 msgstr "Сталася помилка: <message>%1 (адреса: %2)</message>"
 
-#: actionmanager.cpp:1027
+#: actionmanager.cpp:1040
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot upload calendar to <filename>%1</filename>"
 msgstr "Не вдалося вивантажити календар до <filename>%1</filename>"
 
-#: actionmanager.cpp:1033
+#: actionmanager.cpp:1046
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Saved calendar <filename>%1</filename>"
 msgstr "Збережено календар <filename>%1</filename>"
 
-#: actionmanager.cpp:1076
+#: actionmanager.cpp:1089
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Unable to save calendar to the file <filename>%1</filename>"
 msgstr "Не вдалося зберегти календар до файла <filename>%1</filename>"
 
-#: actionmanager.cpp:1077
+#: actionmanager.cpp:1090
 #, kde-format
 msgctxt "@title:window"
 msgid "Error"
 msgstr "Помилка"
 
-#: actionmanager.cpp:1103
+#: actionmanager.cpp:1116
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Next Day"
@@ -1371,122 +1371,122 @@ msgstr[1] "%1 &наступних дні"
 msgstr[2] "%1 &наступних днів"
 msgstr[3] "%1 &наступний день"
 
-#: actionmanager.cpp:1118
+#: actionmanager.cpp:1131
 #, kde-format
 msgctxt "@info"
 msgid "Could not start control module for date and time format."
 msgstr "Не вдалося запустити модуль управління для формату дати і часу."
 
-#: actionmanager.cpp:1293
+#: actionmanager.cpp:1306
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show Event"
 msgstr "&Перегляд події"
 
-#: actionmanager.cpp:1296
+#: actionmanager.cpp:1309
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit Event…"
 msgstr "&Редагування події…"
 
-#: actionmanager.cpp:1299
+#: actionmanager.cpp:1312
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete Event"
 msgstr "&Вилучити подію"
 
-#: actionmanager.cpp:1307
+#: actionmanager.cpp:1320
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show To-do"
 msgstr "&Показати завдання"
 
-#: actionmanager.cpp:1310 kontactplugin/korganizer/todosummarywidget.cpp:393
+#: actionmanager.cpp:1323 kontactplugin/korganizer/todosummarywidget.cpp:393
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit To-do…"
 msgstr "&Редагувати завдання…"
 
-#: actionmanager.cpp:1313 kontactplugin/korganizer/todosummarywidget.cpp:400
+#: actionmanager.cpp:1326 kontactplugin/korganizer/todosummarywidget.cpp:400
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete To-do"
 msgstr "&Вилучити завдання"
 
-#: actionmanager.cpp:1456 actionmanager.cpp:1560
+#: actionmanager.cpp:1469 actionmanager.cpp:1573
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Attach as &link"
 msgstr "Долучити як &посилання"
 
-#: actionmanager.cpp:1457 actionmanager.cpp:1561
+#: actionmanager.cpp:1470 actionmanager.cpp:1574
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Attach &inline"
 msgstr "Долучити в &тіло"
 
-#: actionmanager.cpp:1458
+#: actionmanager.cpp:1471
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Attach inline &without attachments"
 msgstr "Долучити в тіло &без окремих долучень"
 
-#: actionmanager.cpp:1460 actionmanager.cpp:1563
+#: actionmanager.cpp:1473 actionmanager.cpp:1576
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "C&ancel"
 msgstr "&Скасувати"
 
-#: actionmanager.cpp:1498
+#: actionmanager.cpp:1511
 #, kde-format
 msgctxt "@info"
 msgid "Removing attachments from an email might invalidate its signature."
 msgstr ""
 "Вилучення додатків з електронного листа може зробити підпис некоректним."
 
-#: actionmanager.cpp:1499
+#: actionmanager.cpp:1512
 #, kde-format
 msgctxt "@title:window"
 msgid "Remove Attachments"
 msgstr "Вилучення долучень"
 
-#: actionmanager.cpp:1648
+#: actionmanager.cpp:1661
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Undo: %1"
 msgstr "Вернути: %1"
 
-#: actionmanager.cpp:1651
+#: actionmanager.cpp:1664
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Undo"
 msgstr "Скасувати"
 
-#: actionmanager.cpp:1661
+#: actionmanager.cpp:1674
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Redo: %1"
 msgstr "Повторити: %1"
 
-#: actionmanager.cpp:1664
+#: actionmanager.cpp:1677
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Redo"
 msgstr "Повторити"
 
-#: actionmanager.cpp:1667
+#: actionmanager.cpp:1680
 #, kde-format
 msgctxt "@action:button"
 msgid "Undo"
 msgstr "Вернути"
 
-#: actionmanager.cpp:1678
+#: actionmanager.cpp:1691
 #, kde-kuit-format
 msgctxt "@info"
 msgid "URL <filename>%1</filename> is invalid."
 msgstr "Адреса <filename>%1</filename> є некоректною."
 
-#: actionmanager.cpp:1683
+#: actionmanager.cpp:1696
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1502,19 +1502,19 @@ msgstr ""
 "об’єднання.</para><para>Створення ж нового календаря буде виконано "
 "автоматично.</para>"
 
-#: actionmanager.cpp:1691
+#: actionmanager.cpp:1704
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Calendar"
 msgstr "Імпортування календаря"
 
-#: actionmanager.cpp:1692
+#: actionmanager.cpp:1705
 #, kde-format
 msgctxt "@action:button"
 msgid "Merge into existing calendar"
 msgstr "Об'єднати в календар, що вже існує"
 
-#: actionmanager.cpp:1693
+#: actionmanager.cpp:1706
 #, kde-format
 msgctxt "@action:button"
 msgid "Add as new calendar"
@@ -1771,7 +1771,7 @@ msgctxt "@info"
 msgid "Delete calendar failed: <message>%1</message>"
 msgstr "Не вдалося вилучити календар: <message>%1</message>"
 
-#: calendarview.cpp:269
+#: calendarview.cpp:270
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1781,7 +1781,7 @@ msgstr ""
 "<para><emphasis>Не вибрано пункт</emphasis></para><para>Виберіть подію, "
 "завдання або запис журналу, щоб тут переглянути його подробиці.</para>"
 
-#: calendarview.cpp:273
+#: calendarview.cpp:274
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1791,19 +1791,19 @@ msgstr ""
 "Переглянути тут подробиці подій, записів журналів, завдань вибраних в "
 "головному вікні KOrganizer."
 
-#: calendarview.cpp:708
+#: calendarview.cpp:713
 #, kde-format
 msgctxt "@info/plain"
 msgid "Todo completed: %1 (%2)"
 msgstr "Виконання завдання: %1 (%2)"
 
-#: calendarview.cpp:717
+#: calendarview.cpp:722
 #, kde-format
 msgctxt "@info/plain"
 msgid "Journal of %1"
 msgstr "Журнал - %1"
 
-#: calendarview.cpp:766
+#: calendarview.cpp:771
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1813,21 +1813,21 @@ msgstr ""
 "Пункт <resource>%1</resource> фільтрується відповідно до поточних правил "
 "фільтрування, тому його буде приховано і не показано у перегляді."
 
-#: calendarview.cpp:846 kontactplugin/korganizer/apptsummarywidget.cpp:230
+#: calendarview.cpp:851 kontactplugin/korganizer/apptsummarywidget.cpp:230
 #: kontactplugin/korganizer/todosummarywidget.cpp:359
 #, kde-format
 msgctxt "@info"
 msgid "Do you really want to permanently remove the item \"%1\"?"
 msgstr "Ви дійсно хочете остаточно вилучити пункт «%1»?"
 
-#: calendarview.cpp:847 kontactplugin/korganizer/apptsummarywidget.cpp:231
+#: calendarview.cpp:852 kontactplugin/korganizer/apptsummarywidget.cpp:231
 #: kontactplugin/korganizer/todosummarywidget.cpp:360
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Item?"
 msgstr "Вилучити пункт?"
 
-#: calendarview.cpp:922
+#: calendarview.cpp:927
 #, kde-format
 msgctxt "@info"
 msgid "Paste failed: unable to determine a valid target date."
@@ -1835,79 +1835,79 @@ msgstr ""
 "Спроба вставлення завершилася невдало: не вдалося визначити коректну дату "
 "призначення."
 
-#: calendarview.cpp:1338
+#: calendarview.cpp:1343
 #, kde-format
 msgctxt "@info/plain"
 msgid "Make sub-to-dos independent"
 msgstr "Зробити підзавдання незалежними"
 
-#: calendarview.cpp:1392
+#: calendarview.cpp:1397
 #, kde-format
 msgctxt "@info/plain"
 msgid "Toggle Reminder"
 msgstr "Увімкнути або вимкнути нагадування"
 
-#: calendarview.cpp:1397
+#: calendarview.cpp:1402
 #, kde-kuit-format
 msgctxt "@info alarm enabled"
 msgid "<message>%1</message> reminder is enabled"
 msgstr "Увімкнено нагадування <message>%1</message>"
 
-#: calendarview.cpp:1399
+#: calendarview.cpp:1404
 #, kde-kuit-format
 msgctxt "@info alarm disabled"
 msgid "<message>%1</message> reminder is disabled"
 msgstr "Вимкнено нагадування <message>%1</message>"
 
-#: calendarview.cpp:1402
+#: calendarview.cpp:1407
 #, kde-kuit-format
 msgctxt "@info alarm toggle failed"
 msgid "<message>%1</message> reminder toggle failed"
 msgstr "Не вдалося перемкнути нагадування <message>%1</message>"
 
-#: calendarview.cpp:1433 calendarview.cpp:1491
+#: calendarview.cpp:1438 calendarview.cpp:1496
 #, kde-format
 msgctxt "@info/plain"
 msgid "Toggle To-do Completed"
 msgstr "Увімкнути або вимкнути стан завершеності завдання"
 
-#: calendarview.cpp:1437
+#: calendarview.cpp:1442
 #, kde-kuit-format
 msgctxt "@info percentage completed"
 msgid "To-do <message>%1</message> %2 percent completed"
 msgstr "Завдання <message>%1</message> виконано на %2 відсотків"
 
-#: calendarview.cpp:1440
+#: calendarview.cpp:1445
 #, kde-kuit-format
 msgctxt "@info completed"
 msgid "To-do <message>%1</message> failed to change completion"
 msgstr "Не вдалося перемкнути стан завершеності завдання <message>%1</message>"
 
-#: calendarview.cpp:1543
+#: calendarview.cpp:1548
 #, kde-format
 msgctxt "@info"
 msgid "\"%1\" was successfully copied to %2."
 msgstr "«%1» було успішно скопійовано до %2."
 
-#: calendarview.cpp:1544
+#: calendarview.cpp:1549
 #, kde-format
 msgctxt "@title:window"
 msgid "Copying Succeeded"
 msgstr "Успішне копіювання"
 
-#: calendarview.cpp:1548
+#: calendarview.cpp:1553
 #, kde-format
 msgctxt "@info"
 msgid "Unable to copy the item \"%1\" to %2."
 msgstr "Не вдалося скопіювати запис «%1» до %2."
 
-#: calendarview.cpp:1549 calendarview.cpp:2527
+#: calendarview.cpp:1554 calendarview.cpp:2532
 #, kde-format
 msgctxt "@title:window"
 msgid "Copying Failed"
 msgstr "Копіювання зазнало невдачі"
 
-#: calendarview.cpp:1608
+#: calendarview.cpp:1613
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1917,50 +1917,50 @@ msgstr ""
 "Не вдалося вилучити запис «%1» з початкового календаря. Копію цього запису "
 "було збережено у %2."
 
-#: calendarview.cpp:1612 calendarview.cpp:1628 calendarview.cpp:2562
+#: calendarview.cpp:1617 calendarview.cpp:1633 calendarview.cpp:2567
 #, kde-format
 msgctxt "@title:window"
 msgid "Moving Failed"
 msgstr "Пересування зазнало невдачі"
 
-#: calendarview.cpp:1617
+#: calendarview.cpp:1622
 #, kde-format
 msgctxt "@info"
 msgid "\"%1\" was successfully moved from %2 to %3."
 msgstr "«%1» було успішно пересунуто з %2 до %3."
 
-#: calendarview.cpp:1618
+#: calendarview.cpp:1623
 #, kde-format
 msgctxt "@title:window"
 msgid "Moving Succeeded"
 msgstr "Успішне пересування"
 
-#: calendarview.cpp:1624
+#: calendarview.cpp:1629
 #, kde-format
 msgctxt "@info"
 msgid "Unable to add the item \"%1\" into %2. This item has not been moved."
 msgstr "Не вдалося додати запис «%1» до %2. Цей запис не було пересунуто."
 
-#: calendarview.cpp:1663
+#: calendarview.cpp:1668
 #, kde-format
 msgctxt "@info"
 msgid "Do you want to dissociate the occurrence on %1 from the recurrence?"
 msgstr "Бажаєте виокремити подію о %1 з повторення?"
 
-#: calendarview.cpp:1667 calendarview.cpp:1680 calendarview.cpp:2343
-#: calendarview.cpp:2402 calendarview.cpp:2432
+#: calendarview.cpp:1672 calendarview.cpp:1685 calendarview.cpp:2348
+#: calendarview.cpp:2407 calendarview.cpp:2437
 #, kde-format
 msgctxt "@title:window"
 msgid "KOrganizer Confirmation"
 msgstr "Підтвердження KOrganizer"
 
-#: calendarview.cpp:1668
+#: calendarview.cpp:1673
 #, kde-format
 msgctxt "@action:button"
 msgid "&Dissociate"
 msgstr "Ві&дділити"
 
-#: calendarview.cpp:1675
+#: calendarview.cpp:1680
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1970,79 +1970,79 @@ msgstr ""
 "Бажаєте виокремити випадок %1 з повтору чи також виокремити і всі наступні "
 "випадки?"
 
-#: calendarview.cpp:1681
+#: calendarview.cpp:1686
 #, kde-format
 msgctxt "@action:button"
 msgid "&Only Dissociate This One"
 msgstr "Відділити &лише цю подію"
 
-#: calendarview.cpp:1682
+#: calendarview.cpp:1687
 #, kde-format
 msgctxt "@action:button"
 msgid "&Also Dissociate Future Ones"
 msgstr "Відділити і &майбутні події"
 
-#: calendarview.cpp:1700
+#: calendarview.cpp:1705
 #, kde-format
 msgctxt "@info/plain"
 msgid "Dissociate future occurrences"
 msgstr "Відділяти майбутні події"
 
-#: calendarview.cpp:1702
+#: calendarview.cpp:1707
 #, kde-format
 msgctxt "@info/plain"
 msgid "Dissociate occurrence"
 msgstr "Відділити подію"
 
-#: calendarview.cpp:1709
+#: calendarview.cpp:1714
 #, kde-format
 msgctxt "@info"
 msgid "Dissociating the future occurrences failed."
 msgstr "Відділення майбутніх подій зазнало невдачі."
 
-#: calendarview.cpp:1709 calendarview.cpp:1711
+#: calendarview.cpp:1714 calendarview.cpp:1716
 #, kde-format
 msgctxt "@title:window"
 msgid "Dissociating Failed"
 msgstr "Відділення зазнало невдачі"
 
-#: calendarview.cpp:1711
+#: calendarview.cpp:1716
 #, kde-format
 msgctxt "@info"
 msgid "Dissociating the occurrence failed."
 msgstr "Відділення події зазнало невдачі."
 
-#: calendarview.cpp:1854
+#: calendarview.cpp:1859
 #, kde-format
 msgctxt "@title:window"
 msgid "KOrganizer"
 msgstr "KOrganizer"
 
-#: calendarview.cpp:1873
+#: calendarview.cpp:1878
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Calendar to File"
 msgstr "Експортування календаря до файла"
 
-#: calendarview.cpp:1886
+#: calendarview.cpp:1891
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Do you want to overwrite <filename>%1</filename>?"
 msgstr "Чи бажаєте ви перезаписати <filename>%1</filename>?"
 
-#: calendarview.cpp:1887
+#: calendarview.cpp:1892
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Calendar"
 msgstr "Експортування календаря"
 
-#: calendarview.cpp:1901
+#: calendarview.cpp:1906
 #, kde-format
 msgctxt "@info save failure cause unknown"
 msgid "Reason unknown"
 msgstr "Причина невідома"
 
-#: calendarview.cpp:1903
+#: calendarview.cpp:1908
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2051,13 +2051,13 @@ msgstr ""
 "Неможливо записати файл iCalendar <filename>%1</filename>: <message>%2</"
 "message>"
 
-#: calendarview.cpp:2012 calendarview.cpp:2057
+#: calendarview.cpp:2017 calendarview.cpp:2062
 #, kde-format
 msgctxt "@info/plain"
 msgid "No filter"
 msgstr "Без фільтра"
 
-#: calendarview.cpp:2338
+#: calendarview.cpp:2343
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2069,19 +2069,19 @@ msgstr ""
 "пункт і зробити всі його підзавдання незалежними чи вилучити це завдання з "
 "усіма його підзавданнями?"
 
-#: calendarview.cpp:2344
+#: calendarview.cpp:2349
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete Only This"
 msgstr "Вилучити тільки це"
 
-#: calendarview.cpp:2345 calendarview.cpp:2403
+#: calendarview.cpp:2350 calendarview.cpp:2408
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete All"
 msgstr "Вилучити всі"
 
-#: calendarview.cpp:2377
+#: calendarview.cpp:2382
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2091,13 +2091,13 @@ msgstr ""
 "Пункт <resource>%1</resource> позначено «тільки для читання», його не можна "
 "вилучити; ймовірно, він належить до календаря тільки для читання."
 
-#: calendarview.cpp:2380
+#: calendarview.cpp:2385
 #, kde-format
 msgctxt "@title:window"
 msgid "Removing not possible"
 msgstr "Вилучення неможливе"
 
-#: calendarview.cpp:2399
+#: calendarview.cpp:2404
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2107,13 +2107,13 @@ msgstr ""
 "Пункт календаря <resource>%1</resource> повторюється в багатьох датах. Ви "
 "впевнені, що хочете вилучити його з усіма повтореннями?"
 
-#: calendarview.cpp:2410
+#: calendarview.cpp:2415
 #, kde-format
 msgctxt "@action:button"
 msgid "Also Delete &Future"
 msgstr "Також вилучати &майбутні"
 
-#: calendarview.cpp:2414
+#: calendarview.cpp:2419
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2125,7 +2125,7 @@ msgstr ""
 "Хочете вилучити тільки поточний пункт на %2, всі майбутні повторення, чи всі "
 "його повторення?"
 
-#: calendarview.cpp:2421
+#: calendarview.cpp:2426
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2135,25 +2135,25 @@ msgstr ""
 "Пункт календаря <resource>%1</resource> повторюється в багатьох датах. "
 "Хочете вилучити тільки поточний пункт на %2 чи всі його повторення?"
 
-#: calendarview.cpp:2433
+#: calendarview.cpp:2438
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete C&urrent"
 msgstr "Вилучити пото&чну"
 
-#: calendarview.cpp:2435
+#: calendarview.cpp:2440
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete &All"
 msgstr "Вилучити &всі"
 
-#: calendarview.cpp:2466 calendarview.cpp:2473
+#: calendarview.cpp:2471 calendarview.cpp:2478
 #, kde-format
 msgctxt "@info/plain"
 msgid "Delete \"%1\""
 msgstr "Вилучити «%1»"
 
-#: calendarview.cpp:2505
+#: calendarview.cpp:2510
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -2162,49 +2162,49 @@ msgstr ""
 "У засобі керування календарями знято позначки з усіх календарів. Не вилучено "
 "жодного запису завдання."
 
-#: calendarview.cpp:2510 calendarview.cpp:2792
+#: calendarview.cpp:2515 calendarview.cpp:2797
 #, kde-format
 msgctxt "@info"
 msgid "There are no completed to-dos to purge."
 msgstr "Немає завершених завдань для вилучення."
 
-#: calendarview.cpp:2515
+#: calendarview.cpp:2520
 #, kde-format
 msgctxt "@info"
 msgid "Delete all completed to-dos from checked calendars?"
 msgstr "Вилучити усі виконані завдання з позначених календарів?"
 
-#: calendarview.cpp:2516
+#: calendarview.cpp:2521
 #, kde-format
 msgctxt "@title:window"
 msgid "Purge To-dos"
 msgstr "Очищення завдань"
 
-#: calendarview.cpp:2517
+#: calendarview.cpp:2522
 #, kde-format
 msgctxt "@action:button"
 msgid "Purge"
 msgstr "Очистити"
 
-#: calendarview.cpp:2527
+#: calendarview.cpp:2532
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Unable to copy item <resource>%1</resource>."
 msgstr "Не вдалося скопіювати пункт <resource>%1</resource>."
 
-#: calendarview.cpp:2562
+#: calendarview.cpp:2567
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Unable to move item <resource>%1</resource>."
 msgstr "Не вдалося пересунути пункт <resource>%1</resource>."
 
-#: calendarview.cpp:2784
+#: calendarview.cpp:2789
 #, kde-kuit-format
 msgctxt "@info"
 msgid "0 completed to-dos were purged.<nl/>"
 msgstr "Вилучено 0 записів завершених завдань.<nl/>"
 
-#: calendarview.cpp:2786 calendarview.cpp:2797
+#: calendarview.cpp:2791 calendarview.cpp:2802
 #, kde-format, kde-kuit-format
 msgctxt "@info"
 msgid "%1 to-do was ignored because it has uncompleted or read-only children."
@@ -2223,7 +2223,7 @@ msgstr[3] ""
 "одне завдання проігноровано через те, що у ньому містилися незавершені або "
 "придатні лише для читання дочірні елементи."
 
-#: calendarview.cpp:2790 calendarview.cpp:2795
+#: calendarview.cpp:2795 calendarview.cpp:2800
 #, kde-format
 msgctxt "@info"
 msgid "%1 completed to-do was purged."
@@ -2233,7 +2233,7 @@ msgstr[1] "Вилучено %1 завершених завдання."
 msgstr[2] "Вилучено %1 завершених завдань."
 msgstr[3] "Вилучено одне завершене завдання."
 
-#: calendarview.cpp:2802
+#: calendarview.cpp:2807
 #, kde-kuit-format
 msgctxt "@info"
 msgid "An error occurred while purging completed to-dos: <message>%1</message>"
@@ -2241,7 +2241,7 @@ msgstr ""
 "Під час спроби вилучити завершені завдання сталася помилка: <message>%1</"
 "message>"
 
-#: calendarview.cpp:2863
+#: calendarview.cpp:2868
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2253,7 +2253,7 @@ msgstr ""
 "<para>Щоб переглянути новостворені записи зустрічей, будь ласка, увімкніть "
 "їхній календар у засобі керування календарями.</para>"
 
-#: calendarview.cpp:2867
+#: calendarview.cpp:2872
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2537,31 +2537,31 @@ msgstr ""
 "завдань, порядку денного або журналу (якщо є відповідним) і гортання списку "
 "до області, де буде видимою зустріч."
 
-#: dialog/searchdialog.cpp:40
+#: dialog/searchdialog.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Find in Calendars"
 msgstr "Пошук у календарях"
 
-#: dialog/searchdialog.cpp:73
+#: dialog/searchdialog.cpp:74
 #, kde-format
 msgctxt "@action:button search in calendar"
 msgid "&Search"
 msgstr "&Шукати"
 
-#: dialog/searchdialog.cpp:75
+#: dialog/searchdialog.cpp:76
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Start the search"
 msgstr "Почати пошук"
 
-#: dialog/searchdialog.cpp:76
+#: dialog/searchdialog.cpp:77
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Press this button to start the search."
 msgstr "Натисніть цю кнопку, щоб розпочати пошук."
 
-#: dialog/searchdialog.cpp:146
+#: dialog/searchdialog.cpp:147
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -2571,19 +2571,19 @@ msgstr ""
 "Неправильний пошуковий вираз, неможливо виконати пошук. Будь ласка, введіть "
 "пошуковий вираз використовуючи шаблонні символи «*» та «?» де це необхідно."
 
-#: dialog/searchdialog.cpp:158
+#: dialog/searchdialog.cpp:159
 #, kde-format
 msgctxt "@info"
 msgid "No items were found that match your search pattern."
 msgstr "За вказаним вами шаблоном пошуку не знайдено жодного відповідника."
 
-#: dialog/searchdialog.cpp:159
+#: dialog/searchdialog.cpp:160
 #, kde-format
 msgctxt "@title:window"
 msgid "Search Results"
 msgstr "Результати пошуку"
 
-#: dialog/searchdialog.cpp:174
+#: dialog/searchdialog.cpp:175
 #, kde-format
 msgctxt "@label"
 msgid "%1 match"
@@ -2982,9 +2982,9 @@ msgstr ""
 "Буде показано діалогове вікно, за допомогою якого ви зможете створити запис "
 "журналу."
 
-#: kontactplugin/korganizer/kcmapptsummary.cpp:66
-#: kontactplugin/korganizer/kcmtodosummary.cpp:53
-#: kontactplugin/specialdates/kcmsdsummary.cpp:53
+#: kontactplugin/korganizer/kcmapptsummary.cpp:67
+#: kontactplugin/korganizer/kcmtodosummary.cpp:54
+#: kontactplugin/specialdates/kcmsdsummary.cpp:54
 #, kde-format
 msgid " day"
 msgid_plural " days"
@@ -3873,23 +3873,23 @@ msgctxt "@info:credit"
 msgid "Tobias Koenig"
 msgstr "Tobias Koenig"
 
-#: korganizer.cpp:77 korganizer_part.cpp:59 korganizer_part.cpp:76
+#: korganizer.cpp:78 korganizer_part.cpp:59 korganizer_part.cpp:76
 #, kde-format
 msgid "KOrganizer"
 msgstr "KOrganizer"
 
-#: korganizer.cpp:266
+#: korganizer.cpp:271
 #, kde-format
 msgid "New Calendar"
 msgstr "Новий календар"
 
-#: korganizer.cpp:270
+#: korganizer.cpp:275
 #, kde-format
 msgctxt "the calendar is read-only"
 msgid "read-only"
 msgstr "лише читання"
 
-#: korganizer.cpp:273
+#: korganizer.cpp:278
 #, kde-format
 msgid "Calendar"
 msgstr "Календар"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:03+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2007-09-17 14:45+0545\n"
 "Last-Translator: Nabin Gautam <nabin@mpp.org.np>\n"
 "Language-Team: Nepali <info@mpp.org.np>\n"
@@ -366,42 +366,42 @@ msgctxt "@info:credit"
 msgid "Fester Zigterman"
 msgstr "फेस्टर जिग्टरम्यान"
 
-#: actionmanager.cpp:136
+#: actionmanager.cpp:137
 #, kde-format
 msgctxt "@info"
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing %1."
 msgstr ""
 
-#: actionmanager.cpp:139
+#: actionmanager.cpp:140
 #, fuzzy, kde-format
 #| msgid "Time bar"
 msgctxt "@title:window"
 msgid "Hide menu bar"
 msgstr "समय पट्टी"
 
-#: actionmanager.cpp:256
+#: actionmanager.cpp:257
 #, fuzzy, kde-format
 #| msgid "Import Calendar"
 msgctxt "@action:inmenu"
 msgid "Import &Calendar…"
 msgstr "क्यालेन्डर आयात गर्नुहोस्"
 
-#: actionmanager.cpp:257
+#: actionmanager.cpp:258
 #, fuzzy, kde-format
 #| msgid "Import Calendar"
 msgctxt "@info:status"
 msgid "Import a calendar"
 msgstr "क्यालेन्डर आयात गर्नुहोस्"
 
-#: actionmanager.cpp:258
+#: actionmanager.cpp:259
 #, fuzzy, kde-format
 #| msgid "Import calendar at '%1' into KOrganizer."
 msgctxt "@info:tooltip"
 msgid "Import an iCalendar or vCalendar file"
 msgstr "केडीई आयोजकमा क्यालेन्डर '%1' आयात गर्नुहोस् ।"
 
-#: actionmanager.cpp:260
+#: actionmanager.cpp:261
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -409,55 +409,55 @@ msgid ""
 "iCalendar or vCalendar file into your current calendar collection."
 msgstr ""
 
-#: actionmanager.cpp:268
+#: actionmanager.cpp:269
 #, fuzzy, kde-format
 #| msgid "Import &Calendar..."
 msgctxt "@action:inmenu"
 msgid "Export as &iCalendar…"
 msgstr "क्यालेन्डर आयात गर्नुहोस्..."
 
-#: actionmanager.cpp:269
+#: actionmanager.cpp:270
 #, fuzzy, kde-format
 #| msgid "Import Calendar"
 msgctxt "@info:status"
 msgid "Export calendar to file"
 msgstr "क्यालेन्डर आयात गर्नुहोस्"
 
-#: actionmanager.cpp:270
+#: actionmanager.cpp:271
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Export your calendar to an iCalendar file"
 msgstr ""
 
-#: actionmanager.cpp:271
+#: actionmanager.cpp:272
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Allows you to export your entire calendar collection to one iCalendar file."
 msgstr ""
 
-#: actionmanager.cpp:277
+#: actionmanager.cpp:278
 #, fuzzy, kde-format
 #| msgid "Archive O&ld Entries..."
 msgctxt "@action:inmenu"
 msgid "Archive O&ld Incidences…"
 msgstr "पुराना प्रविष्टिको सङ्ग्रह गर्नुहोस्..."
 
-#: actionmanager.cpp:278
+#: actionmanager.cpp:279
 #, fuzzy, kde-format
 #| msgid "Archive/Delete Past Events and To-dos"
 msgctxt "@info:status"
 msgid "Archive events and to-dos to a file"
 msgstr "बिगतका घटना र गर्नुपर्ने कार्यलाई सङ्ग्रह गर्नुहोस्/मेट्नुहोस्"
 
-#: actionmanager.cpp:279
+#: actionmanager.cpp:280
 #, fuzzy, kde-format
 #| msgid "Archive old events to a separate file"
 msgctxt "@info:tooltip"
 msgid "Archive old events and to-dos to an iCalendar file"
 msgstr "फरक फाइलमा पुराना घटना सङ्ग्रह गर्नुहोस्"
 
-#: actionmanager.cpp:281
+#: actionmanager.cpp:282
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -466,7 +466,7 @@ msgid ""
 "your existing calendar collection."
 msgstr ""
 
-#: actionmanager.cpp:289
+#: actionmanager.cpp:290
 #, fuzzy, kde-format
 #| msgctxt "delete completed to-dos"
 #| msgid "Pur&ge Completed To-dos"
@@ -474,7 +474,7 @@ msgctxt "@action:inmenu"
 msgid "Pur&ge Completed To-dos"
 msgstr "समाप्त भएको गर्नुपर्ने कार्य शुद्धीकरण गर्नुहोस्"
 
-#: actionmanager.cpp:290
+#: actionmanager.cpp:291
 #, fuzzy, kde-format
 #| msgctxt "delete completed to-dos"
 #| msgid "Pur&ge Completed To-dos"
@@ -482,14 +482,14 @@ msgctxt "@info:status"
 msgid "Purge completed to-dos"
 msgstr "समाप्त भएको गर्नुपर्ने कार्य शुद्धीकरण गर्नुहोस्"
 
-#: actionmanager.cpp:291
+#: actionmanager.cpp:292
 #, fuzzy, kde-format
 #| msgid "Delete all completed to-dos?"
 msgctxt "@info:tooltip"
 msgid "Remove completed to-dos from your calendar"
 msgstr "समाप्त भएका सबै गर्नुपर्ने कार्य मेट्नुहुन्छ ?"
 
-#: actionmanager.cpp:293
+#: actionmanager.cpp:294
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -497,35 +497,35 @@ msgid ""
 "This action cannot be undone!"
 msgstr ""
 
-#: actionmanager.cpp:330 actionmanager.cpp:629 actionmanager.cpp:1337
-#: actionmanager.cpp:1375
+#: actionmanager.cpp:331 actionmanager.cpp:630 actionmanager.cpp:1350
+#: actionmanager.cpp:1388
 #, fuzzy, kde-format
 #| msgid "&Delete"
 msgctxt "@action:inmenu"
 msgid "&Delete"
 msgstr "मेट्नुहोस्"
 
-#: actionmanager.cpp:347
+#: actionmanager.cpp:348
 #, fuzzy, kde-format
 #| msgid "What's &Next"
 msgctxt "@action:inmenu"
 msgid "What's &Next"
 msgstr "पछिल्लो के हो"
 
-#: actionmanager.cpp:348
+#: actionmanager.cpp:349
 #, fuzzy, kde-format
 #| msgid "What's Next?"
 msgctxt "@info:status"
 msgid "What's Next View"
 msgstr "पछिल्लो के हो ?"
 
-#: actionmanager.cpp:349
+#: actionmanager.cpp:350
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the What's Next View"
 msgstr ""
 
-#: actionmanager.cpp:351
+#: actionmanager.cpp:352
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -535,28 +535,28 @@ msgid ""
 "Navigator sidebar will be shown."
 msgstr ""
 
-#: actionmanager.cpp:359
+#: actionmanager.cpp:360
 #, fuzzy, kde-format
 #| msgid "&Month"
 msgctxt "@action:inmenu"
 msgid "&Month"
 msgstr "महिना"
 
-#: actionmanager.cpp:360
+#: actionmanager.cpp:361
 #, fuzzy, kde-format
 #| msgid "Month View"
 msgctxt "@info:status"
 msgid "Month View"
 msgstr "महिना दृश्य"
 
-#: actionmanager.cpp:361
+#: actionmanager.cpp:362
 #, fuzzy, kde-format
 #| msgid "Month View"
 msgctxt "@info:tooltip"
 msgid "Switch to the Month View"
 msgstr "महिना दृश्य"
 
-#: actionmanager.cpp:363
+#: actionmanager.cpp:364
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -564,28 +564,28 @@ msgid ""
 "familiar monthly calendar layout."
 msgstr ""
 
-#: actionmanager.cpp:369
+#: actionmanager.cpp:370
 #, fuzzy, kde-format
 #| msgid "Agenda view"
 msgctxt "@action:inmenu"
 msgid "&Agenda"
 msgstr "एजेन्डा दृश्य"
 
-#: actionmanager.cpp:372
+#: actionmanager.cpp:373
 #, fuzzy, kde-format
 #| msgid "Agenda View"
 msgctxt "@info:status"
 msgid "Agenda View"
 msgstr "एजेन्डा दृश्य"
 
-#: actionmanager.cpp:373
+#: actionmanager.cpp:374
 #, fuzzy, kde-format
 #| msgid "Show in context"
 msgctxt "@info:tooltip"
 msgid "Switch to the Agenda View"
 msgstr "सन्दर्भमा देखाउनुहोस्"
 
-#: actionmanager.cpp:375
+#: actionmanager.cpp:376
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -594,27 +594,27 @@ msgid ""
 "each event in the day timetable."
 msgstr ""
 
-#: actionmanager.cpp:382
+#: actionmanager.cpp:383
 #, fuzzy, kde-format
 #| msgid "&Events"
 msgctxt "@action:inmenu"
 msgid "&Event List"
 msgstr "घटना"
 
-#: actionmanager.cpp:383
+#: actionmanager.cpp:384
 #, fuzzy, kde-format
 #| msgid "Timespan View Plugin"
 msgctxt "@info:status"
 msgid "List View"
 msgstr "टाइमस्पान दृश्य प्लगइन"
 
-#: actionmanager.cpp:384
+#: actionmanager.cpp:385
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the List View"
 msgstr ""
 
-#: actionmanager.cpp:386
+#: actionmanager.cpp:387
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -622,21 +622,21 @@ msgid ""
 "journal entries for the dates selected in the Date Navigator as a list."
 msgstr ""
 
-#: actionmanager.cpp:392
+#: actionmanager.cpp:393
 #, fuzzy, kde-format
 #| msgid "&To-do List"
 msgctxt "@action:inmenu"
 msgid "&To-do List"
 msgstr "गर्नुपर्ने कार्यको सूची"
 
-#: actionmanager.cpp:393
+#: actionmanager.cpp:394
 #, fuzzy, kde-format
 #| msgid "To-do List"
 msgctxt "@info:status"
 msgid "To-do List View"
 msgstr "गर्नुपर्ने कार्यको सूची"
 
-#: actionmanager.cpp:394
+#: actionmanager.cpp:395
 #, fuzzy, kde-format
 #| msgctxt "N days/hours/minutes before/after the start/end"
 #| msgid "%1 after the start"
@@ -644,7 +644,7 @@ msgctxt "@info:tooltip"
 msgid "Switch to the To-do List View"
 msgstr "सुरु पछिका %1"
 
-#: actionmanager.cpp:396
+#: actionmanager.cpp:397
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -652,28 +652,28 @@ msgid ""
 "tasks that need to be done."
 msgstr ""
 
-#: actionmanager.cpp:402
+#: actionmanager.cpp:403
 #, fuzzy, kde-format
 #| msgid "&Journal"
 msgctxt "@action:inmenu"
 msgid "&Journal"
 msgstr "जर्नल"
 
-#: actionmanager.cpp:403
+#: actionmanager.cpp:404
 #, fuzzy, kde-format
 #| msgid "Journal entries"
 msgctxt "@info:status"
 msgid "Journal View"
 msgstr "जर्नल प्रविष्ट"
 
-#: actionmanager.cpp:404
+#: actionmanager.cpp:405
 #, fuzzy, kde-format
 #| msgid "Sets the Title of this journal entry."
 msgctxt "@info:tooltip"
 msgid "Switch to the Journal View"
 msgstr "यस जर्नल प्रविष्टिको शीर्षक सेट गर्छ ।"
 
-#: actionmanager.cpp:406
+#: actionmanager.cpp:407
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -681,28 +681,28 @@ msgid ""
 "reflections, occurrences or experiences."
 msgstr ""
 
-#: actionmanager.cpp:412
+#: actionmanager.cpp:413
 #, fuzzy, kde-format
 #| msgid "Time zone:"
 msgctxt "@action:inmenu"
 msgid "Time&line"
 msgstr "समय क्षेत्र:"
 
-#: actionmanager.cpp:413
+#: actionmanager.cpp:414
 #, fuzzy, kde-format
 #| msgid "Center View"
 msgctxt "@info:status"
 msgid "Timeline View"
 msgstr "दृश्य केन्द्रिकृत गर्नुहोस्"
 
-#: actionmanager.cpp:414
+#: actionmanager.cpp:415
 #, fuzzy, kde-format
 #| msgid "Center View"
 msgctxt "@info:tooltip"
 msgid "Switch to the Timeline View"
 msgstr "दृश्य केन्द्रिकृत गर्नुहोस्"
 
-#: actionmanager.cpp:416
+#: actionmanager.cpp:417
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -710,28 +710,28 @@ msgid ""
 "timespan in a Gantt view. Each calendar is displayed in a separate line."
 msgstr ""
 
-#: actionmanager.cpp:425
+#: actionmanager.cpp:426
 #, fuzzy, kde-format
 #| msgid "&Refresh"
 msgctxt "@action:inmenu"
 msgid "&Refresh"
 msgstr "ताजा पार्नुहोस्"
 
-#: actionmanager.cpp:426
+#: actionmanager.cpp:427
 #, fuzzy, kde-format
 #| msgid "&Refresh"
 msgctxt "@info:status"
 msgid "Refresh"
 msgstr "ताजा पार्नुहोस्"
 
-#: actionmanager.cpp:427
+#: actionmanager.cpp:428
 #, fuzzy, kde-format
 #| msgid "Before the End"
 msgctxt "@info:tooltip"
 msgid "Refresh the display"
 msgstr "अन्त्य अगाडि"
 
-#: actionmanager.cpp:429
+#: actionmanager.cpp:430
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -739,28 +739,28 @@ msgid ""
 "sync or update any calendar folders."
 msgstr ""
 
-#: actionmanager.cpp:438
+#: actionmanager.cpp:439
 #, fuzzy, kde-format
 #| msgid "F&ilter"
 msgctxt "@action:inmenu"
 msgid "F&ilter"
 msgstr "फिल्टर"
 
-#: actionmanager.cpp:439
+#: actionmanager.cpp:440
 #, fuzzy, kde-format
 #| msgid "Print &incidence"
 msgctxt "@info:status"
 msgid "Filter incidences"
 msgstr "घटना मुद्रण गर्नुहोस्"
 
-#: actionmanager.cpp:440
+#: actionmanager.cpp:441
 #, fuzzy, kde-format
 #| msgid "Activates a reminder for this event or to-do."
 msgctxt "@info:tooltip"
 msgid "Filter incidences from the calendar"
 msgstr "यो घटना वा गर्नुपर्ने कार्यका लागि स्मरणकर्ता सक्रिय पार्छ ।"
 
-#: actionmanager.cpp:442
+#: actionmanager.cpp:443
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -768,98 +768,98 @@ msgid ""
 "created first. See \"Manage View Filters\" option in the Settings menu."
 msgstr ""
 
-#: actionmanager.cpp:454
+#: actionmanager.cpp:455
 #, fuzzy, kde-format
 #| msgid "Zoom In Horizontally"
 msgctxt "@action:inmenu"
 msgid "In Horizontally"
 msgstr "तेर्सो जुम बढाउनुहोस्"
 
-#: actionmanager.cpp:459
+#: actionmanager.cpp:460
 #, fuzzy, kde-format
 #| msgid "Zoom Out Horizontally"
 msgctxt "@action:inmenu"
 msgid "Out Horizontally"
 msgstr "तेर्सो जुम घटाउनुहोस्"
 
-#: actionmanager.cpp:464
+#: actionmanager.cpp:465
 #, fuzzy, kde-format
 #| msgid "Zoom In Vertically"
 msgctxt "@action:inmenu"
 msgid "In Vertically"
 msgstr "ठाडो जुम बढाउनुहोस्"
 
-#: actionmanager.cpp:469
+#: actionmanager.cpp:470
 #, fuzzy, kde-format
 #| msgid "Zoom Out Vertically"
 msgctxt "@action:inmenu"
 msgid "Out Vertically"
 msgstr "ठाडो जुम घटाउनुहोस्"
 
-#: actionmanager.cpp:478
+#: actionmanager.cpp:479
 #, fuzzy, kde-format
 #| msgid "day"
 msgctxt "@action:inmenu Jump to today"
 msgid "To &Today"
 msgstr "दिन"
 
-#: actionmanager.cpp:479
+#: actionmanager.cpp:480
 #, fuzzy, kde-format
 #| msgid "day"
 msgctxt "@action:button"
 msgid "Today"
 msgstr "दिन"
 
-#: actionmanager.cpp:480
+#: actionmanager.cpp:481
 #, fuzzy, kde-format
 #| msgid "Go to &Today"
 msgctxt "@info:status"
 msgid "Scroll to Today"
 msgstr "आजको दिनमा जानुहोस्"
 
-#: actionmanager.cpp:481 widgets/navigatorbar.cpp:38
+#: actionmanager.cpp:482 widgets/navigatorbar.cpp:38
 #, fuzzy, kde-format
 #| msgid "Go to &Today"
 msgctxt "@info:tooltip"
 msgid "Scroll the view to today"
 msgstr "आजको दिनमा जानुहोस्"
 
-#: actionmanager.cpp:482
+#: actionmanager.cpp:483
 #, fuzzy, kde-format
 #| msgid "Replace the currently selected date with this date."
 msgctxt "@info:whatsthis"
 msgid "Scrolls the current view to today's date."
 msgstr "यस मितिमा हालै चयन गरिएको मिति बदल्नुहोस् ।"
 
-#: actionmanager.cpp:488
+#: actionmanager.cpp:489
 #, fuzzy, kde-format
 #| msgid "Go &Backward"
 msgctxt "@action:inmenu scroll backward"
 msgid "&Backward"
 msgstr "पछाडि जानुहोस्"
 
-#: actionmanager.cpp:490
+#: actionmanager.cpp:491
 #, fuzzy, kde-format
 #| msgid "Balak"
 msgctxt "@action:button scroll backward"
 msgid "Back"
 msgstr "बालाक"
 
-#: actionmanager.cpp:491
+#: actionmanager.cpp:492
 #, fuzzy, kde-format
 #| msgid "Go &Backward"
 msgctxt "@info:status"
 msgid "Scroll Backward"
 msgstr "पछाडि जानुहोस्"
 
-#: actionmanager.cpp:492
+#: actionmanager.cpp:493
 #, fuzzy, kde-format
 #| msgid "Go &Backward"
 msgctxt "@info:tooltip"
 msgid "Scroll the view backward"
 msgstr "पछाडि जानुहोस्"
 
-#: actionmanager.cpp:494
+#: actionmanager.cpp:495
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -867,35 +867,35 @@ msgid ""
 "calendar view."
 msgstr ""
 
-#: actionmanager.cpp:501
+#: actionmanager.cpp:502
 #, fuzzy, kde-format
 #| msgid "Forwarding"
 msgctxt "@action:inmenu scroll forward"
 msgid "&Forward"
 msgstr "फरवार्डिङ"
 
-#: actionmanager.cpp:503
+#: actionmanager.cpp:504
 #, fuzzy, kde-format
 #| msgid "Forwarding"
 msgctxt "@action:button scroll forward"
 msgid "Forward"
 msgstr "फरवार्डिङ"
 
-#: actionmanager.cpp:504
+#: actionmanager.cpp:505
 #, fuzzy, kde-format
 #| msgid "Go &Forward"
 msgctxt "@info:status"
 msgid "Scroll Forward"
 msgstr "अगाडि जानुहोस्"
 
-#: actionmanager.cpp:505
+#: actionmanager.cpp:506
 #, fuzzy, kde-format
 #| msgid "Go &Forward"
 msgctxt "@info:tooltip"
 msgid "Scroll the view forward"
 msgstr "अगाडि जानुहोस्"
 
-#: actionmanager.cpp:507
+#: actionmanager.cpp:508
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -903,40 +903,40 @@ msgid ""
 "calendar view."
 msgstr ""
 
-#: actionmanager.cpp:513
+#: actionmanager.cpp:514
 #, fuzzy, kde-format
 #| msgid "&Day"
 msgctxt "@action:inmenu"
 msgid "&Day"
 msgstr "दिन"
 
-#: actionmanager.cpp:514
+#: actionmanager.cpp:515
 #, fuzzy, kde-format
 #| msgid "Day"
 msgctxt "@action:inmenu agenda view show 1 day at a time"
 msgid "Day"
 msgstr "दिन"
 
-#: actionmanager.cpp:515
+#: actionmanager.cpp:516
 #, kde-format
 msgctxt "@info:status"
 msgid "View 1 day at a time"
 msgstr ""
 
-#: actionmanager.cpp:516
+#: actionmanager.cpp:517
 #, fuzzy, kde-format
 #| msgid "Show in context"
 msgctxt "@info:tooltip"
 msgid "Show 1 day at a time in Agenda View"
 msgstr "सन्दर्भमा देखाउनुहोस्"
 
-#: actionmanager.cpp:517
+#: actionmanager.cpp:518
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show only 1 day at a time in Agenda View."
 msgstr ""
 
-#: actionmanager.cpp:524
+#: actionmanager.cpp:525
 #, fuzzy, kde-format
 #| msgid "&Next Day"
 #| msgid_plural "&Next %1 Days"
@@ -944,20 +944,20 @@ msgctxt "@action:inmenu agenda view show a few days at a time"
 msgid "&Next Days"
 msgstr "पछिल्लो दिन"
 
-#: actionmanager.cpp:525
+#: actionmanager.cpp:526
 #, kde-format
 msgctxt "@info:status"
 msgid "View a few days at a time"
 msgstr ""
 
-#: actionmanager.cpp:526
+#: actionmanager.cpp:527
 #, fuzzy, kde-format
 #| msgid "Show in context"
 msgctxt "@info:tooltip"
 msgid "Show the next few days at a time in Agenda View"
 msgstr "सन्दर्भमा देखाउनुहोस्"
 
-#: actionmanager.cpp:529
+#: actionmanager.cpp:530
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -967,14 +967,14 @@ msgid ""
 "days shown."
 msgstr ""
 
-#: actionmanager.cpp:536
+#: actionmanager.cpp:537
 #, fuzzy, kde-format
 #| msgid "Schedule"
 msgctxt "@action:inmenu"
 msgid "W&eek Schedule"
 msgstr "कार्यतालिका"
 
-#: actionmanager.cpp:537
+#: actionmanager.cpp:538
 #, fuzzy, kde-format
 #| msgid "Schedule"
 msgctxt ""
@@ -983,14 +983,14 @@ msgctxt ""
 msgid "Week Schedule"
 msgstr "कार्यतालिका"
 
-#: actionmanager.cpp:538
+#: actionmanager.cpp:539
 #, kde-format
 msgctxt "@info:status"
 msgid ""
 "Show a week at a time showing days included in your weekly schedule only"
 msgstr ""
 
-#: actionmanager.cpp:540
+#: actionmanager.cpp:541
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -998,7 +998,7 @@ msgid ""
 "in your weekly schedule (ie. weekends are excluded)"
 msgstr ""
 
-#: actionmanager.cpp:543
+#: actionmanager.cpp:544
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1009,61 +1009,61 @@ msgid ""
 "view is intended for showing the week without weekend days.</para>"
 msgstr ""
 
-#: actionmanager.cpp:552
+#: actionmanager.cpp:553
 #, fuzzy, kde-format
 #| msgid "&Week"
 msgctxt "@action:inmenu"
 msgid "&Week"
 msgstr "हप्ता"
 
-#: actionmanager.cpp:553
+#: actionmanager.cpp:554
 #, fuzzy, kde-format
 #| msgid "Week"
 msgctxt "@action:inmenu agenda view show a week at a time"
 msgid "Week"
 msgstr "हप्ता"
 
-#: actionmanager.cpp:554
+#: actionmanager.cpp:555
 #, kde-format
 msgctxt "@info:status"
 msgid "View a week at a time"
 msgstr ""
 
-#: actionmanager.cpp:555
+#: actionmanager.cpp:556
 #, fuzzy, kde-format
 #| msgid "Show in context"
 msgctxt "@info:tooltip"
 msgid "Show 1 week at a time in Agenda View"
 msgstr "सन्दर्भमा देखाउनुहोस्"
 
-#: actionmanager.cpp:556
+#: actionmanager.cpp:557
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show a week at a time in Agenda View."
 msgstr ""
 
-#: actionmanager.cpp:563
+#: actionmanager.cpp:564
 #, fuzzy, kde-format
 #| msgid "New Event"
 msgctxt "@action:inmenu"
 msgid "New E&vent…"
 msgstr "नयाँ घटना"
 
-#: actionmanager.cpp:564
+#: actionmanager.cpp:565
 #, fuzzy, kde-format
 #| msgid "Click to add a new to-do"
 msgctxt "@info:status"
 msgid "Create a new Event"
 msgstr "नयाँ गर्नुपर्ने कार्य थप्न क्लिक गर्नुहोस्"
 
-#: actionmanager.cpp:565
+#: actionmanager.cpp:566
 #, fuzzy, kde-format
 #| msgid "Click to add a new to-do"
 msgctxt "@info:tooltip"
 msgid "Create a new Event"
 msgstr "नयाँ गर्नुपर्ने कार्य थप्न क्लिक गर्नुहोस्"
 
-#: actionmanager.cpp:567
+#: actionmanager.cpp:568
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1071,28 +1071,28 @@ msgid ""
 "attendees, recurrences and much more."
 msgstr ""
 
-#: actionmanager.cpp:573
+#: actionmanager.cpp:574
 #, fuzzy, kde-format
 #| msgid "New To-do"
 msgctxt "@action:inmenu"
 msgid "New &To-do…"
 msgstr "गर्नुपर्ने नयाँ कार्य"
 
-#: actionmanager.cpp:574
+#: actionmanager.cpp:575
 #, fuzzy, kde-format
 #| msgid "Click to add a new to-do"
 msgctxt "@info:status"
 msgid "Create a new To-do"
 msgstr "नयाँ गर्नुपर्ने कार्य थप्न क्लिक गर्नुहोस्"
 
-#: actionmanager.cpp:575
+#: actionmanager.cpp:576
 #, fuzzy, kde-format
 #| msgid "Click to add a new to-do"
 msgctxt "@info:tooltip"
 msgid "Create a new To-do"
 msgstr "नयाँ गर्नुपर्ने कार्य थप्न क्लिक गर्नुहोस्"
 
-#: actionmanager.cpp:577
+#: actionmanager.cpp:578
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1100,103 +1100,103 @@ msgid ""
 "attendees, recurrences and much more."
 msgstr ""
 
-#: actionmanager.cpp:584
+#: actionmanager.cpp:585
 #, fuzzy, kde-format
 #| msgid "New Su&b-to-do..."
 msgctxt "@action:inmenu"
 msgid "New Su&b-to-do…"
 msgstr "गर्नुपर्ने नयाँ उप-कार्य..."
 
-#: actionmanager.cpp:592
+#: actionmanager.cpp:593
 #, fuzzy, kde-format
 #| msgid "New &Journal..."
 msgctxt "@action:inmenu"
 msgid "New &Journal…"
 msgstr "नयाँ जर्नल..."
 
-#: actionmanager.cpp:593
+#: actionmanager.cpp:594
 #, fuzzy, kde-format
 #| msgid "Click to add a new to-do"
 msgctxt "@info:status"
 msgid "Create a new Journal"
 msgstr "नयाँ गर्नुपर्ने कार्य थप्न क्लिक गर्नुहोस्"
 
-#: actionmanager.cpp:594
+#: actionmanager.cpp:595
 #, fuzzy, kde-format
 #| msgid "Click to add a new to-do"
 msgctxt "@info:tooltip"
 msgid "Create a new Journal"
 msgstr "नयाँ गर्नुपर्ने कार्य थप्न क्लिक गर्नुहोस्"
 
-#: actionmanager.cpp:595
+#: actionmanager.cpp:596
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Starts a dialog that allows you to create a new Journal entry."
 msgstr ""
 
-#: actionmanager.cpp:600
+#: actionmanager.cpp:601
 #, fuzzy, kde-format
 #| msgid "Pick Date"
 msgctxt "@action:inmenu Jump to date"
 msgid "&Pick a Date"
 msgstr "मिति लिनुहोस्"
 
-#: actionmanager.cpp:601
+#: actionmanager.cpp:602
 #, fuzzy, kde-format
 #| msgid "&Date:"
 msgctxt "@action:button"
 msgid "Date"
 msgstr "मिति:"
 
-#: actionmanager.cpp:602
+#: actionmanager.cpp:603
 #, fuzzy, kde-format
 #| msgid "Go to &Today"
 msgctxt "@info:status"
 msgid "Scroll the view to user selected dates"
 msgstr "आजको दिनमा जानुहोस्"
 
-#: actionmanager.cpp:603
+#: actionmanager.cpp:604
 #, fuzzy, kde-format
 #| msgid "Go to &Today"
 msgctxt "@info:tooltip"
 msgid "Scroll the view to user selected dates"
 msgstr "आजको दिनमा जानुहोस्"
 
-#: actionmanager.cpp:604
+#: actionmanager.cpp:605
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Opens a date selection dialog for quickly navigating the view."
 msgstr ""
 
-#: actionmanager.cpp:609
+#: actionmanager.cpp:610
 #, fuzzy, kde-format
 #| msgid "Configure &Plugin..."
 msgctxt "@action:inmenu"
 msgid "Configure View…"
 msgstr "प्लगइन कन्फिगर गर्नुहोस्..."
 
-#: actionmanager.cpp:610
+#: actionmanager.cpp:611
 #, fuzzy, kde-format
 #| msgid "Configure Holidays"
 msgctxt "@action:button"
 msgid "Configure"
 msgstr "बिदा दिन कन्फिगर गर्नुहोस्"
 
-#: actionmanager.cpp:611
+#: actionmanager.cpp:612
 #, fuzzy, kde-format
 #| msgid "Configure &Date && Time..."
 msgctxt "@info:status"
 msgid "Configure the multi-calendar view"
 msgstr "मिति र समय कन्फिगर गर्नुहोस्..."
 
-#: actionmanager.cpp:612
+#: actionmanager.cpp:613
 #, fuzzy, kde-format
 #| msgid "Configure &Date && Time..."
 msgctxt "@info:tooltip"
 msgid "Configure the multi-calendar view"
 msgstr "मिति र समय कन्फिगर गर्नुहोस्..."
 
-#: actionmanager.cpp:614
+#: actionmanager.cpp:615
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1205,7 +1205,7 @@ msgid ""
 "Calendars options in the Views->Agenda Views settings."
 msgstr ""
 
-#: actionmanager.cpp:621 actionmanager.cpp:1331 actionmanager.cpp:1373
+#: actionmanager.cpp:622 actionmanager.cpp:1344 actionmanager.cpp:1386
 #: koeventpopupmenu.cpp:39
 #, fuzzy, kde-format
 #| msgid "&Show"
@@ -1213,7 +1213,7 @@ msgctxt "@action:inmenu"
 msgid "&Show"
 msgstr "देखाउनुहोस्"
 
-#: actionmanager.cpp:625 actionmanager.cpp:1334 actionmanager.cpp:1374
+#: actionmanager.cpp:626 actionmanager.cpp:1347 actionmanager.cpp:1387
 #: koeventpopupmenu.cpp:41
 #, fuzzy, kde-format
 #| msgid "&Edit"
@@ -1221,7 +1221,7 @@ msgctxt "@action:inmenu"
 msgid "&Edit…"
 msgstr "सम्पादन गर्नुहोस्"
 
-#: actionmanager.cpp:634
+#: actionmanager.cpp:635
 #, fuzzy, kde-format
 #| msgid "&Make Sub-to-do Independent"
 msgctxt "@action:inmenu"
@@ -1232,42 +1232,42 @@ msgstr "गर्नुपर्ने साहायक कार्य स्
 #. mCalendarView, SLOT(toggleAlarm()),
 #. mACollection, "activate_alarm" );
 #. ************************* SCHEDULE MENU *******************************
-#: actionmanager.cpp:646
+#: actionmanager.cpp:647
 #, fuzzy, kde-format
 #| msgid "&Publish Item Information..."
 msgctxt "@action:inmenu"
 msgid "&Publish Item Information…"
 msgstr "वस्तु सूचना प्रकाशन गर्नुहोस्..."
 
-#: actionmanager.cpp:653
+#: actionmanager.cpp:654
 #, fuzzy, kde-format
 #| msgid "Send &Invitation to Attendees"
 msgctxt "@action:inmenu"
 msgid "Send &Invitation to Attendees"
 msgstr "सहभागीलाई निमन्त्रणा पठाउनुहोस्"
 
-#: actionmanager.cpp:661
+#: actionmanager.cpp:662
 #, fuzzy, kde-format
 #| msgid "Re&quest Update"
 msgctxt "@action:inmenu"
 msgid "Re&quest Update"
 msgstr "अनुरोध अद्यावधिक गर्नुहोस्"
 
-#: actionmanager.cpp:669
+#: actionmanager.cpp:670
 #, fuzzy, kde-format
 #| msgid "Send &Cancellation to Attendees"
 msgctxt "@action:inmenu"
 msgid "Send &Cancellation to Attendees"
 msgstr "सहभागीलाई रद्द पठाउनुहोस्"
 
-#: actionmanager.cpp:677
+#: actionmanager.cpp:678
 #, fuzzy, kde-format
 #| msgid "Send Status &Update"
 msgctxt "@action:inmenu"
 msgid "Send Status &Update"
 msgstr "स्थिति अद्यावधिक पठाउनुहोस्"
 
-#: actionmanager.cpp:685
+#: actionmanager.cpp:686
 #, fuzzy, kde-format
 #| msgctxt "counter proposal"
 #| msgid "Request Chan&ge"
@@ -1275,98 +1275,98 @@ msgctxt "@action:inmenu counter proposal"
 msgid "Request Chan&ge"
 msgstr "अनुरोध परिवर्तन गर्नुहोस्"
 
-#: actionmanager.cpp:693
+#: actionmanager.cpp:694
 #, fuzzy, kde-format
 #| msgid "&Mail Free Busy Information..."
 msgctxt "@action:inmenu"
 msgid "&Mail Free Busy Information…"
 msgstr "स्वतन्त्र व्यस्त सूचना मेल गर्नुहोस्..."
 
-#: actionmanager.cpp:698
+#: actionmanager.cpp:699
 #, fuzzy, kde-format
 #| msgid "&Send as iCalendar..."
 msgctxt "@action:inmenu"
 msgid "&Send as iCalendar…"
 msgstr "आई क्यालेन्डरका रूपमा पठाउनुहोस्"
 
-#: actionmanager.cpp:705
+#: actionmanager.cpp:706
 #, fuzzy, kde-format
 #| msgid "&Upload Free Busy Information"
 msgctxt "@action:inmenu"
 msgid "&Upload Free Busy Information"
 msgstr "स्वतन्त्र व्यस्त सूचना अनलोड गर्नुहोस्"
 
-#: actionmanager.cpp:711
+#: actionmanager.cpp:712
 #, fuzzy, kde-format
 #| msgid "&Addressbook"
 msgctxt "@action:inmenu"
 msgid "&Address Book"
 msgstr "ठेगाना पुस्तिका"
 
-#: actionmanager.cpp:719
+#: actionmanager.cpp:720
 #, fuzzy, kde-format
 #| msgid "Show Date Navigator"
 msgctxt "@action:inmenu"
 msgid "Show Date Navigator"
 msgstr "मिति नेभिगेटर देखाउनुहोस्"
 
-#: actionmanager.cpp:723
+#: actionmanager.cpp:724
 #, fuzzy, kde-format
 #| msgid "Show To-do View"
 msgctxt "@action:inmenu"
 msgid "Show To-do List"
 msgstr "गर्नुपर्ने कार्य दृश्य देखाउनुहोस्"
 
-#: actionmanager.cpp:727
+#: actionmanager.cpp:728
 #, fuzzy, kde-format
 #| msgid "Show Item Viewer"
 msgctxt "@action:inmenu"
 msgid "Show Item Viewer"
 msgstr "वस्तु दर्शक देखाउनुहोस्"
 
-#: actionmanager.cpp:743
+#: actionmanager.cpp:744
 #, fuzzy, kde-format
 #| msgid "Export Calendar as Web Page"
 msgctxt "@action:inmenu"
 msgid "Show Calendar Manager"
 msgstr "वेब पृष्ठका रूपमा क्यालेन्डर निर्यात गर्नुहोस्"
 
-#: actionmanager.cpp:757
+#: actionmanager.cpp:758
 #, fuzzy, kde-format
 #| msgid "Configure &Date && Time..."
 msgctxt "@action:inmenu"
 msgid "Configure &Date && Time…"
 msgstr "मिति र समय कन्फिगर गर्नुहोस्..."
 
-#: actionmanager.cpp:761
+#: actionmanager.cpp:762
 #, fuzzy, kde-format
 #| msgid "Manage View &Filters..."
 msgctxt "@action:inmenu"
 msgid "Manage View &Filters…"
 msgstr "दृश्य फिल्टर प्रबन्ध गर्नुहोस्..."
 
-#: actionmanager.cpp:765
+#: actionmanager.cpp:766
 #, fuzzy, kde-format
 #| msgid "Manage C&ategories..."
 msgctxt "@action:inmenu"
 msgid "Manage T&ags…"
 msgstr "कोटि प्रबन्ध गर्नुहोस्..."
 
-#: actionmanager.cpp:772
+#: actionmanager.cpp:773
 #, fuzzy, kde-format
 #| msgid "What's &Next"
 msgctxt "@action:inmenu"
 msgid "What's new"
 msgstr "पछिल्लो के हो"
 
-#: actionmanager.cpp:777
+#: actionmanager.cpp:778
 #, fuzzy, kde-format
 #| msgid "&Configure Calendar..."
 msgctxt "@action:inmenu"
 msgid "&Configure KOrganizer…"
 msgstr "क्यालेन्डर कन्फिगर गर्नुहोस्..."
 
-#: actionmanager.cpp:857
+#: actionmanager.cpp:858
 #, fuzzy, kde-format
 #| msgid "The item information was successfully sent."
 msgctxt "@info"
@@ -1375,75 +1375,75 @@ msgid_plural "%1 incidences were imported successfully."
 msgstr[0] "वस्तु सूचना सफलतापूर्वक पठाइएको थियो ।"
 msgstr[1] "वस्तु सूचना सफलतापूर्वक पठाइएको थियो ।"
 
-#: actionmanager.cpp:860
+#: actionmanager.cpp:861
 #, kde-kuit-format
 msgctxt "@info"
 msgid "There was an error while merging the calendar: <message>%1</message>"
 msgstr ""
 
-#: actionmanager.cpp:872
+#: actionmanager.cpp:873
 #, fuzzy, kde-format
 #| msgid "The item information was successfully sent."
 msgctxt "@info"
 msgid "New calendar added successfully"
 msgstr "वस्तु सूचना सफलतापूर्वक पठाइएको थियो ।"
 
-#: actionmanager.cpp:874
+#: actionmanager.cpp:875
 #, fuzzy, kde-kuit-format
 #| msgid "Could not load calendar '%1'."
 msgctxt "@info"
 msgid "Could not add a calendar. Error: <message>%1</message>"
 msgstr "क्यालेन्डर '%1' लोड गर्न सकेन ।"
 
-#: actionmanager.cpp:940
+#: actionmanager.cpp:953
 #, fuzzy, kde-format
 #| msgid "Edit Calendar Filters"
 msgctxt "@title:window"
 msgid "Select Calendar File to Open"
 msgstr "क्यालेन्डर फिल्टर सम्पादन गर्नुहोस्"
 
-#: actionmanager.cpp:976
+#: actionmanager.cpp:989
 #, fuzzy, kde-format
 #| msgid "Edit Calendar Filters"
 msgctxt "@title:window"
 msgid "Select Calendar File to Import"
 msgstr "क्यालेन्डर फिल्टर सम्पादन गर्नुहोस्"
 
-#: actionmanager.cpp:1008
+#: actionmanager.cpp:1021
 #, fuzzy, kde-kuit-format
 #| msgid "Error Occurred"
 msgctxt "@info"
 msgid "An error occurred: <message>%1 (url: %2)</message>"
 msgstr "त्रुटि उत्पन्न"
 
-#: actionmanager.cpp:1027
+#: actionmanager.cpp:1040
 #, fuzzy, kde-kuit-format
 #| msgid "Cannot upload calendar to '%1'"
 msgctxt "@info"
 msgid "Cannot upload calendar to <filename>%1</filename>"
 msgstr "क्यालेन्डर '%1' मा अनलोड गर्न सकिँदैन"
 
-#: actionmanager.cpp:1033
+#: actionmanager.cpp:1046
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Saved calendar <filename>%1</filename>"
 msgstr ""
 
-#: actionmanager.cpp:1076
+#: actionmanager.cpp:1089
 #, fuzzy, kde-kuit-format
 #| msgid "Unable to save calendar to the file %1."
 msgctxt "@info"
 msgid "Unable to save calendar to the file <filename>%1</filename>"
 msgstr "फाइल %1 मा क्यालेन्डर बचत गर्न असमर्थ ।"
 
-#: actionmanager.cpp:1077
+#: actionmanager.cpp:1090
 #, fuzzy, kde-format
 #| msgid "Error"
 msgctxt "@title:window"
 msgid "Error"
 msgstr "त्रुटि"
 
-#: actionmanager.cpp:1103
+#: actionmanager.cpp:1116
 #, fuzzy, kde-format
 #| msgid "&Next Day"
 #| msgid_plural "&Next %1 Days"
@@ -1453,139 +1453,139 @@ msgid_plural "&Next %1 Days"
 msgstr[0] "पछिल्लो दिन"
 msgstr[1] "पछिल्ला %1 दिन"
 
-#: actionmanager.cpp:1118
+#: actionmanager.cpp:1131
 #, fuzzy, kde-format
 #| msgid "Could not start control module for date and time format."
 msgctxt "@info"
 msgid "Could not start control module for date and time format."
 msgstr "मिति र समय ढाँचाका लागि नियन्त्रण मोड्युल सुरुआत गर्न सकेन ।"
 
-#: actionmanager.cpp:1293
+#: actionmanager.cpp:1306
 #, fuzzy, kde-format
 #| msgid "&Show Event"
 msgctxt "@action:inmenu"
 msgid "&Show Event"
 msgstr "घटना देखाउनुहोस्"
 
-#: actionmanager.cpp:1296
+#: actionmanager.cpp:1309
 #, fuzzy, kde-format
 #| msgid "&Edit Event..."
 msgctxt "@action:inmenu"
 msgid "&Edit Event…"
 msgstr "घटना सम्पादन गर्नुहोस्..."
 
-#: actionmanager.cpp:1299
+#: actionmanager.cpp:1312
 #, fuzzy, kde-format
 #| msgid "&Delete Event"
 msgctxt "@action:inmenu"
 msgid "&Delete Event"
 msgstr "घटना मेट्नुहोस्"
 
-#: actionmanager.cpp:1307
+#: actionmanager.cpp:1320
 #, fuzzy, kde-format
 #| msgid "&Show To-do"
 msgctxt "@action:inmenu"
 msgid "&Show To-do"
 msgstr "गर्नुपर्ने कार्य देखाउनुहोस्"
 
-#: actionmanager.cpp:1310 kontactplugin/korganizer/todosummarywidget.cpp:393
+#: actionmanager.cpp:1323 kontactplugin/korganizer/todosummarywidget.cpp:393
 #, fuzzy, kde-format
 #| msgid "&Edit To-do..."
 msgctxt "@action:inmenu"
 msgid "&Edit To-do…"
 msgstr "गर्नुपर्ने कार्य सम्पादन गर्नुहोस्..."
 
-#: actionmanager.cpp:1313 kontactplugin/korganizer/todosummarywidget.cpp:400
+#: actionmanager.cpp:1326 kontactplugin/korganizer/todosummarywidget.cpp:400
 #, fuzzy, kde-format
 #| msgid "&Delete To-do"
 msgctxt "@action:inmenu"
 msgid "&Delete To-do"
 msgstr "गर्नुपर्ने कार्य मेट्नुहोस्"
 
-#: actionmanager.cpp:1456 actionmanager.cpp:1560
+#: actionmanager.cpp:1469 actionmanager.cpp:1573
 #, fuzzy, kde-format
 #| msgid "Attach&ments"
 msgctxt "@action:inmenu"
 msgid "Attach as &link"
 msgstr "सङ्लग्नता"
 
-#: actionmanager.cpp:1457 actionmanager.cpp:1561
+#: actionmanager.cpp:1470 actionmanager.cpp:1574
 #, fuzzy, kde-format
 #| msgid "Attach&ments"
 msgctxt "@action:inmenu"
 msgid "Attach &inline"
 msgstr "सङ्लग्नता"
 
-#: actionmanager.cpp:1458
+#: actionmanager.cpp:1471
 #, fuzzy, kde-format
 #| msgid "New attachment"
 msgctxt "@action:inmenu"
 msgid "Attach inline &without attachments"
 msgstr "नयाँ सङ्लग्नता"
 
-#: actionmanager.cpp:1460 actionmanager.cpp:1563
+#: actionmanager.cpp:1473 actionmanager.cpp:1576
 #, fuzzy, kde-format
 #| msgid "C&ancel"
 msgctxt "@action:inmenu"
 msgid "C&ancel"
 msgstr "रद्द गर्नुहोस्"
 
-#: actionmanager.cpp:1498
+#: actionmanager.cpp:1511
 #, kde-format
 msgctxt "@info"
 msgid "Removing attachments from an email might invalidate its signature."
 msgstr ""
 
-#: actionmanager.cpp:1499
+#: actionmanager.cpp:1512
 #, fuzzy, kde-format
 #| msgid "Attach&ments"
 msgctxt "@title:window"
 msgid "Remove Attachments"
 msgstr "सङ्लग्नता"
 
-#: actionmanager.cpp:1648
+#: actionmanager.cpp:1661
 #, fuzzy, kde-format
 #| msgid "Undo (%1)"
 msgctxt "@action:inmenu"
 msgid "Undo: %1"
 msgstr "पूर्वस्थितिमा फर्काउनुहोस् (%1)"
 
-#: actionmanager.cpp:1651
+#: actionmanager.cpp:1664
 #, fuzzy, kde-format
 #| msgid "Undo"
 msgctxt "@action:inmenu"
 msgid "Undo"
 msgstr "पूर्वस्थितिमा फर्काउनुहोस्"
 
-#: actionmanager.cpp:1661
+#: actionmanager.cpp:1674
 #, fuzzy, kde-format
 #| msgid "Redo (%1)"
 msgctxt "@action:inmenu"
 msgid "Redo: %1"
 msgstr "रिडू गर्नुहोस् (%1)"
 
-#: actionmanager.cpp:1664
+#: actionmanager.cpp:1677
 #, fuzzy, kde-format
 #| msgid "Redo"
 msgctxt "@action:inmenu"
 msgid "Redo"
 msgstr "रिडू गर्नुहोस्"
 
-#: actionmanager.cpp:1667
+#: actionmanager.cpp:1680
 #, fuzzy, kde-format
 #| msgid "Undo"
 msgctxt "@action:button"
 msgid "Undo"
 msgstr "पूर्वस्थितिमा फर्काउनुहोस्"
 
-#: actionmanager.cpp:1678
+#: actionmanager.cpp:1691
 #, fuzzy, kde-kuit-format
 #| msgid "URL '%1' is invalid."
 msgctxt "@info"
 msgid "URL <filename>%1</filename> is invalid."
 msgstr "URL '%1' अवैध छ ।"
 
-#: actionmanager.cpp:1683
+#: actionmanager.cpp:1696
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1596,21 +1596,21 @@ msgid ""
 "automatically.</para>"
 msgstr ""
 
-#: actionmanager.cpp:1691
+#: actionmanager.cpp:1704
 #, fuzzy, kde-format
 #| msgid "Import Calendar"
 msgctxt "@title:window"
 msgid "Import Calendar"
 msgstr "क्यालेन्डर आयात गर्नुहोस्"
 
-#: actionmanager.cpp:1692
+#: actionmanager.cpp:1705
 #, fuzzy, kde-format
 #| msgid "Merge into existing calendar"
 msgctxt "@action:button"
 msgid "Merge into existing calendar"
 msgstr "अवस्थित क्यालेन्डरमा गाभ्नुहोस्"
 
-#: actionmanager.cpp:1693
+#: actionmanager.cpp:1706
 #, fuzzy, kde-format
 #| msgid "Add as new calendar"
 msgctxt "@action:button"
@@ -1850,7 +1850,7 @@ msgctxt "@info"
 msgid "Delete calendar failed: <message>%1</message>"
 msgstr ""
 
-#: calendarview.cpp:269
+#: calendarview.cpp:270
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "<p><em>No Item Selected</em></p><p>Select an event, to-do or journal "
@@ -1863,7 +1863,7 @@ msgstr ""
 "<p><em>वस्तु चयन गरिएको छैन</em></p><p>यहाँ यसको विस्तृत विवरण हेर्न घटना, गर्नुपर्ने "
 "कार्य वा जर्नल प्रविष्टि चयन गर्नुहोस् ।</p>"
 
-#: calendarview.cpp:273
+#: calendarview.cpp:274
 #, fuzzy, kde-format
 #| msgid ""
 #| "View the details of events, journal entries or to-dos selected in "
@@ -1876,21 +1876,21 @@ msgstr ""
 "केडीई आयोजकको मुख्य दृश्यमा चयन गरिएका घटना, जर्नल प्रविष्टि वा गर्नुपर्ने कार्यको विस्तृत "
 "विवरण यहाँ हेर्नुहोस् ।"
 
-#: calendarview.cpp:708
+#: calendarview.cpp:713
 #, fuzzy, kde-format
 #| msgid "Todo completed: %1 (%2)"
 msgctxt "@info/plain"
 msgid "Todo completed: %1 (%2)"
 msgstr "गर्नुपर्ने कार्य समाप्त: %1 (%2)"
 
-#: calendarview.cpp:717
+#: calendarview.cpp:722
 #, fuzzy, kde-format
 #| msgid "Journal of %1"
 msgctxt "@info/plain"
 msgid "Journal of %1"
 msgstr "%1 को जर्नल"
 
-#: calendarview.cpp:766
+#: calendarview.cpp:771
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "The item \"%1\" is filtered by your current filter rules, so it will be "
@@ -1903,7 +1903,7 @@ msgstr ""
 "वस्तु \"%1\" तपाईँको हालको फिल्टर नियम अनुरुप फिल्टर गरिएको छ, त्यसैले यसलाई लुकाइन्छ र "
 "दृश्यमा देखिदैन ।"
 
-#: calendarview.cpp:846 kontactplugin/korganizer/apptsummarywidget.cpp:230
+#: calendarview.cpp:851 kontactplugin/korganizer/apptsummarywidget.cpp:230
 #: kontactplugin/korganizer/todosummarywidget.cpp:359
 #, fuzzy, kde-format
 #| msgid "<qt>Do you really want to delete the resource <b>%1</b>?</qt>"
@@ -1911,7 +1911,7 @@ msgctxt "@info"
 msgid "Do you really want to permanently remove the item \"%1\"?"
 msgstr "<qt>तपाईँ वास्तवमै स्रोत <b>%1</b> मेट्न चाहनुहुन्छ ?</qt>"
 
-#: calendarview.cpp:847 kontactplugin/korganizer/apptsummarywidget.cpp:231
+#: calendarview.cpp:852 kontactplugin/korganizer/apptsummarywidget.cpp:231
 #: kontactplugin/korganizer/todosummarywidget.cpp:360
 #, fuzzy, kde-format
 #| msgid "Delete Old Items"
@@ -1919,46 +1919,46 @@ msgctxt "@title:window"
 msgid "Delete Item?"
 msgstr "पुरानो वस्तु मट्नुहोस्"
 
-#: calendarview.cpp:922
+#: calendarview.cpp:927
 #, fuzzy, kde-format
 #| msgid "Please specify a valid start date."
 msgctxt "@info"
 msgid "Paste failed: unable to determine a valid target date."
 msgstr "कृपया वैध सुरु मिति निर्दिष्ट गर्नुहोस् ।"
 
-#: calendarview.cpp:1338
+#: calendarview.cpp:1343
 #, fuzzy, kde-format
 #| msgid "Make sub-to-dos independent"
 msgctxt "@info/plain"
 msgid "Make sub-to-dos independent"
 msgstr "गर्नुपर्ने साहायक-कार्यलाई स्वतन्त्र बनाउनुहोस्"
 
-#: calendarview.cpp:1392
+#: calendarview.cpp:1397
 #, fuzzy, kde-format
 #| msgid "&Toggle Reminder"
 msgctxt "@info/plain"
 msgid "Toggle Reminder"
 msgstr "स्मरणकर्ता टगल गर्नुहोस्"
 
-#: calendarview.cpp:1397
+#: calendarview.cpp:1402
 #, kde-kuit-format
 msgctxt "@info alarm enabled"
 msgid "<message>%1</message> reminder is enabled"
 msgstr ""
 
-#: calendarview.cpp:1399
+#: calendarview.cpp:1404
 #, kde-kuit-format
 msgctxt "@info alarm disabled"
 msgid "<message>%1</message> reminder is disabled"
 msgstr ""
 
-#: calendarview.cpp:1402
+#: calendarview.cpp:1407
 #, kde-kuit-format
 msgctxt "@info alarm toggle failed"
 msgid "<message>%1</message> reminder toggle failed"
 msgstr ""
 
-#: calendarview.cpp:1433 calendarview.cpp:1491
+#: calendarview.cpp:1438 calendarview.cpp:1496
 #, fuzzy, kde-format
 #| msgctxt "delete completed to-dos"
 #| msgid "Pur&ge Completed"
@@ -1966,46 +1966,46 @@ msgctxt "@info/plain"
 msgid "Toggle To-do Completed"
 msgstr "शुद्धीकरण समाप्त"
 
-#: calendarview.cpp:1437
+#: calendarview.cpp:1442
 #, kde-kuit-format
 msgctxt "@info percentage completed"
 msgid "To-do <message>%1</message> %2 percent completed"
 msgstr ""
 
-#: calendarview.cpp:1440
+#: calendarview.cpp:1445
 #, kde-kuit-format
 msgctxt "@info completed"
 msgid "To-do <message>%1</message> failed to change completion"
 msgstr ""
 
-#: calendarview.cpp:1543
+#: calendarview.cpp:1548
 #, kde-format
 msgctxt "@info"
 msgid "\"%1\" was successfully copied to %2."
 msgstr ""
 
-#: calendarview.cpp:1544
+#: calendarview.cpp:1549
 #, fuzzy, kde-format
 #| msgid "Copying Failed"
 msgctxt "@title:window"
 msgid "Copying Succeeded"
 msgstr "प्रतिलिपि गर्न असफल"
 
-#: calendarview.cpp:1548
+#: calendarview.cpp:1553
 #, fuzzy, kde-format
 #| msgid "Unable to copy the item to %1."
 msgctxt "@info"
 msgid "Unable to copy the item \"%1\" to %2."
 msgstr "%1 मा वस्तु प्रतिलिपि गर्न असमर्थ ।"
 
-#: calendarview.cpp:1549 calendarview.cpp:2527
+#: calendarview.cpp:1554 calendarview.cpp:2532
 #, fuzzy, kde-format
 #| msgid "Copying Failed"
 msgctxt "@title:window"
 msgid "Copying Failed"
 msgstr "प्रतिलिपि गर्न असफल"
 
-#: calendarview.cpp:1608
+#: calendarview.cpp:1613
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -2013,55 +2013,55 @@ msgid ""
 "of this item has been put into %2"
 msgstr ""
 
-#: calendarview.cpp:1612 calendarview.cpp:1628 calendarview.cpp:2562
+#: calendarview.cpp:1617 calendarview.cpp:1633 calendarview.cpp:2567
 #, fuzzy, kde-format
 #| msgid "Moving Failed"
 msgctxt "@title:window"
 msgid "Moving Failed"
 msgstr "सार्न असफल"
 
-#: calendarview.cpp:1617
+#: calendarview.cpp:1622
 #, kde-format
 msgctxt "@info"
 msgid "\"%1\" was successfully moved from %2 to %3."
 msgstr ""
 
-#: calendarview.cpp:1618
+#: calendarview.cpp:1623
 #, fuzzy, kde-format
 #| msgid "Moving Failed"
 msgctxt "@title:window"
 msgid "Moving Succeeded"
 msgstr "सार्न असफल"
 
-#: calendarview.cpp:1624
+#: calendarview.cpp:1629
 #, kde-format
 msgctxt "@info"
 msgid "Unable to add the item \"%1\" into %2. This item has not been moved."
 msgstr ""
 
-#: calendarview.cpp:1663
+#: calendarview.cpp:1668
 #, fuzzy, kde-format
 #| msgid "Dissociate event from recurrence"
 msgctxt "@info"
 msgid "Do you want to dissociate the occurrence on %1 from the recurrence?"
 msgstr "पुनरावृत्तिबाट घटना छुट्याउनुहोस्"
 
-#: calendarview.cpp:1667 calendarview.cpp:1680 calendarview.cpp:2343
-#: calendarview.cpp:2402 calendarview.cpp:2432
+#: calendarview.cpp:1672 calendarview.cpp:1685 calendarview.cpp:2348
+#: calendarview.cpp:2407 calendarview.cpp:2437
 #, fuzzy, kde-format
 #| msgid "KOrganizer Confirmation"
 msgctxt "@title:window"
 msgid "KOrganizer Confirmation"
 msgstr "केडीई आयोजक यकीन"
 
-#: calendarview.cpp:1668
+#: calendarview.cpp:1673
 #, fuzzy, kde-format
 #| msgid "T&ime associated"
 msgctxt "@action:button"
 msgid "&Dissociate"
 msgstr "समय सम्बद्ध"
 
-#: calendarview.cpp:1675
+#: calendarview.cpp:1680
 #, fuzzy, kde-format
 #| msgid "Dissociate event from recurrence"
 msgctxt "@info"
@@ -2070,91 +2070,91 @@ msgid ""
 "dissociate future ones?"
 msgstr "पुनरावृत्तिबाट घटना छुट्याउनुहोस्"
 
-#: calendarview.cpp:1681
+#: calendarview.cpp:1686
 #, fuzzy, kde-format
 #| msgid "&Dissociate This Occurrence"
 msgctxt "@action:button"
 msgid "&Only Dissociate This One"
 msgstr "यो घटना अलग गर्नुहोस्"
 
-#: calendarview.cpp:1682
+#: calendarview.cpp:1687
 #, fuzzy, kde-format
 #| msgid "&Dissociate Future Occurrences"
 msgctxt "@action:button"
 msgid "&Also Dissociate Future Ones"
 msgstr "भविष्यका घटना अलग गर्नुहोस्"
 
-#: calendarview.cpp:1700
+#: calendarview.cpp:1705
 #, fuzzy, kde-format
 #| msgid "Dissociate future occurrences"
 msgctxt "@info/plain"
 msgid "Dissociate future occurrences"
 msgstr "भविष्यका घटना छोड्नुहोस्"
 
-#: calendarview.cpp:1702
+#: calendarview.cpp:1707
 #, fuzzy, kde-format
 #| msgid "Dissociate occurrence"
 msgctxt "@info/plain"
 msgid "Dissociate occurrence"
 msgstr "घटना छोड्नुहोस्"
 
-#: calendarview.cpp:1709
+#: calendarview.cpp:1714
 #, fuzzy, kde-format
 #| msgid "Dissociating the future occurrences failed."
 msgctxt "@info"
 msgid "Dissociating the future occurrences failed."
 msgstr "भविष्यका घटना छोड्न असफल भयो ।"
 
-#: calendarview.cpp:1709 calendarview.cpp:1711
+#: calendarview.cpp:1714 calendarview.cpp:1716
 #, fuzzy, kde-format
 #| msgid "Dissociating Failed"
 msgctxt "@title:window"
 msgid "Dissociating Failed"
 msgstr "छोड्न असफल भयो"
 
-#: calendarview.cpp:1711
+#: calendarview.cpp:1716
 #, fuzzy, kde-format
 #| msgid "Dissociating the occurrence failed."
 msgctxt "@info"
 msgid "Dissociating the occurrence failed."
 msgstr "घटना छोड्दा असफल भयो ।"
 
-#: calendarview.cpp:1854
+#: calendarview.cpp:1859
 #, fuzzy, kde-format
 #| msgid "KOrganizer"
 msgctxt "@title:window"
 msgid "KOrganizer"
 msgstr "केडीई आयोजक"
 
-#: calendarview.cpp:1873
+#: calendarview.cpp:1878
 #, fuzzy, kde-format
 #| msgid "Import Calendar"
 msgctxt "@title:window"
 msgid "Export Calendar to File"
 msgstr "क्यालेन्डर आयात गर्नुहोस्"
 
-#: calendarview.cpp:1886
+#: calendarview.cpp:1891
 #, fuzzy, kde-kuit-format
 #| msgid "<qt>Do you really want to delete the resource <b>%1</b>?</qt>"
 msgctxt "@info"
 msgid "Do you want to overwrite <filename>%1</filename>?"
 msgstr "<qt>तपाईँ वास्तवमै स्रोत <b>%1</b> मेट्न चाहनुहुन्छ ?</qt>"
 
-#: calendarview.cpp:1887
+#: calendarview.cpp:1892
 #, fuzzy, kde-format
 #| msgid "Import Calendar"
 msgctxt "@title:window"
 msgid "Export Calendar"
 msgstr "क्यालेन्डर आयात गर्नुहोस्"
 
-#: calendarview.cpp:1901
+#: calendarview.cpp:1906
 #, fuzzy, kde-format
 #| msgid "Unknown"
 msgctxt "@info save failure cause unknown"
 msgid "Reason unknown"
 msgstr "अज्ञात"
 
-#: calendarview.cpp:1903
+#: calendarview.cpp:1908
 #, fuzzy, kde-kuit-format
 #| msgid "Cannot write archive file %1."
 msgctxt "@info"
@@ -2162,14 +2162,14 @@ msgid ""
 "Cannot write iCalendar file <filename>%1</filename>: <message>%2</message>"
 msgstr "सङ्ग्रह फाइल %1 लेख्न सकिँदैन ।"
 
-#: calendarview.cpp:2012 calendarview.cpp:2057
+#: calendarview.cpp:2017 calendarview.cpp:2062
 #, fuzzy, kde-format
 #| msgid "No filter"
 msgctxt "@info/plain"
 msgid "No filter"
 msgstr "फिल्टर छैन"
 
-#: calendarview.cpp:2338
+#: calendarview.cpp:2343
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "The item \"%1\" has sub-to-dos. Do you want to delete just this item and "
@@ -2185,21 +2185,21 @@ msgstr ""
 "साहायक-कार्य स्वतन्त्र बनाउन, वा गर्नुपर्ने कार्य यसका गर्नुपर्ने साहायक-कार्यबाट मेट्न "
 "चाहनुहुन्छ ?"
 
-#: calendarview.cpp:2344
+#: calendarview.cpp:2349
 #, fuzzy, kde-format
 #| msgid "Delete Only This"
 msgctxt "@action:button"
 msgid "Delete Only This"
 msgstr "यसलाई मात्र मेट्नुहोस्"
 
-#: calendarview.cpp:2345 calendarview.cpp:2403
+#: calendarview.cpp:2350 calendarview.cpp:2408
 #, fuzzy, kde-format
 #| msgid "Delete All"
 msgctxt "@action:button"
 msgid "Delete All"
 msgstr "सबै मेट्नुहोस्"
 
-#: calendarview.cpp:2377
+#: calendarview.cpp:2382
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "The item \"%1\" is marked read-only and cannot be deleted; it probably "
@@ -2212,14 +2212,14 @@ msgstr ""
 "वस्तु \"%1\" पढ्नका लागि मात्र चिन्ह लगाइएकोछ र मेट्न सकिँदैन; यो सम्भवत पढ्ने मात्र "
 "क्यालेन्डर स्रोतको अधिनमा छ ।"
 
-#: calendarview.cpp:2380
+#: calendarview.cpp:2385
 #, fuzzy, kde-format
 #| msgid "Removing not possible"
 msgctxt "@title:window"
 msgid "Removing not possible"
 msgstr "हटाउन सम्भव छैन"
 
-#: calendarview.cpp:2399
+#: calendarview.cpp:2404
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "The calendar item \"%1\" recurs over multiple dates; are you sure you "
@@ -2232,14 +2232,14 @@ msgstr ""
 "क्यालेन्डर वस्तु \"%1\" वहूविध मितिमा दोहोरिन्छ; के तपाईँ यसलाई र यसका पुनरावृत्तिलाई "
 "मेट्न निश्चित हुनुहुन्छ ?"
 
-#: calendarview.cpp:2410
+#: calendarview.cpp:2415
 #, fuzzy, kde-format
 #| msgid "Delete &Future"
 msgctxt "@action:button"
 msgid "Also Delete &Future"
 msgstr "भविष्यमा मेट्नुहोस्"
 
-#: calendarview.cpp:2414
+#: calendarview.cpp:2419
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "The calendar item \"%1\" recurs over multiple dates. Do you want to "
@@ -2254,7 +2254,7 @@ msgstr ""
 "क्यालेन्डर वस्तु \"%1\" वहूविध मितिमा दोहोरिन्छ । के तपाईँ यसलाई हालको एक %2 मा मात्र, "
 "भविष्यका घटनामा मात्र, वा सबै यसका पुनरावृत्तिमा मेट्न चाहनुहुन्छ ?"
 
-#: calendarview.cpp:2421
+#: calendarview.cpp:2426
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "The calendar item \"%1\" recurs over multiple dates. Do you want to "
@@ -2268,84 +2268,84 @@ msgstr ""
 "क्यालेन्डर वस्तु \"%1\" वहूविध मितिमा दोहोरिन्छ । के तपाईँ यसलाई हालको एक %2 मा मात्र, "
 "भविष्यका घटनामा मात्र, वा सबै यसका पुनरावृत्तिमा मेट्न चाहनुहुन्छ ?"
 
-#: calendarview.cpp:2433
+#: calendarview.cpp:2438
 #, fuzzy, kde-format
 #| msgid "Delete C&urrent"
 msgctxt "@action:button"
 msgid "Delete C&urrent"
 msgstr "हाल मेट्नुहोस्"
 
-#: calendarview.cpp:2435
+#: calendarview.cpp:2440
 #, fuzzy, kde-format
 #| msgid "Delete &All"
 msgctxt "@action:button"
 msgid "Delete &All"
 msgstr "सबै मेट्नुहोस्"
 
-#: calendarview.cpp:2466 calendarview.cpp:2473
+#: calendarview.cpp:2471 calendarview.cpp:2478
 #, fuzzy, kde-format
 #| msgid "Delete %1"
 msgctxt "@info/plain"
 msgid "Delete \"%1\""
 msgstr " %1 मेट्नुहोस्"
 
-#: calendarview.cpp:2505
+#: calendarview.cpp:2510
 #, kde-format
 msgctxt "@info"
 msgid ""
 "All calendars are unchecked in the Calendar Manager. No to-do was purged."
 msgstr ""
 
-#: calendarview.cpp:2510 calendarview.cpp:2792
+#: calendarview.cpp:2515 calendarview.cpp:2797
 #, fuzzy, kde-format
 #| msgid "Strike &out completed to-do summaries"
 msgctxt "@info"
 msgid "There are no completed to-dos to purge."
 msgstr "सम्पन्न गर्नुपर्ने कार्य सारांश स्ट्राइक आउट गर्नुहोस्"
 
-#: calendarview.cpp:2515
+#: calendarview.cpp:2520
 #, fuzzy, kde-format
 #| msgid "Delete all completed to-dos?"
 msgctxt "@info"
 msgid "Delete all completed to-dos from checked calendars?"
 msgstr "समाप्त भएका सबै गर्नुपर्ने कार्य मेट्नुहुन्छ ?"
 
-#: calendarview.cpp:2516
+#: calendarview.cpp:2521
 #, fuzzy, kde-format
 #| msgid "Purge To-dos"
 msgctxt "@title:window"
 msgid "Purge To-dos"
 msgstr "गर्नुपर्ने कार्य शूद्धीकरण गर्नुहोस्"
 
-#: calendarview.cpp:2517
+#: calendarview.cpp:2522
 #, fuzzy, kde-format
 #| msgid "Purge"
 msgctxt "@action:button"
 msgid "Purge"
 msgstr "शुद्धीकरण गर्नुहोस्"
 
-#: calendarview.cpp:2527
+#: calendarview.cpp:2532
 #, fuzzy, kde-kuit-format
 #| msgid "Unable to copy the item to %1."
 msgctxt "@info"
 msgid "Unable to copy item <resource>%1</resource>."
 msgstr "%1 मा वस्तु प्रतिलिपि गर्न असमर्थ ।"
 
-#: calendarview.cpp:2562
+#: calendarview.cpp:2567
 #, fuzzy, kde-kuit-format
 #| msgid "Unable to move the item to  %1."
 msgctxt "@info"
 msgid "Unable to move item <resource>%1</resource>."
 msgstr "  %1 मा वस्तु सार्न असमर्थ ।"
 
-#: calendarview.cpp:2784
+#: calendarview.cpp:2789
 #, fuzzy, kde-kuit-format
 #| msgid "Hide co&mpleted to-dos"
 msgctxt "@info"
 msgid "0 completed to-dos were purged.<nl/>"
 msgstr "समाप्त भएका गर्नुपर्ने कार्य लुकाउनुहोस्"
 
-#: calendarview.cpp:2786 calendarview.cpp:2797
+#: calendarview.cpp:2791 calendarview.cpp:2802
 #, kde-format, kde-kuit-format
 msgctxt "@info"
 msgid "%1 to-do was ignored because it has uncompleted or read-only children."
@@ -2354,7 +2354,7 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: calendarview.cpp:2790 calendarview.cpp:2795
+#: calendarview.cpp:2795 calendarview.cpp:2800
 #, fuzzy, kde-format
 #| msgid "Hide co&mpleted to-dos"
 msgctxt "@info"
@@ -2363,14 +2363,14 @@ msgid_plural "%1 completed to-dos were purged."
 msgstr[0] "समाप्त भएका गर्नुपर्ने कार्य लुकाउनुहोस्"
 msgstr[1] "समाप्त भएका गर्नुपर्ने कार्य लुकाउनुहोस्"
 
-#: calendarview.cpp:2802
+#: calendarview.cpp:2807
 #, fuzzy, kde-kuit-format
 #| msgid "Purging completed to-dos"
 msgctxt "@info"
 msgid "An error occurred while purging completed to-dos: <message>%1</message>"
 msgstr "समाप्त भएको गर्नुपर्ने कार्य शुद्धीकरण गर्दैछ"
 
-#: calendarview.cpp:2863
+#: calendarview.cpp:2868
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2379,7 +2379,7 @@ msgid ""
 "calendar manager.</para>"
 msgstr ""
 
-#: calendarview.cpp:2867
+#: calendarview.cpp:2872
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2668,35 +2668,35 @@ msgid ""
 "incidence."
 msgstr ""
 
-#: dialog/searchdialog.cpp:40
+#: dialog/searchdialog.cpp:41
 #, fuzzy, kde-format
 #| msgid "Print Calendar"
 msgctxt "@title:window"
 msgid "Find in Calendars"
 msgstr "क्यालेन्डर मुद्रण गर्नुहोस्"
 
-#: dialog/searchdialog.cpp:73
+#: dialog/searchdialog.cpp:74
 #, fuzzy, kde-format
 #| msgid "Search"
 msgctxt "@action:button search in calendar"
 msgid "&Search"
 msgstr "खोजी"
 
-#: dialog/searchdialog.cpp:75
+#: dialog/searchdialog.cpp:76
 #, fuzzy, kde-format
 #| msgid "Start date: "
 msgctxt "@info:tooltip"
 msgid "Start the search"
 msgstr "सुरु मिति: "
 
-#: dialog/searchdialog.cpp:76
+#: dialog/searchdialog.cpp:77
 #, fuzzy, kde-format
 #| msgid "Press this button to define a new filter."
 msgctxt "@info:whatsthis"
 msgid "Press this button to start the search."
 msgstr "नयाँ फिल्टर परिभाषित गर्न यो बटन थिच्नुहोस् ।"
 
-#: dialog/searchdialog.cpp:146
+#: dialog/searchdialog.cpp:147
 #, fuzzy, kde-format
 #| msgid ""
 #| "Invalid search expression, cannot perform the search. Please enter a "
@@ -2709,21 +2709,21 @@ msgstr ""
 "अवैध खोजी अभिव्यक्ति, खोजी सम्पादन गर्न सकिँदैन । कृपया खोजी अभिव्यक्ति आवश्यक हुने ठाउँमा "
 "वाइल्डकार्ड क्यारेक्टर '*' र '?' प्रयोग गरेर प्रविष्ट गर्नुहोस् ।"
 
-#: dialog/searchdialog.cpp:158
+#: dialog/searchdialog.cpp:159
 #, fuzzy, kde-format
 #| msgid "No events were found matching your search expression."
 msgctxt "@info"
 msgid "No items were found that match your search pattern."
 msgstr "तपाईँको खोजी अभिव्यक्तिसँग मिल्दो घटना फेला परेका छैनन् ।"
 
-#: dialog/searchdialog.cpp:159
+#: dialog/searchdialog.cpp:160
 #, fuzzy, kde-format
 #| msgid "Search Columns"
 msgctxt "@title:window"
 msgid "Search Results"
 msgstr "स्तम्भ खोजी गर्नुहोस्"
 
-#: dialog/searchdialog.cpp:174
+#: dialog/searchdialog.cpp:175
 #, kde-format
 msgctxt "@label"
 msgid "%1 match"
@@ -3137,9 +3137,9 @@ msgid ""
 "You will be presented with a dialog where you can create a new journal entry."
 msgstr ""
 
-#: kontactplugin/korganizer/kcmapptsummary.cpp:66
-#: kontactplugin/korganizer/kcmtodosummary.cpp:53
-#: kontactplugin/specialdates/kcmsdsummary.cpp:53
+#: kontactplugin/korganizer/kcmapptsummary.cpp:67
+#: kontactplugin/korganizer/kcmtodosummary.cpp:54
+#: kontactplugin/specialdates/kcmsdsummary.cpp:54
 #, fuzzy, kde-format
 #| msgid "1 day"
 #| msgid_plural "%1 days"
@@ -4047,24 +4047,24 @@ msgctxt "@info:credit"
 msgid "Tobias Koenig"
 msgstr "टोबियास कोनिङ"
 
-#: korganizer.cpp:77 korganizer_part.cpp:59 korganizer_part.cpp:76
+#: korganizer.cpp:78 korganizer_part.cpp:59 korganizer_part.cpp:76
 #, kde-format
 msgid "KOrganizer"
 msgstr "केडीई आयोजक"
 
-#: korganizer.cpp:266
+#: korganizer.cpp:271
 #, kde-format
 msgid "New Calendar"
 msgstr "नयाँ क्यालेन्डर"
 
-#: korganizer.cpp:270
+#: korganizer.cpp:275
 #, fuzzy, kde-format
 #| msgid "read-only"
 msgctxt "the calendar is read-only"
 msgid "read-only"
 msgstr "पढ्ने मात्र"
 
-#: korganizer.cpp:273
+#: korganizer.cpp:278
 #, kde-format
 msgid "Calendar"
 msgstr "क्यालेन्डर"

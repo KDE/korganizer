@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-14 11:15+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2009-07-28 20:21+0000\n"
 "Last-Translator: Sveinn í Felli <sveinki@nett.is>\n"
 "Language-Team: Icelandic <kde-isl@molar.is>\n"
@@ -26,35 +26,35 @@ msgstr ""
 "\n"
 "\n"
 
-#: datenums/configdialog.cpp:28
+#: datenums/configdialog.cpp:29
 #, fuzzy, kde-format
 #| msgid "Configure Day Numbers"
 msgctxt "@title:window"
 msgid "Configure Day Numbers"
 msgstr "Stilla dagnúmer"
 
-#: datenums/configdialog.cpp:43
+#: datenums/configdialog.cpp:44
 #, fuzzy, kde-format
 #| msgid "Show Date Number"
 msgctxt "@title:group"
 msgid "Show Date Number"
 msgstr "Sýna dagsetningarnúmer"
 
-#: datenums/configdialog.cpp:48
+#: datenums/configdialog.cpp:49
 #, fuzzy, kde-format
 #| msgid "Show day number"
 msgctxt "@option:radio"
 msgid "Show day number"
 msgstr "Sýna dagnúmer"
 
-#: datenums/configdialog.cpp:49
+#: datenums/configdialog.cpp:50
 #, fuzzy, kde-format
 #| msgid "Show day number"
 msgctxt "@info:tooltip"
 msgid "Show the year's day number"
 msgstr "Sýna dagnúmer"
 
-#: datenums/configdialog.cpp:50
+#: datenums/configdialog.cpp:51
 #, fuzzy, kde-format
 #| msgid "Sets options related to the date and time of the event or to-do."
 msgctxt "@info:whatsthis"
@@ -62,41 +62,41 @@ msgid "Select this option to show the day number of the current year."
 msgstr ""
 "Stillir valkosti tengda dagsetningu og tíma atburðarins eða verkþáttarins."
 
-#: datenums/configdialog.cpp:53
+#: datenums/configdialog.cpp:54
 #, fuzzy, kde-format
 #| msgid "Show days to end of year"
 msgctxt "@option:radio"
 msgid "Show days to end of year"
 msgstr "Sýna daga að lokum árs"
 
-#: datenums/configdialog.cpp:54
+#: datenums/configdialog.cpp:55
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the number of days remaining in the year"
 msgstr ""
 
-#: datenums/configdialog.cpp:55
+#: datenums/configdialog.cpp:56
 #, fuzzy, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select this option to show the number of days remaining in the current year."
 msgstr "Veldu þetta ef þú vilt sýna sekúndur á Marcus Bains línunni."
 
-#: datenums/configdialog.cpp:58
+#: datenums/configdialog.cpp:59
 #, fuzzy, kde-format
 #| msgid "Show both"
 msgctxt "@option:radio"
 msgid "Show both"
 msgstr "Sýna bæði"
 
-#: datenums/configdialog.cpp:59
+#: datenums/configdialog.cpp:60
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Show both the year's day number and the number of days remaining in the year"
 msgstr ""
 
-#: datenums/configdialog.cpp:61
+#: datenums/configdialog.cpp:62
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -205,28 +205,28 @@ msgid ""
 "%2"
 msgstr "%1 - %2"
 
-#: hebrewcalendar/configdialog.cpp:28
+#: hebrewcalendar/configdialog.cpp:29
 #, fuzzy, kde-format
 #| msgid "Configure Holidays"
 msgctxt "@title:window"
 msgid "Configure Holidays"
 msgstr "Stilla frídaga"
 
-#: hebrewcalendar/configdialog.cpp:42
+#: hebrewcalendar/configdialog.cpp:43
 #, fuzzy, kde-format
 #| msgid "Use Israeli holidays"
 msgctxt "@option:check"
 msgid "Use Israeli holidays"
 msgstr "Nota ísraelska frídaga"
 
-#: hebrewcalendar/configdialog.cpp:43
+#: hebrewcalendar/configdialog.cpp:44
 #, fuzzy, kde-format
 #| msgid "Use Israeli holidays"
 msgctxt "@info:tooltip"
 msgid "Include Israeli holidays"
 msgstr "Nota ísraelska frídaga"
 
-#: hebrewcalendar/configdialog.cpp:44
+#: hebrewcalendar/configdialog.cpp:45
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -234,21 +234,21 @@ msgid ""
 "religious holidays."
 msgstr ""
 
-#: hebrewcalendar/configdialog.cpp:48
+#: hebrewcalendar/configdialog.cpp:49
 #, fuzzy, kde-format
 #| msgid "Show weekly parsha"
 msgctxt "@option:check"
 msgid "Show weekly parsha"
 msgstr "Sýna vikulegt parsha"
 
-#: hebrewcalendar/configdialog.cpp:49
+#: hebrewcalendar/configdialog.cpp:50
 #, fuzzy, kde-format
 #| msgid "Show weekly parsha"
 msgctxt "@info:tooltip"
 msgid "Include weekly parsha days"
 msgstr "Sýna vikulegt parsha"
 
-#: hebrewcalendar/configdialog.cpp:50
+#: hebrewcalendar/configdialog.cpp:51
 #, fuzzy, kde-format
 #| msgid "Sets options related to the date and time of the event or to-do."
 msgctxt "@info:whatsthis"
@@ -256,21 +256,21 @@ msgid "Select this option to show weekly parsha days."
 msgstr ""
 "Stillir valkosti tengda dagsetningu og tíma atburðarins eða verkþáttarins."
 
-#: hebrewcalendar/configdialog.cpp:54
+#: hebrewcalendar/configdialog.cpp:55
 #, fuzzy, kde-format
 #| msgid "Show day of Omer"
 msgctxt "@option:check"
 msgid "Show day of Omer"
 msgstr "Sýna Omer-daginn"
 
-#: hebrewcalendar/configdialog.cpp:55
+#: hebrewcalendar/configdialog.cpp:56
 #, fuzzy, kde-format
 #| msgid "Show day of Omer"
 msgctxt "@info:tooltip"
 msgid "Include days of the Omer"
 msgstr "Sýna Omer-daginn"
 
-#: hebrewcalendar/configdialog.cpp:56
+#: hebrewcalendar/configdialog.cpp:57
 #, fuzzy, kde-format
 #| msgid "Sets options related to the date and time of the event or to-do."
 msgctxt "@info:whatsthis"
@@ -278,20 +278,20 @@ msgid "Select this option to show days of the Omer period."
 msgstr ""
 "Stillir valkosti tengda dagsetningu og tíma atburðarins eða verkþáttarins."
 
-#: hebrewcalendar/configdialog.cpp:60
+#: hebrewcalendar/configdialog.cpp:61
 #, fuzzy, kde-format
 #| msgid "Show Chol HaMoed"
 msgctxt "@option:check"
 msgid "Show Chol HaMoed"
 msgstr "Sýna Chol HaMoed"
 
-#: hebrewcalendar/configdialog.cpp:61
+#: hebrewcalendar/configdialog.cpp:62
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include days of the Chol HaMoed"
 msgstr ""
 
-#: hebrewcalendar/configdialog.cpp:62
+#: hebrewcalendar/configdialog.cpp:63
 #, fuzzy, kde-format
 #| msgid "Sets options related to the date and time of the event or to-do."
 msgctxt "@info:whatsthis"
@@ -902,32 +902,32 @@ msgstr "Vayelech"
 msgid "Haazinu"
 msgstr "Haazinu"
 
-#: lunarphases/configdialog.cpp:26
+#: lunarphases/configdialog.cpp:27
 #, fuzzy, kde-format
 #| msgid "Configure Day Numbers"
 msgctxt "@title:window"
 msgid "Configure Lunar Phases"
 msgstr "Stilla dagnúmer"
 
-#: lunarphases/configdialog.cpp:41
+#: lunarphases/configdialog.cpp:42
 #, kde-format
 msgctxt "@title:group"
 msgid "Choose your hemisphere"
 msgstr ""
 
-#: lunarphases/configdialog.cpp:46
+#: lunarphases/configdialog.cpp:47
 #, kde-format
 msgctxt "@option:radio"
 msgid "Northern Hemisphere"
 msgstr ""
 
-#: lunarphases/configdialog.cpp:47
+#: lunarphases/configdialog.cpp:48
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the lunar phases for the northern hemisphere"
 msgstr ""
 
-#: lunarphases/configdialog.cpp:48
+#: lunarphases/configdialog.cpp:49
 #, fuzzy, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -935,19 +935,19 @@ msgid ""
 "hemisphere."
 msgstr "Veldu þetta ef þú vilt sýna sekúndur á Marcus Bains línunni."
 
-#: lunarphases/configdialog.cpp:51
+#: lunarphases/configdialog.cpp:52
 #, kde-format
 msgctxt "@option:radio"
 msgid "Southern Hemisphere"
 msgstr ""
 
-#: lunarphases/configdialog.cpp:52
+#: lunarphases/configdialog.cpp:53
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the lunar phases for the southern hemisphere"
 msgstr "Veldu þetta ef þú vilt sýna sekúndur á Marcus Bains línunni."
 
-#: lunarphases/configdialog.cpp:53
+#: lunarphases/configdialog.cpp:54
 #, fuzzy, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -963,52 +963,52 @@ msgid ""
 "phases are not displayed."
 msgstr ""
 
-#: picoftheday/configdialog.cpp:28
+#: picoftheday/configdialog.cpp:29
 #, fuzzy, kde-format
 #| msgid "Configure &Date && Time..."
 msgctxt "@title:window"
 msgid "Configure Picture of the Day"
 msgstr "Stilla &dagsetningu og tíma..."
 
-#: picoftheday/configdialog.cpp:42
+#: picoftheday/configdialog.cpp:43
 #, kde-format
 msgctxt "@title:group"
 msgid "Thumbnail Aspect Ratio Mode"
 msgstr ""
 
-#: picoftheday/configdialog.cpp:46
+#: picoftheday/configdialog.cpp:47
 #, fuzzy, kde-format
 msgctxt "@option:radio"
 msgid "Ignore aspect ratio"
 msgstr "Halda sömu hlutföllum"
 
-#: picoftheday/configdialog.cpp:47
+#: picoftheday/configdialog.cpp:48
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Scale the thumbnail as needed to fill the space, ignoring the aspect ratio"
 msgstr ""
 
-#: picoftheday/configdialog.cpp:49
+#: picoftheday/configdialog.cpp:50
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "The thumbnail will be scaled freely. The aspect ratio will not be preserved."
 msgstr ""
 
-#: picoftheday/configdialog.cpp:53
+#: picoftheday/configdialog.cpp:54
 #, fuzzy, kde-format
 msgctxt "@option:radio"
 msgid "Keep aspect ratio"
 msgstr "Halda sömu hlutföllum"
 
-#: picoftheday/configdialog.cpp:54
+#: picoftheday/configdialog.cpp:55
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scale the thumbnail as large as possible with the same aspect ratio"
 msgstr ""
 
-#: picoftheday/configdialog.cpp:56
+#: picoftheday/configdialog.cpp:57
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1016,19 +1016,19 @@ msgid ""
 "given rectangle, preserving the aspect ratio."
 msgstr ""
 
-#: picoftheday/configdialog.cpp:61
+#: picoftheday/configdialog.cpp:62
 #, fuzzy, kde-format
 msgctxt "@option:radio"
 msgid "Keep aspect ratio by expanding"
 msgstr "Halda sömu hlutföllum"
 
-#: picoftheday/configdialog.cpp:62
+#: picoftheday/configdialog.cpp:63
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scale the thumbnail to fill the space, possibly cropping the image"
 msgstr ""
 
-#: picoftheday/configdialog.cpp:64
+#: picoftheday/configdialog.cpp:65
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
