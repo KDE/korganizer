@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: kdepim-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 03:07+0000\n"
-"PO-Revision-Date: 2026-11-15 20:07+0300\n"
+"PO-Revision-Date: 2026-12-05 20:41+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -3571,8 +3571,8 @@ msgid ""
 "special occasions summary. Typically, these are events with the \"Birthday\" "
 "tag."
 msgstr ""
-"Takviminizdeki yaklaşan özel kutlamalar özetinde doğum günlerini içermek "
-"isterseniz bu seçeneği etkinleştirin. Genellikle bu etkinlikler “Doğum Günü” "
+"Takviminizdeki yaklaşan özel kutlamalar özetinde yaş günlerini içermek "
+"isterseniz bu seçeneği etkinleştirin. Genellikle bu etkinlikler “Yaş Günü” "
 "kategorisindedir."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mShowAnniversariesFromCalBox)
@@ -3717,7 +3717,7 @@ msgstr "şimdi"
 #, kde-format
 msgctxt "@label"
 msgid "Birthday"
-msgstr "Doğum Günü"
+msgstr "Yaş Günü"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:518
 #, kde-format

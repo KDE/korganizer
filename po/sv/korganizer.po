@@ -11,14 +11,14 @@ msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 03:07+0000\n"
-"PO-Revision-Date: 2026-08-31 19:44+0200\n"
+"PO-Revision-Date: 2026-12-05 07:57+0100\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -4372,23 +4372,19 @@ msgstr "Aktivera KDE Plasma-aktiviteter"
 
 #. i18n: ectx: tooltip, entry (EnabledActivities), group (Activities)
 #: settings/korganizer.kcfg:34
-#, fuzzy, kde-format
-#| msgid "Enable KDE Plasma Activities for Mail accounts"
+#, kde-format
 msgid "Enable KDE Plasma Activities for Calendar accounts"
-msgstr "Aktivera KDE Plasma-aktiviteter för e-postkonton"
+msgstr "Aktivera KDE Plasma-aktiviteter för kalenderkonton"
 
 #. i18n: ectx: whatsthis, entry (EnabledActivities), group (Activities)
 #: settings/korganizer.kcfg:35
-#, fuzzy, kde-format
-#| msgid ""
-#| "Select this option to the enable KDE Plasma Activities that allows "
-#| "setting different Mail accounts and transports for each activity."
+#, kde-format
 msgid ""
 "Select this option to enable KDE Plasma Activities that allows setting "
 "different Calendar accounts and transports for each activity."
 msgstr ""
 "Välj det här alternativet för att aktivera KDE Plasma-aktiviteter som "
-"tillåter inställning av olika e-postkonton och överföringar för varje "
+"tillåter inställning av olika kalenderkonton och överföringar för varje "
 "aktivitet."
 
 #. i18n: ectx: label, entry (WeekStartDay), group (Time &amp; Date)
