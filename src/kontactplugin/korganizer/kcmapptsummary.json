@@ -36,6 +36,7 @@
         "Description[sv]": "Inställning av översikt över kommande händelser",
         "Description[tr]": "Gelecek etkinlikler özeti yapılandırması",
         "Description[uk]": "Зведення налаштування майбутніх подій",
+        "Description[uz]": "Yaqinlaşib kelayotgan tadbirlar xulosasini sozlaş",
         "Description[zh_CN]": "近期事件摘要设置",
         "Description[zh_TW]": "將發生的事件摘要設定",
         "Icon": "korganizer",
@@ -95,6 +96,7 @@
         "Name[tr]": "Yaklaşan Etkinlikler",
         "Name[ug]": "پىلاندىكى ھادىسە",
         "Name[uk]": "Майбутні події",
+        "Name[uz]": "Yaqinlaşib kelayotgan tadbirlar",
         "Name[wa]": "Evenmints a vni",
         "Name[zh_CN]": "近期事件",
         "Name[zh_TW]": "將發生的事件"

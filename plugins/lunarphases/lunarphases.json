@@ -23,6 +23,7 @@
         "Description[sv]": "Insticksprogrammet visar dagens månfas (ny, skära, oval, full) vid middag enligt systemets tidszon.",
         "Description[tr]": "Bu eklenti, sistem zaman diliminize göre günün Ay evresini gösterir (Yeniay, İlkdördün, Sondördün, Dolunay).",
         "Description[uk]": "Цей додаток показує фазу місяця (новий, перша чверть, остання чверть, повня) опівдні відповідно до часового поясу, який встановлено у вашій системі.",
+        "Description[uz]": "Uşbu plagin tizimingiz vaqt mintaqasiga köra tuş vaqtida kunning oy fazasini (Yangi, Birinçi, Oxirgi, Tölin) körsatadi.",
         "Description[zh_CN]": "此插件根据您的系统时区展示当天午夜相(New, First, Last, Full)。",
         "Name": "Lunar Phases",
         "Name[ar]": "مراحل القمر",
@@ -47,6 +48,7 @@
         "Name[sv]": "Månfaser",
         "Name[tr]": "Ay’ın Evreleri",
         "Name[uk]": "Фази Місяця",
+        "Name[uz]": "Oy fazalari",
         "Name[zh_CN]": "月相"
     },
     "X-KDE-KOrganizer-HasSettings": true,

@@ -36,6 +36,7 @@
         "Description[sv]": "Inställning av Korganizers tid och datum",
         "Description[tr]": "KOrganizer tarih ve zaman yapılandırması",
         "Description[uk]": "Налаштування часу і дати в KOrganizer",
+        "Description[uz]": "KOrganizer vaqt va sana sozlamalari",
         "Description[zh_CN]": "KOrganizer 时间和日期配置",
         "Description[zh_TW]": "KOrganizer 時間與日期設定",
         "Icon": "preferences-system-time",
@@ -96,6 +97,7 @@
         "Name[tr]": "Tarih ve Zaman",
         "Name[ug]": "ۋاقىت ۋە چېسلا",
         "Name[uk]": "Час і дата",
+        "Name[uz]": "Vaqt va sana",
         "Name[wa]": "Eure et date",
         "Name[zh_CN]": "时间和日期",
         "Name[zh_TW]": "時間與日期"

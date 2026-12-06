@@ -36,6 +36,7 @@
         "Description[sv]": "Inställning av Korganizers färger och teckensnitt",
         "Description[tr]": "KOrganizer renk ve yazı tipi yapılandırması",
         "Description[uk]": "Налаштування кольорів і шрифтів у KOrganizer",
+        "Description[uz]": "KOrganizer ranglar va şriftlar sozlamalari",
         "Description[zh_CN]": "KOrganizer 颜色和字体配置",
         "Description[zh_TW]": "KOrganizer 顏色與字型設定",
         "Icon": "preferences-desktop-color",
@@ -94,6 +95,7 @@
         "Name[th]": "สีและแบบอักษร",
         "Name[tr]": "Renkler ve Yazı Tipleri",
         "Name[uk]": "Кольори і шрифти",
+        "Name[uz]": "Ranglar va şriftlar",
         "Name[wa]": "Coleurs et fontes",
         "Name[zh_CN]": "颜色和字体",
         "Name[zh_TW]": "顏色與字型"

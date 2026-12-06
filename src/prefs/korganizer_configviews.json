@@ -36,6 +36,7 @@
         "Description[sv]": "Inställning av Korganizers vyer",
         "Description[tr]": "KOrganizer görünüm yapılandırması",
         "Description[uk]": "Налаштування переглядів у KOrganizer",
+        "Description[uz]": "KOrganizer köriniş sozlamalari",
         "Description[zh_CN]": "KOrganizer 视图配置",
         "Description[zh_TW]": "KOrganizer 檢視設定",
         "Icon": "view-choose",
@@ -108,7 +109,7 @@
         "Name[ug]": "كۆرۈنۈش",
         "Name[uk]": "Перегляди",
         "Name[uz@cyrillic]": "Кўринишлар",
-        "Name[uz]": "Koʻrinishlar",
+        "Name[uz]": "Körinişlar",
         "Name[wa]": "Vuwes",
         "Name[zh_CN]": "查看",
         "Name[zh_TW]": "檢視"

@@ -23,6 +23,7 @@
         "Description[sv]": "Visar datum och judiska högtider i det hebreiska kalendersystemet.",
         "Description[tr]": "İbrânî takvim sistemindeki tüm tarihleri ve Mûsevî tatillerini gösterir",
         "Description[uk]": "Показує дати і єврейські свята у єврейській системі календаря.",
+        "Description[uz]": "Ibroniy taqvim tizimidagi sanalar va yahudiy bayramlarini körsatadi.",
         "Description[zh_CN]": "显示希伯来历系统中的日期和犹太节日。",
         "Name": "Jewish Calendar",
         "Name[ar]": "التّقويم اليهوديّ",
@@ -47,6 +48,7 @@
         "Name[sv]": "Judisk kalender",
         "Name[tr]": "Mûsevî Takvimi",
         "Name[uk]": "Єврейський календар",
+        "Name[uz]": "Yahudiy taqvimi",
         "Name[zh_CN]": "犹太人日历"
     },
     "X-KDE-KOrganizer-HasSettings": true,
