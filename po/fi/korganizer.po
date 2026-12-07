@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:08+0000\n"
-"PO-Revision-Date: 2026-10-02 17:16+0300\n"
+"PO-Revision-Date: 2026-11-12 14:16+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -1658,15 +1658,7 @@ msgstr ""
 "uusi oletuskalenterikansio.</warning></para>"
 
 #: akonadicollectionview.cpp:910
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Do you really want to delete the <filename>%1</filename> calendar?"
-#| "<para><note>The calendar data will not be deleted, nor will the calendar "
-#| "be removed from its remote resource. The <filename>%1</filename> calendar "
-#| "can be added again at any time.</note></para><para><warning>This is your "
-#| "default calendar. If you delete it you may be prompted to select a new "
-#| "default calendar.</warning></para>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "Do you really want to delete the <filename>%1</filename> calendar?"
@@ -1677,10 +1669,10 @@ msgid ""
 "calendar.</warning></para>"
 msgstr ""
 "Haluatko varmasti poistaa kalenterin <filename>%1</filename>?"
-"<para><note>Kalenterin tietoja ei poisteta eikä kalenteria poisteta "
-"etäresurssistaan Kalenterin <filename>%1</filename> voi milloin tahansa "
-"lisätä uudelleen</note></para><para><warning>Tämä on oletuskalenteri. Jos se "
-"poistetaan, sinua voidaan pyytää valitsemaan uusi oletuskalenteri.</"
+"<para><note>Kalenterin tietoja ei poisteta eikä myöskään kalenteria  "
+"etäresurssistaan. Kalenterin <filename>%1</filename> voi milloin tahansa "
+"lisätä uudelleen</note></para><para><warning>Tämä on %2-oletuskalenteri. Jos "
+"se poistetaan, sinua voidaan pyytää valitsemaan uusi %2-oletuskalenteri.</"
 "warning></para>"
 
 #: akonadicollectionview.cpp:923
@@ -1696,14 +1688,7 @@ msgstr ""
 "%2.</warning></para>"
 
 #: akonadicollectionview.cpp:931
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Do you really want to delete the <filename>%1</filename> folder?"
-#| "<para><warning>This cannot be undone. Please consider carefully before "
-#| "pressing the %2 button.</warning></para><para><warning>This is your "
-#| "default calendar folder. If you delete it you may be prompted to select a "
-#| "new default calendar.</warning></para>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "Do you really want to delete the <filename>%1</filename> folder?"
@@ -1714,9 +1699,9 @@ msgid ""
 msgstr ""
 "Haluatko varmasti poistaa kansion <filename>%1</filename>?"
 "<para><warning>Tätä ei voi kumota. Harkitse huolella, ennen kuin napsautat "
-"%2.</warning></para><para><warning>Tämä on oletuskalenterikansio. Jos se "
-"poistetaan, sinua voidaan pyytää valitsemaan uusi oletuskalenteri</warning></"
-"para>"
+"%2.</warning></para><para><warning>Tämä on %3-oletuskalenterikansio. Jos se "
+"poistetaan, sinua voidaan pyytää valitsemaan uusi %4-oletuskalenteri</"
+"warning></para>"
 
 #: akonadicollectionview.cpp:944 akonadicollectionview.cpp:975
 #, kde-format
@@ -3985,7 +3970,7 @@ msgstr "Sähköpostin asetukset"
 #, kde-format
 msgctxt "@title:group"
 msgid "Default Access Classification"
-msgstr ""
+msgstr "Oletuskäyttöluokitus"
 
 #: prefs/koprefsdialogmain.cpp:82 prefs/koprefsdialogtime.cpp:237
 #, kde-format
@@ -4391,6 +4376,8 @@ msgid ""
 "Select this option to choose the calendar to be used to record the item each "
 "time you create a new event, to-do or journal entry."
 msgstr ""
+"Valitse tämä, niin asetetaan kalenteri, jota käytetään aina luotaessa uutta "
+"tapahtumaa, tehtävää tai päiväkirjamerkintää."
 
 #. i18n: ectx: label, entry (EnabledActivities), group (Activities)
 #: settings/korganizer.kcfg:33
@@ -4400,23 +4387,20 @@ msgstr "Käytä KDE Plasman aktiviteetteja"
 
 #. i18n: ectx: tooltip, entry (EnabledActivities), group (Activities)
 #: settings/korganizer.kcfg:34
-#, fuzzy, kde-format
-#| msgid "Enable KDE Plasma Activities for Mail accounts"
+#, kde-format
 msgid "Enable KDE Plasma Activities for Calendar accounts"
-msgstr "Käytä sähköpostitileille KDE Plasman aktiviteetteja"
+msgstr "Käytä kalenteritileille KDE Plasman aktiviteetteja"
 
 #. i18n: ectx: whatsthis, entry (EnabledActivities), group (Activities)
 #: settings/korganizer.kcfg:35
-#, fuzzy, kde-format
-#| msgid ""
-#| "Select this option to the enable KDE Plasma Activities that allows "
-#| "setting different Mail accounts and transports for each activity."
+#, kde-format
 msgid ""
 "Select this option to enable KDE Plasma Activities that allows setting "
 "different Calendar accounts and transports for each activity."
 msgstr ""
-"Valitse tämä mahdollistaaksesi eri postitilit ja välityksen kullekin KDE "
-"Plasman aktiviteetille."
+"Valitse tämä, niin otetaan käyttöön KDE Plasman aktiviteetit, jotka "
+"mahdollistavat kullekin aktiviteetille eri kalenteritilit ja "
+"postinvälityksen."
 
 #. i18n: ectx: label, entry (WeekStartDay), group (Time &amp; Date)
 #: settings/korganizer.kcfg:42
@@ -4664,11 +4648,9 @@ msgstr "Näytä viikkonumerot"
 
 #. i18n: ectx: tooltip, entry (WeekNumbersShow), group (General View)
 #: settings/korganizer.kcfg:106
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Show Date Navigator"
+#, kde-format
 msgid "Show week numbers in the Date Navigator"
-msgstr "Näytä päiväselain"
+msgstr "Näytä päiväselaimessa viikkonumerot"
 
 #. i18n: ectx: whatsthis, entry (WeekNumbersShow), group (General View)
 #: settings/korganizer.kcfg:107
@@ -4752,7 +4734,7 @@ msgstr "Näytä päivyrinäkymän merkinnöissä kuvakkeet"
 #: settings/korganizer.kcfg:134
 #, kde-format
 msgid "Draw bold horizontal grid lines for the even hours"
-msgstr "Piirrä parillisille tunneille paksut vaakaruudukkoviivat"
+msgstr "Piirrä parillisille tunneille ruudukkoon paksut vaakaviiva"
 
 #. i18n: ectx: whatsthis, entry (EnableAgendaBoldEvenHours), group (Agenda View)
 #: settings/korganizer.kcfg:135
@@ -4798,7 +4780,7 @@ msgstr "Näytä kuvakkeet päivyrinäkymän merkinnöille"
 #: settings/korganizer.kcfg:146
 #, kde-format
 msgid "Show incidence locations in Agenda View items"
-msgstr "Näytä päivyrinäkymän merkinnöille esiintymien sijainnit"
+msgstr "Näytä päivyrinäkymän merkinnöille esiintymien paikat"
 
 #. i18n: ectx: whatsthis, entry (EnableAgendaItemLocation), group (Agenda View)
 #: settings/korganizer.kcfg:147
@@ -5177,10 +5159,9 @@ msgstr "Näytä kuukausinäkymän merkintöjen kellonajat"
 
 #. i18n: ectx: label, entry (ShowEndTimeInMonthView), group (Month View)
 #: settings/korganizer.kcfg:244
-#, fuzzy, kde-format
-#| msgid "Show time in month view items"
+#, kde-format
 msgid "Show the start-time and the end-time in Month View items"
-msgstr "Näytä kuukausinäkymän merkintöjen kellonajat"
+msgstr "Näytä kuukausinäkymän merkinnöille alku- ja loppuajat"
 
 #. i18n: ectx: whatsthis, entry (ShowEndTimeInMonthView), group (Month View)
 #: settings/korganizer.kcfg:245
@@ -5292,6 +5273,9 @@ msgid ""
 "at least one holiday lands on a date. Configure the holiday color in the "
 "Settings->Colors and Fonts."
 msgstr ""
+"Valitse tämä, niin päivän taustavärinä käytetään omaa merkkipäiväväriä "
+"vähintään yhden merkkipäivän osuessa siksi päiväksi. Aseta merkkipäiväväri "
+"asetusten kohdassa Värit ja fontit."
 
 #. i18n: ectx: label, entry, group (Month View)
 #: settings/korganizer.kcfg:281
@@ -5357,8 +5341,7 @@ msgstr ""
 
 #. i18n: ectx: label, entry, group (Month View)
 #: settings/korganizer.kcfg:307
-#, fuzzy, kde-format
-#| msgid "Month view uses full window"
+#, kde-format
 msgid "Month View uses full window"
 msgstr "Kuukausinäkymä käyttää koko ikkunaa"
 
@@ -5649,17 +5632,15 @@ msgstr "Valitse kuukausinäkymän tämän päivän taustaväri."
 
 #. i18n: ectx: label, entry, group (Colors)
 #: settings/korganizer.kcfg:391
-#, fuzzy, kde-format
-#| msgid "Month view background color"
+#, kde-format
 msgid "Month View holiday color"
-msgstr "Tehtävänäkymän taustaväri"
+msgstr "Kuukausinäkymän merkkipäiväväri"
 
 #. i18n: ectx: tooltip, entry, group (Colors)
 #: settings/korganizer.kcfg:392
-#, fuzzy, kde-format
-#| msgid "Select the working hours background color for the Month view here."
+#, kde-format
 msgid "Set the color for holidays in Month View"
-msgstr "Valitse tässä työajan taustaväri kuukausinäytölle."
+msgstr "Aseta kuukausinäkymän merkkipäiväväri"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
 #: settings/korganizer.kcfg:393
@@ -5684,24 +5665,18 @@ msgstr "Päiväselainruudukon korostusväri"
 
 #. i18n: ectx: tooltip, entry, group (Colors)
 #: settings/korganizer.kcfg:398
-#, fuzzy, kde-format
-#| msgid "Select the to-do due today color here."
+#, kde-format
 msgid "Set the Date Navigator grid highlight color here"
-msgstr "Valitse tässä tänään erääntyvien tehtävien väri"
+msgstr "Aseta tästä päiväselainruudukon korostusväri"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
 #: settings/korganizer.kcfg:399
-#, fuzzy, kde-format
-#| msgid ""
-#| "Select the highlight color here. The highlight color will be used for "
-#| "marking the currently selected area in your agenda and in the date "
-#| "navigator."
+#, kde-format
 msgid ""
 "Select the color for highlighting the currently selected date range in the "
 "Date Navigator."
 msgstr ""
-"Valitse tästä korostusväri, jolla merkitään päivyrisi ja päiväselaimesi "
-"valittu alue."
+"Valitse tästä korostusväri, jolla merkitään päiväselaimessa valittu alue."
 
 #. i18n: ectx: label, entry, group (Fonts)
 #: settings/korganizer.kcfg:406
@@ -5717,20 +5692,15 @@ msgstr "Aseta päivyrinäkymän aikajanan selitefontti"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: settings/korganizer.kcfg:408
-#, fuzzy, kde-format
-#| msgid ""
-#| "Press this button to configure the time bar font. The time bar is the "
-#| "widget that shows the hours in the agenda view. This button will open the "
-#| "\"Select Font\" dialog, allowing you to choose the hour font for the time "
-#| "bar."
+#, kde-format
 msgid ""
 "Press this button to configure the time bar font. The time bar is the widget "
 "that shows the hours in the Agenda View. This button will open the \"Select "
 "Font\" dialog, allowing you to choose the hour font for the time bar."
 msgstr ""
-"Aseta aikapalkin fontti napsauttamalla tätä painiketta. Aikapalkki on "
-"elementti, joka näyttää tunnit päivyrinäkymässä. Painike avaa "
-"fontinvalintaikkunan, josta voit valita aikapalkin tunteja osoittavan fontin."
+"Aseta aikapalkin fontti napsauttamalla tätä painiketta. Aikapalkki on  "
+"päivyrinäkymässä tunnit näyttävä alkio. Painike avaa fontinvalintaikkunan, "
+"josta voit valita aikapalkin tunteja osoittavan fontin."
 
 #. i18n: ectx: label, entry, group (Fonts)
 #: settings/korganizer.kcfg:411
@@ -5746,11 +5716,7 @@ msgstr "Aseta kuukausinäkymän merkintöjen fontti"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: settings/korganizer.kcfg:413
-#, fuzzy, kde-format
-#| msgid ""
-#| "Press this button to configure the month view font. This button will open "
-#| "the \"Select Font\" dialog, allowing you to choose the font for the items "
-#| "in the month view."
+#, kde-format
 msgid ""
 "Press this button to configure the Month View font. This button will open "
 "the \"Select Font\" dialog, allowing you to choose the font for the items in "
@@ -5774,11 +5740,7 @@ msgstr "Aseta päivyrinäkymän merkintöjen fontti"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: settings/korganizer.kcfg:418
-#, fuzzy, kde-format
-#| msgid ""
-#| "Press this button to configure the agenda view font. This button will "
-#| "open the \"Select Font\" dialog, allowing you to choose the font for the "
-#| "events in the agenda view."
+#, kde-format
 msgid ""
 "Press this button to configure the Agenda View font. This button will open "
 "the \"Select Font\" dialog, allowing you to choose the font for the events "
@@ -5803,11 +5765,7 @@ msgstr "Aseta päivyrinäkymän nykyhetken viivan fontti"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: settings/korganizer.kcfg:423
-#, fuzzy, kde-format
-#| msgid ""
-#| "Press this button to configure the current-time (Marcus Bains) line font. "
-#| "This button will open the \"Select Font\" dialog, allowing you to choose "
-#| "the font for the current-time line in the agenda view."
+#, kde-format
 msgid ""
 "Press this button to configure the current-time (Marcus Bains) line font. "
 "This button will open the \"Select Font\" dialog, allowing you to choose the "
