@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: kdepim-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:08+0000\n"
-"PO-Revision-Date: 2026-12-05 20:41+0300\n"
+"PO-Revision-Date: 2026-12-07 17:41+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -2076,8 +2076,8 @@ msgid ""
 "The item <resource>%1</resource> is marked read-only and cannot be deleted; "
 "it probably belongs to a read-only calendar."
 msgstr ""
-"<resource>%1</resource> ögesi saltokunur olarak işaretli ve silinemez; "
-"tahminen öge saltokunur bir takvim kaynağına ait."
+"<resource>%1</resource> ögesi salt okunur olarak işaretli ve silinemez; "
+"tahminen öge salt okunur bir takvim kaynağına ait."
 
 #: calendarview.cpp:2385
 #, kde-format
@@ -2200,10 +2200,10 @@ msgid "%1 to-do was ignored because it has uncompleted or read-only children."
 msgid_plural ""
 "%1 to-dos were ignored because they have uncompleted or read-only children."
 msgstr[0] ""
-"Tamamlanmadığından veya saltokunur alt ögeye sahip olduğundan %1 yapılacak "
+"Tamamlanmadığından veya salt okunur alt ögeye sahip olduğundan %1 yapılacak "
 "yok sayıldı."
 msgstr[1] ""
-"Tamamlanmadığından veya saltokunur alt ögeye sahip olduğundan %1 yapılacak "
+"Tamamlanmadığından veya salt okunur alt ögeye sahip olduğundan %1 yapılacak "
 "yok sayıldı."
 
 #: calendarview.cpp:2795 calendarview.cpp:2800
@@ -3831,7 +3831,7 @@ msgstr "Yeni Takvim"
 #, kde-format
 msgctxt "the calendar is read-only"
 msgid "read-only"
-msgstr "saltokunur"
+msgstr "salt okunur"
 
 #: korganizer.cpp:278
 #, kde-format
@@ -6800,7 +6800,7 @@ msgstr "Alarm"
 #, kde-format
 msgctxt "the incidence is read-only"
 msgid "Read Only"
-msgstr "Saltokunur"
+msgstr "Salt Okunur"
 
 #: widgets/kitemiconcheckcombo.cpp:22
 #, kde-format
