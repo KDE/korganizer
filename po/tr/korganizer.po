@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: kdepim-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 03:07+0000\n"
-"PO-Revision-Date: 2026-12-05 20:41+0300\n"
+"PO-Revision-Date: 2026-12-07 17:41+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -6797,7 +6797,7 @@ msgstr "Alarm"
 #, kde-format
 msgctxt "the incidence is read-only"
 msgid "Read Only"
-msgstr "Saltokunur"
+msgstr "Salt Okunur"
 
 #: widgets/kitemiconcheckcombo.cpp:22
 #, kde-format
