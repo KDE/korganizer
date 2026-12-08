@@ -9,6 +9,7 @@
 
 Checks: -*,
         bugprone-*,
+        -bugprone-assignment-in-if-condition,
         -bugprone-easily-swappable-parameters,
         -bugprone-implicit-widening-of-multiplication-result,
         -bugprone-narrowing-conversions,
@@ -44,6 +45,7 @@ Checks: -*,
         -readability-make-member-function-const,
         -readability-math-missing-parentheses,
         -readability-named-parameter,
+        -readability-redundant-nested-if,
         -readability-qualified-auto,
         -readability-redundant-access-specifiers,
         -readability-redundant-casting,
@@ -53,6 +55,7 @@ Checks: -*,
         -readability-static-accessed-through-instance,
         -readability-trailing-comma,
         -readability-trivial-switch,
+        -readability-use-concise-preprocessor-directives,
         -readability-use-std-min-max,
         -readability-use-anyofallof,
 #WarningsAsErrors: bugprone-*,
@@ -79,3 +82,5 @@ CheckOptions:
       value: 'std::vector;QList'
     - key: misc-override-with-different-visibility.DisallowedVisibilityChange
       value: widening
+    - key: bugprone-reserved-identifier.AllowedIdentifiers
+      value: 'Akonadi__FreeBusyProviderAdaptor'
