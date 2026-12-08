@@ -2131,7 +2131,7 @@
           <li xml:lang="sk">Pridať súbor kalendára: vzdialené kalendáre sú vždy len na čítanie</li>
           <li xml:lang="sl">Dodaj datoteko koledarja: oddaljeni koledarji so vedno samo za branje</li>
           <li xml:lang="sv">Lägg till kalenderfil: fjärrkalendrar är alltid skrivskyddade</li>
-          <li xml:lang="tr">Takvim dosyası ekle: Uzak takvimler her zaman saltokunurdur.</li>
+          <li xml:lang="tr">Takvim dosyası ekle: Uzak takvimler her zaman salt okunurdur.</li>
           <li xml:lang="uk">Додавання файла календаря: віддалені календарі тепер є придатними лише для читання</li>
           <li xml:lang="uz">Taqvim faylini qöşiş: masofaviy taqvimlar har doim faqat öqiş uçun</li>
           <li>Add calendar file: will not permit an empty file path</li>
