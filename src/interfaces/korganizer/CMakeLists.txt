@@ -17,8 +17,6 @@ target_link_libraries(
     KPim6::CalendarSupport
     KPim6::EventViews
     KPim6::AkonadiCore
-    Qt::PrintSupport
-    KF6::Parts
 )
 
 set_target_properties(

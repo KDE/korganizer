@@ -33,7 +33,6 @@ target_link_libraries(
     PRIVATE
         KPim6::EventViews
         KF6::KIOCore
-        Qt::Xml
 )
 
 install(TARGETS picoftheday DESTINATION ${KDE_INSTALL_PLUGINDIR}/pim6/korganizer)

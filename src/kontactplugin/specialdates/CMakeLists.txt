@@ -20,7 +20,6 @@ set(_korganizerprivate_lib "korganizerprivate")
 
 target_link_libraries(
     kontact_specialdatesplugin
-    KF6::Contacts
     KF6::CalendarCore
     KF6::Holidays
     KPim6::KontactInterface

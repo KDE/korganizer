@@ -75,6 +75,7 @@ endif()
 target_link_libraries(
     korganizer
     KPim6::KontactInterface
+    KF6::Parts
     KF6::CalendarCore
     korganizerprivate
     korganizer_interfaces
@@ -231,6 +232,7 @@ endif()
 target_link_libraries(
     korganizerpart
     KPim6::CalendarSupport
+    KF6::Parts
     korganizer_core
     korganizer_interfaces
     korganizerprivate
@@ -277,7 +279,6 @@ target_link_libraries(
     PRIVATE
         KPim6::CalendarSupport
         KPim6::EventViews
-        KPim6::IdentityManagementCore
         Qt::DBus
 )
 
@@ -532,7 +533,6 @@ target_link_libraries(
         KF6::CalendarCore
         KF6::Holidays
         KF6::Mime
-        KPim6::IdentityManagementCore
         KF6::KCMUtils
         KPim6::AkonadiWidgets
         KPim6::MailTransport
@@ -543,6 +543,7 @@ target_link_libraries(
         KF6::JobWidgets
         KF6::KIOGui
         KF6::TextAddonsWidgets
+        KF6::XmlGui
         ${korganizer_userfeedback_LIB}
 )
 

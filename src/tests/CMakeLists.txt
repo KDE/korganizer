@@ -15,6 +15,4 @@ target_link_libraries(
     korgplugins
     korganizerprivate
     korganizer_core
-    KF6::Holidays
-    KF6::KIOCore
 )
