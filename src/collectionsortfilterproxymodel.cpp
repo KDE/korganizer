@@ -57,12 +57,8 @@ void CollectionSortFilterProxyModel::setAccountActivities(Akonadi::AccountActivi
 
 void CollectionSortFilterProxyModel::slotInvalidateFilter()
 {
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
     beginFilterChange();
     endFilterChange(QSortFilterProxyModel::Direction::Rows);
-#else
-    invalidateFilter();
-#endif
 }
 
 #include "moc_collectionsortfilterproxymodel.cpp"
