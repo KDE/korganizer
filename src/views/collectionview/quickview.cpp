@@ -19,10 +19,11 @@
 #include <QSplitter>
 #include <QVBoxLayout>
 #include <QWindow>
+using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myQuickviewConfigGroupName[] = "Quickview";
+constexpr auto myQuickviewConfigGroupName = "Quickview"_L1;
 }
 
 Quickview::Quickview(const Akonadi::CollectionCalendar::Ptr &calendar, const QString &title)
@@ -87,7 +88,7 @@ void Quickview::readConfig()
 {
     create(); // ensure a window is created
     windowHandle()->resize(QSize(775, 600));
-    KConfigGroup const group(KSharedConfig::openStateConfig(), QLatin1StringView(myQuickviewConfigGroupName));
+    KConfigGroup const group(KSharedConfig::openStateConfig(), myQuickviewConfigGroupName);
     KWindowConfig::restoreWindowSize(windowHandle(), group);
     resize(windowHandle()->size()); // workaround for QTBUG-40584
 
@@ -101,7 +102,7 @@ void Quickview::readConfig()
 
 void Quickview::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myQuickviewConfigGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myQuickviewConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
     const QList<int> list = mAgendaView->splitter()->sizes();
     group.writeEntry("Separator", list);
