@@ -27,10 +27,11 @@
 
 #include <QDialogButtonBox>
 #include <QPushButton>
+using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char mySearchDialogConfigGroupName[] = "SearchDialog";
+constexpr auto mySearchDialogConfigGroupName = "SearchDialog"_L1;
 }
 
 SearchDialog::SearchDialog(CalendarView *calendarview)
@@ -333,7 +334,7 @@ void SearchDialog::readConfig()
 {
     create(); // ensure a window is created
     windowHandle()->resize(QSize(775, 600));
-    KConfigGroup const group(KSharedConfig::openStateConfig(), QLatin1StringView(mySearchDialogConfigGroupName));
+    KConfigGroup const group(KSharedConfig::openStateConfig(), mySearchDialogConfigGroupName);
     KWindowConfig::restoreWindowSize(windowHandle(), group);
     resize(windowHandle()->size()); // workaround for QTBUG-40584
 
@@ -361,7 +362,7 @@ void SearchDialog::readConfig()
 
 void SearchDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(mySearchDialogConfigGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), mySearchDialogConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
     m_listView->writeSettings(group);
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
