@@ -518,6 +518,7 @@
         <p xml:lang="ug">ئىقتىدار</p>
         <p xml:lang="uk">Можливості</p>
         <p xml:lang="uz">Xususiyatlari</p>
+        <p xml:lang="zh-CN">程序功能</p>
         <ul>
           <li>Navigator: the highlight color for the navigator grid can now be changed.  To configure the color, set the "Navigator grid highlight color" in the Colors and Fonts settings</li>
           <li xml:lang="ar">المُنتقِل: يمكن الآن تغيير لون التمييز لشبكة المُنتقِل. لضبط اللون، عيّن "لون تمييز شبكة المُنتقِل" في إعدادات الألوان والخطوط</li>
@@ -541,6 +542,7 @@
           <li xml:lang="tr">Tarih gezgini: Gezgin için olan vurgu rengi artık değiştirilebiliyor. Rengi yapılandırmak için Renkler ve Yazı Tipleri ayarlarından “Gezgin ızgarası vurgu rengi”ni ayarlayın.</li>
           <li xml:lang="uk">Панель навігації: можна змінювати колір тла підсвічування. Щоб налаштувати колір, встановіть значення для пункту «Колір підсвічування у таблиці навігації» у параметра кольорів і шрифтів програми.</li>
           <li xml:lang="uz">Navigator: navigator töri uçun ajratib körsatiş rangini endi özgartiriş mumkin. Rangni sozlaş uçun Ranglar va şriftlar sozlamalarida "Navigator töri ajratib körsatiş rangi" ni belgilang</li>
+          <li xml:lang="zh-CN">导航器：现在可以更改导航器网格的高亮颜色。要配置该颜色，请在“颜色和字体”设置中设置“导航器网格高亮颜色”</li>
           <li>Kontact summary: ask before deleting incidences</li>
           <li xml:lang="ar">ملخص متراسلك: اسأل قبل حذف الوقائع</li>
           <li xml:lang="bg">Обобщение на контакта: питане преди изтриване на събития</li>
@@ -563,6 +565,7 @@
           <li xml:lang="tr">Kontact özet: Olayları silmeden önce sor</li>
           <li xml:lang="uk">Резюме Kontact: реалізовано запит щодо вилучення повторень</li>
           <li xml:lang="uz">Kontact xulosasi: hodisalarni öçirişdan oldin söraş</li>
+          <li xml:lang="zh-CN">Kontact 摘要：删除事件前进行询问</li>
           <li>Kontact summary: Upcoming Events shows if an event has ended earlier today or currently in-progress</li>
           <li xml:lang="ar">ملخص متراسلك: الأحداث القادمة تُظهر ما إذا كان حدثٌ قد انتهى في وقتٍ سابق اليوم أو ما زال جاريًا حاليًا</li>
           <li xml:lang="bg">Обобщение на контакта: Престоящи събития показва дали едно събитие е приключило по-рано днес или е в процес на действие</li>
@@ -585,6 +588,7 @@
           <li xml:lang="tr">Kontact özet: Gelecekteki etkinlikler, bir etkinlik aynı gün erkenden bittiyse veya şu anda sürüyorsa bunu gösterir.</li>
           <li xml:lang="uk">Резюме Kontact: реалізовано показ для майбутніх подій того, завершилася подія раніше сьогодні чи триває</li>
           <li xml:lang="uz">Kontact xulosasi: Yaqinlaşib kelayotgan tadbirlar bugun ertaroq tugagan yoki hozirda davom etayotgan tadbirni körsatadi</li>
+          <li xml:lang="zh-CN">Kontact 摘要：“即将发生的事件”会显示事件是今天早些时候已结束还是当前正在进行</li>
           <li>Kontact summary: Pending To-dos has improved grid alignment and date strings</li>
           <li xml:lang="ar">ملخص متراسلك: المهام المعلّقة تحسّنت محاذاة شبكتها وسلاسل تواريخها</li>
           <li xml:lang="bg">Обобщение на контакта: Чакащи задачи с подобрено подравняване на мрежата и датите</li>
@@ -607,6 +611,7 @@
           <li xml:lang="tr">Kontact özet: Bekleyen yapılacakların tarih dizgeleri ve ızgara hizalaması iyileştirildi.</li>
           <li xml:lang="uk">Резюме Kontact: удосконалено вирівнювання у таблиці та рядки дат для завдань у черзі</li>
           <li xml:lang="uz">Kontact xulosasi: Kutilayotgan vazifalar tör tekislanişi va sana satrlari yaxşilandi</li>
+          <li xml:lang="zh-CN">Kontact 摘要：“待处理的待办事项”改进了网格对齐和日期字符串</li>
           <li>Kontact summary: Consistent date string formats</li>
           <li xml:lang="ar">ملخص متراسلك: تنسيقات سلاسل تواريخ متسقة</li>
           <li xml:lang="bg">Обобщение на контакта: Съгласувани формати на датите</li>
@@ -629,6 +634,7 @@
           <li xml:lang="tr">Kontact özet: Tutarlı tarih dizgesi biçimleri</li>
           <li xml:lang="uk">Резюме Kontact: сумісні формати рядків дат</li>
           <li xml:lang="uz">Kontact xulosasi: Izçil sana satri formatlari</li>
+          <li xml:lang="zh-CN">Kontact 摘要：统一的日期字符串格式</li>
         </ul>
         <p>Plugins</p>
         <p xml:lang="ar">الملحقات</p>
@@ -653,6 +659,7 @@
         <p xml:lang="ug">قىستۇرما</p>
         <p xml:lang="uk">Додатки</p>
         <p xml:lang="uz">Plaginlar</p>
+        <p xml:lang="zh-CN">插件</p>
         <ul>
           <li>The Jewish calendar plugin is restored (gone since KDE4). This plugin shows dates and Jewish holidays in the Hebrew calendar system</li>
           <li xml:lang="ar">أُعيد ملحق التقويم اليهودي (المفقود منذ كيدي 4). يُظهر هذا الملحق التواريخ والأعياد اليهودية في نظام التقويم العبري</li>
@@ -676,6 +683,7 @@
           <li xml:lang="tr">Mûsevî takvimi eklentisi geri yüklendi (KDE4’ten beri yoktu). Bu eklenti İbrânî takvim sistemindeki tarihleri ve tatilleri gösterir.</li>
           <li xml:lang="uk">Відновлено додаток єврейського календаря (зник з часів KDE4). Цей додаток показує дати і єврейські свята у єврейській системі календаря</li>
           <li xml:lang="uz">Yahudiy taqvimi plagini tiklandi (KDE4 dan beri yöq edi). Uşbu plagin ibroniy taqvim tizimidagi sanalar va yahudiy bayramlarini körsatadi</li>
+          <li xml:lang="zh-CN">恢复了犹太日历插件（自KDE4以来一直缺失）。该插件以希伯来历系统显示日期和犹太节假日</li>
           <li>The lunar phase calendar plugin now allows a configuration for northern versus southern hemispheres</li>
           <li xml:lang="ar">يتيح ملحق تقويم الأطوار القمرية الآن إعدادًا لنصفي الكرة الشمالي مقابل الجنوبي</li>
           <li xml:lang="bg">Приставката за лунния календар вече позволява конфигуриране на лунните фази за северното и южното полукълбо</li>
@@ -698,6 +706,7 @@
           <li xml:lang="tr">Ay’ın evreleri eklentisi artık kuzey ve güney yarım küre arasında seçmeye izin veriyor.</li>
           <li xml:lang="uk">Нова версія додатка місячних фаз календаря уможливлює налаштовування за півкулею на Землі</li>
           <li xml:lang="uz">Oy fazalari taqvimi plagini endi şimoliy va janubiy yarimşarlar uçun sozlaş imkonini beradi</li>
+          <li xml:lang="zh-CN">月相日历插件现在允许配置北半球与南半球</li>
           <li>The lunar phase calendar plugin shows images for all possible moon phases</li>
           <li xml:lang="ar">يعرض الملحق البرمجي الخاص بتقويم أطوار القمر صوراً لجميع أطوار القمر الممكنة.</li>
           <li xml:lang="bg">Приставката за лунен календар показва изображения за всички възможни лунни фази.</li>
@@ -719,6 +728,7 @@
           <li xml:lang="tr">Ay’ın Evreleri eklentisi artık tüm olası evreler için görseller gösteriyor.</li>
           <li xml:lang="uk">Нова версія додатка місячних фаз календаря показує зображення для усіх можливих фаз місяця</li>
           <li xml:lang="uz">Oy fazalari taqvimi plagini barça mumkin bölgan oy fazalari uçun tasvirlarni körsatadi</li>
+          <li xml:lang="zh-CN">月相日历插件显示所有可能月相的图像</li>
         </ul>
       </description>
     </release>
@@ -749,6 +759,7 @@
         <p xml:lang="tr">CalDAV düzeltmeleri</p>
         <p xml:lang="uk">Виправлення в обробці CalDAV</p>
         <p xml:lang="uz">CalDAV tuzatişlari</p>
+        <p xml:lang="zh-CN">CalDAV 修复</p>
         <ul>
           <li>Calendars created in KOrganizer are created on the DAV server</li>
           <li xml:lang="ar">التقاويم المُنشأة في كيورغانايزر تُنشأ على خادم DAV</li>
@@ -772,6 +783,7 @@
           <li xml:lang="tr">KOrganizer bünyesinde oluşturulan takvimler artık DAV sunucusunda da oluşturuluyor.</li>
           <li xml:lang="uk">Програма створює для створених календарів KOrganizer календарі на сервері DAV</li>
           <li xml:lang="uz">KOrganizer da yaratilgan taqvimlar DAV serverida ham yaratiladi</li>
+          <li xml:lang="zh-CN">在 KOrganizer 中创建的日历会在 DAV 服务器上创建</li>
           <li>Calendar name/color changes in KOrganizer are replicated on the DAV server</li>
           <li xml:lang="ar">تغييرات اسم/لون التقويم في كيورغانايزر تُنسخ على خادم DAV</li>
           <li xml:lang="bg">Промяната на името/цвета на календара в KOrganizer се отразява и на DAV сървъра</li>
@@ -794,6 +806,7 @@
           <li xml:lang="tr">KOrganizer bünyesinde yapılan takvim ad/renk değişiklikleri DAV sunucusuna da yansıtılıyor.</li>
           <li xml:lang="uk">Реалізовано відтворення змін у назвах кольорах календарів KOrganizer на сервері DAV</li>
           <li xml:lang="uz">KOrganizer dagi taqvim nomi/rangi özgarişlari DAV serverida takrorlanadi</li>
+          <li xml:lang="zh-CN">在 KOrganizer 中对日历名称/颜色的更改会同步到 DAV 服务器</li>
           <li>Properly handle creating/editing/deleting recurring event exceptions</li>
           <li xml:lang="ar">التعامل السليم مع إنشاء/تحرير/حذف استثناءات الأحداث المتكررة</li>
           <li xml:lang="bg">Правилно управление на създаване/редактиране/изтриване на повтарящи се изключения за събития</li>
@@ -816,6 +829,7 @@
           <li xml:lang="tr">Yineleyen etkinlik oluşturma/düzenleme/silme istisnaları artık düzgünce işleniyor.</li>
           <li xml:lang="uk">Реалізовано належну обробку створення, редагування, вилучення виключень для повторюваних подій</li>
           <li xml:lang="uz">Takrorlanuvçi tadbir istisnolarini yaratiş/tahrirlaş/öçirişni töğri qayta işlaş</li>
+          <li xml:lang="zh-CN">正确处理循环事件例外情况的创建/编辑/删除</li>
         </ul>
         <p>Bug Fixes</p>
         <p xml:lang="ar">إصلاحات الأخطاء</p>
@@ -839,6 +853,7 @@
         <p xml:lang="tr">Hata düzeltmeleri</p>
         <p xml:lang="uk">Виправлення вад</p>
         <p xml:lang="uz">Xatoliklar tuzatişi</p>
+        <p xml:lang="zh-CN">错误修复</p>
         <ul>
           <li>Fixed reminder toggling from menus</li>
           <li xml:lang="ar">إصلاح مشكلة تبديل التذكير من القوائم</li>
@@ -862,6 +877,7 @@
           <li xml:lang="tr">Menülerden anımsatıcı durumunu değiştirme hatası düzeltildi.</li>
           <li xml:lang="uk">Виправлено перемикання нагадування з меню</li>
           <li xml:lang="uz">Menyulardan eslatmani yoqib-öçiriş tuzatildi</li>
+          <li xml:lang="zh-CN">修复了从菜单切换提醒的问题</li>
           <li>Agenda view: improved timelabel vertical alignment with grid</li>
           <li xml:lang="ar">عرض جدول الأعمال: تحسين محاذاة العلامات الزمنية عموديًا مع الشبكة</li>
           <li xml:lang="bg">Изглед на дневния ред: подобрено вертикално подравняване на етикетите за време спрямо мрежата</li>
@@ -884,6 +900,7 @@
           <li xml:lang="tr">Ajanda görünümü: Zaman etiketlerinin kılavuz çizgileriyle dikey hizalaması iyileştirildi.</li>
           <li xml:lang="uk">Панель порядку денного: удосконалено вертикальне вирівнювання мітки часу за ґраткою</li>
           <li xml:lang="uz">Kun tartibi körinişi: vaqt yorliqlarining tör bilan vertikal tekislanişi yaxşilandi</li>
+          <li xml:lang="zh-CN">日程视图：改进了时间标签与网格的垂直对齐</li>
         </ul>
         <p>Features</p>
         <p xml:lang="ar">الميزات</p>
@@ -908,6 +925,7 @@
         <p xml:lang="ug">ئىقتىدار</p>
         <p xml:lang="uk">Можливості</p>
         <p xml:lang="uz">Xususiyatlari</p>
+        <p xml:lang="zh-CN">程序功能</p>
         <ul>
           <li>A default To-do calendar can be specified to make creating new to-dos faster and easier with less chance of filing them into the wrong folder. Setting a default Event calendar has been supported for a long time.  See the Calendar Manager context menu "Set as Default Todo Calendar"</li>
           <li xml:lang="ar">يمكن تحديد تقويم مهام مبدئي لجعل إنشاء المهام الجديدة أسرع وأسهل مع فرصة أقل لحفظها في المجلد الخطأ. كان يُدعم تحديد تقويم أحداث مبدئي منذ فترة طويلة. راجع قائمة السياق لمدير التقويم "عيّن كتقويم مهام مبدئي".</li>
@@ -930,6 +948,7 @@
           <li xml:lang="tr">Yeni yapılacakların daha hızlı ve kolay oluşturulması ve yanlış klasöre kaydedilme olasılığının azaltılması için varsayılan bir Yapılacaklar takvimi belirlenebilir. Varsayılan bir etkinlik takvimi ayarlama özelliği uzun süredir desteklenmektedir. Takvim Yöneticisi sağ tık menüsündeki Varsayılan Yapılacaklar Takvimi Olarak Ayarla” seçeneğine göz atın.</li>
           <li xml:lang="uk">Можна вказати типовий календар для завдань, щоб пришвидшити та спростити створення записів завдань, зменшивши ризик їх потрапляння до помилкової теки. Підтримку визначення типового календаря подій реалізовано вже доволі давно. Див. пункт контекстного меню керування календарями «Зробити типовим календарем записів Завдання».</li>
           <li xml:lang="uz">Yangi vazifalarni tezroq va osonroq yaratiş hamda ularni notöğri jildga joylaştirib qöyiş ehtimolini kamaytiriş uçun standart Vazifalar taqvimini belgilaş mumkin. Standart Tadbirlar taqvimini belgilaş allaqaçondan beri qöllab-quvvatlanadi. Taqvim menejeri kontekst menyusidagi "Standart vazifalar taqvimi sifatida belgilaş" ga qarang</li>
+          <li xml:lang="zh-CN">可以指定默认的待办事项日历，使创建新待办事项更快速、更简单，并减少将其归档到错误文件夹的几率。设置默认事件日历的功能早已支持。请参阅日历管理器上下文菜单中的“设为默认待办事项日历”</li>
           <li>Agenda view: optionally draw bolder/fatter horizontal grid lines every two hours. To enable this behaviour, check the "Draw bold horizontal grid lines for the even hours" option in the View-&gt;Agenda View tab</li>
           <li xml:lang="ar">عرض جدول الأعمال: يمكنك اختياريًا رسم خطوط شبكية أفقية أكثر سمكًا كل ساعتين. لتمكين هذه الميزة، حدد الخيار ”ارسم خطوطًا أفقية سميكة للساعات الزوجية“ في علامة التبويب ”عرض-&gt;عرض جدول الأعمال“</li>
           <li xml:lang="bg">Изглед „Дневен ред“: опция за изчертаване на по-дебели хоризонтални линии на мрежата на всеки две часа. За да активирате това поведение, поставете отметка на опцията „Изчертаване на дебели хоризонтални линии за четните часове“ в раздела „Изглед -&gt; Дневен ред“</li>
@@ -952,6 +971,7 @@
           <li xml:lang="tr">Ajanda görünümü: İsteğe bağlı olarak her iki saatte bir daha kalın yatay kılavuz çizgileri çizilir. Bu davranışı etkinleştirmek için Görünüm → Ajanda Görünümü sekmesindeki “Çift saatler için kalın yatay kılavuz çizgileri çiz” seçeneğini işaretleyin.</li>
           <li xml:lang="uk">Перегляд порядку денного: якщо потрібно, програма може малювати жирніші/товстіші горизонтальні лінії сітки через кожні дві години. Щоб увімкнути цю можливість, поставте позначку навпроти пункту «Малювати жирні горизонтальні лінії сітки для парних годин» на вкладці «Перегляд-&gt;Перегляд порядку денного».</li>
           <li xml:lang="uz">Kun tartibi körinişi: ixtiyoriy ravişda har ikki soatda qalinroq gorizontal tör çiziqlarini çiziş. Buni yoqiş uçun Köriniş-&gt;Kun tartibi körinişi varaqasidagi "Juft soatlar uçun qalin gorizontal tör çiziqlarini çiziş" parametrini belgilang</li>
+          <li xml:lang="zh-CN">日程视图：可选择每隔两小时绘制更粗/更宽的水平网格线。要启用此行为，请在“视图”-&gt;“日程视图”选项卡中勾选“为偶数小时绘制粗水平网格线”选项</li>
           <li>It is now possible to hide holidays that belong to specific categories, for example to hide religious holidays. See the Categories combobox in the Holidays section of the Time-&gt;Regional tab</li>
           <li xml:lang="ar">أصبح من الممكن الآن إخفاء العطلات التي تنتمي إلى فئات معينة، على سبيل المثال إخفاء العطلات الدينية. انظر مربع القائمة المنسدلة «الفئات» في قسم «العطلات» ضمن علامة التبويب «الوقت والتاريخ» -&gt; «الإعدادات الإقليمية»</li>
           <li xml:lang="bg">Вече е възможно да се скриват официални празници, които принадлежат към специфични категории (например религиозни празници). Вижте падащото меню „Категории“ в раздела „Празници“ на секцията „Време -&gt; Регионални“</li>
@@ -974,6 +994,7 @@
           <li xml:lang="tr">Artık belirli kategorilere ait resmi tatilleri (örneğin dini bayramları) gizlemek olanaklıdır. “Zaman → Bölgesel” sekmesinin Tatiller bölümündeki Kategoriler açılır kutusuna göz atın.</li>
           <li xml:lang="uk">У новій версії можна приховувати свята, які належать до певних категорій, наприклад, приховати релігійні свята. Див. спадний список «Категорії» у розділі «Свята» на вкладці «Час і дата» -&gt; «Регіональні».</li>
           <li xml:lang="uz">Endi muayyan toifalarga tegişli bayramlarni, masalan diniy bayramlarni yaşiriş mumkin. Vaqt-&gt;Mintaqaviy varaqasining Bayramlar bölimidagi Toifalar röyxatiga qarang</li>
+          <li xml:lang="zh-CN">现在可以隐藏属于特定类别的节假日，例如隐藏宗教节假日。请参阅“时间”-&gt;“区域”选项卡中“节假日”部分的“类别”组合框</li>
           <li>Month view: for the sake of consistency, holidays that land on a workday are no longer hidden</li>
           <li xml:lang="ar">عرض الشهر: حرصًا على الاتساق، لم تعد العطلات التي تصادف أيام عمل تُخفى</li>
           <li xml:lang="bg">Месечен изглед: за по-голяма последователност, празниците, които се падат в работен ден, вече не се скриват.</li>
@@ -996,6 +1017,7 @@
           <li xml:lang="tr">Ay görünümü: Tutarlılık sağlamak amacıyla, iş günlerine denk gelen resmi tatiller artık gizlenmez.</li>
           <li xml:lang="uk">Перегляд місяця: заради сумісності, свята, які припадають на робочий день, більше не буде приховано</li>
           <li xml:lang="uz">Oy körinişi: izçillik uçun iş kuniga töğri kelgan bayramlar endi yaşirilmaydi</li>
+          <li xml:lang="zh-CN">月视图：为保持一致性，落在工作日上的节假日不再被隐藏</li>
           <li>Month view: An option was added to allow hiding holidays. To enable this behavior, uncheck the "Display holidays in the month view" option in the Views-&gt;Month View tab</li>
           <li xml:lang="ar">عرض الشهر: إضافة خيار يسمح بإخفاء أيام العطلات. لتمكين هذه الميزة، ألغِ تحديد خيار ”اعرض أيام العطلات في عرض الشهر“ في لسان عرض -&gt; عرض الشهر</li>
           <li xml:lang="bg">Изглед „Месец“: Добавена е опция за скриване на официалните празници. За да активирате това поведение, премахнете отметката от опцията „Показване на празници в месечния изглед“ в раздела „Изгледи -&gt; Изглед „Месец“</li>
@@ -1018,6 +1040,7 @@
           <li xml:lang="tr">Ay görünümü: Resmi tatillerin gizlenmesine olanak tanıyan bir seçenek eklendi. Bu davranışı etkinleştirmek için Görünümler → Ay Görünümü sekmesindeki “Resmî tatilleri ay görünümünde göster” seçeneğinin işaretini kaldırın.</li>
           <li xml:lang="uk">Перегляд місяця: додано пункт, за допомогою якого можна приховувати свята. Щоб увімкнути цю можливість, зніміть прапорець з пункту «Показувати свята на панелі перегляду місяця» на вкладці «Перегляди-&gt;Перегляд місяця».</li>
           <li xml:lang="uz">Oy körinişi: Bayramlarni yaşiriş imkonini beruvçi parametr qöşildi. Buni yoqiş uçun Körinişlar-&gt;Oy körinişi varaqasidagi "Oy körinişida bayramlarni körsatiş" parametridan belgini olib taşlang</li>
+          <li xml:lang="zh-CN">月视图：添加了允许隐藏节假日的选项。要启用此行为，请在“视图”-&gt;“月视图”选项卡中取消勾选“在月视图中显示节假日”选项</li>
           <li>Month view: An option was added to allow using the custom holiday color as the date box background color if at least one holiday lands on that date. To enable this behavior, check the "Use the Holiday background color when a holiday lands on the date" option in the Views-&gt;Month View tab</li>
           <li xml:lang="ar">عرض الشهر: أُضيف خيار للسماح باستخدام لون العطلة المخصص كلون خلفية لصندوق التاريخ إذا صادفت عطلة واحدة على الأقل في ذلك التاريخ. لتفعيل هذا السلوك، حدد خيار "استخدام لون خلفية العطلة عندما تصادف عطلة التاريخ" في لسان "عروض-&gt;عرض الشهر".</li>
           <li xml:lang="bg">Изглед „Месец“: Добавена е опция за използване на персонализирания цвят за празник като фонов цвят за клетката на датата, ако на нея се пада поне един празник. За да активирате това поведение, поставете отметка на опцията „Use the Holiday background color when a holiday lands on the date“ в раздела „Изгледи -&gt; Изглед „Месец““</li>
@@ -1040,6 +1063,7 @@
           <li xml:lang="tr">Ay görünümü: O tarihe en az bir resmi tatil denk geliyorsa, özel tatil renginin tarih kutusu arka plan rengi olarak kullanılmasına izin veren bir seçenek eklendi. Bu davranışı etkinleştirmek için Görünümler → Ay Görünümü sekmesindeki “Bir tarihe resmî tatil denk geldiğinde Tatil arka plan rengini kullan” seçeneğini işaretleyin.</li>
           <li xml:lang="uk">Перегляд місяця: додано пункт, за допомогою якого можна використовувати колір нетипового свята як колір тла поля дати, якщо хоча б одне свято припадає на цю дату. Щоб увімкнути цю можливість, позначте пункт «Використовувати колір тла свята, якщо на дату припадає свято» на вкладці «Перегляди-&gt;Перегляд місяця».</li>
           <li xml:lang="uz">Oy körinişi: Agar uşbu sanaga kamida bitta bayram töğri kelsa, sana katagi fon rangi sifatida ixtiyoriy bayram rangidan foydalaniş imkonini beruvçi parametr qöşildi. Buni yoqiş uçun Körinişlar-&gt;Oy körinişi varaqasidagi "Sanaga bayram töğri kelganda Bayram fon rangidan foydalaniş" parametrini belgilang</li>
+          <li xml:lang="zh-CN">月视图：添加了允许在某个日期至少有一个节假日时，使用自定义节假日颜色作为日期框背景颜色的选项。要启用此行为，请在“视图”-&gt;“月视图”选项卡中勾选“当节假日落在该日期时使用节假日背景颜色”选项</li>
           <li>Month view: An option was added to show start-time and end-times. Previously only showing the start-time was supported. To enable this option, check the "Show the start-time and the end-time in month view items" option in the View-&gt;Month View tab</li>
           <li xml:lang="ar">عرض الشهر: أُضيف خيار لإظهار وقت البدء ووقت الانتهاء. سابقًا، كان يُدعم فقط إظهار وقت البدء. لتفعيل هذا الخيار، حدد خيار "إظهار وقت البدء ووقت الانتهاء في عناصر عرض الشهر" في علامة تبويب عرض-&gt;عرض الشهر.</li>
           <li xml:lang="bg">Изглед „Месец“: Добавена е опция за показване на началния и крайния час. Преди се поддържаше само показване на началния час. За да активирате тази опция, поставете отметка на „Показване на началния и крайния час в елементите на месечния изглед“ в раздела „Изглед -&gt; Изглед „Месец““</li>
@@ -1062,6 +1086,7 @@
           <li xml:lang="tr">Ay görünümü: Başlangıç ve bitiş zamanlarının gösterilmesini sağlayan bir seçenek eklendi. Önceden yalnızca başlangıç zamanının gösterilmesi destekleniyordu. Bu seçeneği etkinleştirmek için Görünüm → Ay Görünümü sekmesindeki “Ay görünümü ögelerinde başlangıç ve bitiş zamanını göster” seçeneğini işaretleyin.</li>
           <li xml:lang="uk">Перегляд місяця: додано можливість показу часу початку та завершення. Раніше було передбачено підтримку лише часу початку. Щоб увімкнути цю можливість, позначте пункт «Показувати час початку та завершення у записах перегляду місяця» на вкладці «Перегляд» -&gt; «Перегляд місяця».</li>
           <li xml:lang="uz">Oy körinişi: Boşlaniş vaqtini va tugaş vaqtini körsatiş parametri qöşildi. Avval faqat boşlaniş vaqtini körsatiş qöllab-quvvatlanardi. Uşbu parametrni yoqiş uçun Köriniş-&gt;Oy körinişi varaqasidagi "Oy körinişi elementlarida boşlaniş va tugaş vaqtini körsatiş" parametrini belgilang</li>
+          <li xml:lang="zh-CN">月视图：添加了显示开始时间和结束时间的选项。以前仅支持显示开始时间。要启用此选项，请在“视图”-&gt;“月视图”选项卡中勾选“在月视图条目中显示开始时间和结束时间”选项</li>
           <li>Agenda view: underline today's column header date</li>
           <li xml:lang="ar">عرض جدول الأعمال: تسطير تاريخ عنوان العمود الخاص بيوم اليوم</li>
           <li xml:lang="bg">Изглед на дневния ред: подчертаване на днешната дата в заглавието на колоната</li>
@@ -1084,6 +1109,7 @@
           <li xml:lang="tr">Ajanda görünümü: Bugünün sütun başlığındaki tarihinin altını çiz</li>
           <li xml:lang="uk">Панель порядку денного: реалізовано підкреслювання дати сьогоднішнього заголовка стовпчика</li>
           <li xml:lang="uz">Kun tartibi körinişi: bugungi ustun sarlavhasi sanasining tagiga çiziş</li>
+          <li xml:lang="zh-CN">日程视图：为今天的列标题日期添加下划线</li>
           <li>Agenda view: optionally show the incidence locations inside the agenda items. To enable this behavior, check the "Show incidence locations in agenda view items" option in the View-&gt;Agenda View tab</li>
           <li xml:lang="ar">عرض جدول الأعمال: اختياريًا، اعرض أماكن الحوادث داخل بنود جدول الأعمال. لتمكين هذا السلوك، حدد خيار ”عرض أماكن الأحداث في بنود عرض جدول الأعمال” في لسان عرض-&gt;عرض جدول الأعمال.</li>
           <li xml:lang="bg">Изглед „Дневен ред“: опция за показване на местоположенията на събитията вътре в елементите на дневния план. За да активирате това поведение, поставете отметка на „Показване на местоположенията на събитията в елементите на дневния план“ в раздела „Изглед -&gt; Дневен ред“</li>
@@ -1106,6 +1132,7 @@
           <li xml:lang="tr">Ajanda görünümü: İsteğe bağlı olarak ajanda ögelerinin içinde olay konumlarını gösterir. Bu davranışı etkinleştirmek için Görünüm → Ajanda Görünümü sekmesindeki “Ajanda görünümü ögelerinde olay konumlarını göster” seçeneğini işaretleyin.</li>
           <li xml:lang="uk">Панель порядку денного: якщо потрібно, програма може показувати місця проведення зустрічей у пунктах. Щоб увімкнути показ, позначте пункт «Показувати місця зустрічей для пунктів перегляду порядку денного» на вкладці «Перегляд -&gt; Перегляд порядку денного».</li>
           <li xml:lang="uz">Kun tartibi körinişi: ixtiyoriy ravişda kun tartibi elementlari içida hodisa joylaşuvlarini körsatiş. Buni yoqiş uçun Köriniş-&gt;Kun tartibi körinişi varaqasidagi "Kun tartibi körinişi elementlarida hodisa joylaşuvlarini körsatiş" parametrini belgilang</li>
+          <li xml:lang="zh-CN">日程视图：可选择在日程条目内显示事件地点。要启用此行为，请在“视图”-&gt;“日程视图”选项卡中勾选“在日程视图条目中显示事件地点”选项</li>
           <li>Options for setting default access classifications (Public, Confidential or Private) when creating new Events, To-dos and Journals have been added.  Select your preferences in the "General-&gt;Personal Default Access Classification" comboboxes.</li>
           <li xml:lang="ar">أضيفت خيارات لضبط تصنيفات الوصول المبدئية (عام، سري، أو خاص) عند إنشاء فعاليات، ومهام، وسجلات جديدة. حدد تفضيلاتك في مربعات التحرير والسرد "عام-&gt; تصنيف الوصول المبدئي الشخصي".</li>
           <li xml:lang="bg">Добавени са опции за задаване на класификация на достъпа по подразбиране (публичен, поверителен или личен) при създаване на нови събития, задачи и дневници. Изберете вашите предпочитания в падащите менюта „Общи -&gt; Класификация на личния достъп по подразбиране“.</li>
@@ -1128,6 +1155,7 @@
           <li xml:lang="tr">Yeni Etkinlikler, Yapılacaklar ve Günlükler oluştururken varsayılan erişim sınıflandırmalarını (Genel, Gizli veya Özel) ayarlama seçenekleri eklendi. Tercihlerinizi “Genel → Kişisel Varsayılan Erişim Sınıflandırması” açılır kutularından seçin.</li>
           <li xml:lang="uk">Додано варіанти встановлення типової класифікації доступу (Відкритий, Конфіденційний або Приватний) під час створення записів подій, завдань та журналів. Виберіть свій варіант у спадному списку «Загальне-&gt;Типова особиста класифікація доступу».</li>
           <li xml:lang="uz">Yangi tadbirlar, vazifalar va jurnallar yaratişda standart kiriş tasniflarini (Oçiq, Maxfiy yoki Şaxsiy) belgilaş parametrlari qöşildi. Afzalliklaringizni "Umumiy-&gt;Şaxsiy standart kiriş tasnifi" röyxatlaridan tanlang.</li>
+          <li xml:lang="zh-CN">添加了在创建新事件、待办事项和日记时设置默认访问分类（公开、机密或私人）的选项。请在“常规”-&gt;“个人默认访问分类”组合框中选择您的偏好。</li>
           <li>Todo view: the mini todolist is no longer shown in the sidebar; the mini todolist can still be shown in all the other views if the Settings-&gt;Sidebar-&gt;Show Todo List option is enabled</li>
           <li xml:lang="ar">عرض قائمة المهام: لم تعد قائمة المهام المصغرة معروضة في الشريط الجانبي؛ ولكن يمكن عرضها في جميع العروض الأخرى إذا فُعل خيار "الإعدادات -&lt; الشريط الجانبي &lt; عرض قائمة المهام".</li>
           <li xml:lang="bg">Изглед Задачи: мини списъкът със задачи вече не се показва в страничната лента; мини списъкът със задачи все още може да се показва във всички други изгледи, ако е активирана опцията Настройки -&gt; Странична лента -&gt; Показване на списък със задачи</li>
@@ -1150,6 +1178,7 @@
           <li xml:lang="tr">Yapılacaklar görünümü: Liste artık kenar çubuğunda gösterilmiyor; mini yapılacaklar listesi, “Ayarlar → Kenar Çubuğu → Yapılacaklar Listesini Göster” seçeneği etkinse tüm başka diğer görünümlerde gösterilebilir.</li>
           <li xml:lang="uk">Перегляд завдань: у новій версії більше немає мінісписку завдань на бічній панелі; мінісписок завдань можна переглянути в усіх інших режимах перегляду, якщо позначено пункт «Параметри-&gt;Бічна панель-&gt;Показувати список завдань»</li>
           <li xml:lang="uz">Vazifalar körinişi: mini vazifalar röyxati endi yon panelda körsatilmaydi; agar Sozlamalar-&gt;Yon panel-&gt;Vazifalar röyxatini körsatiş parametri yoqilgan bölsa, mini vazifalar röyxati hali ham barça boşqa körinişlarda körsatilişi mumkin</li>
+          <li xml:lang="zh-CN">待办事项视图：迷你待办事项列表不再显示在侧边栏中；如果启用了“设置”-&gt;“侧边栏”-&gt;“显示待办事项列表”选项，迷你待办事项列表仍然可以在所有其他视图中显示</li>
           <li>Templates: tags (categories) can be added to incidence templates</li>
           <li xml:lang="ar">القوالب: يمكن إضافة وسوم (فئات) إلى قوالب الوقائع</li>
           <li xml:lang="bg">Шаблони: към шаблоните за събития могат да бъдат добавени етикети (категории)</li>
@@ -1172,6 +1201,7 @@
           <li xml:lang="tr">Şablonlar: Künyeler (kategoriler) artık olay şablonlarına eklenebiliyor.</li>
           <li xml:lang="uk">Шаблони: реалізовано можливість додавання міток (категорій) до шаблонів зустрічей</li>
           <li xml:lang="uz">Andozalar: hodisa andozalariga teglar (toifalar) qöşiş mumkin</li>
+          <li xml:lang="zh-CN">模板：可以向事件模板添加标签（类别）</li>
         </ul>
       </description>
     </release>
@@ -1203,6 +1233,7 @@
         <p xml:lang="ug">ئىقتىدار</p>
         <p xml:lang="uk">Можливості</p>
         <p xml:lang="uz">Xususiyatlari</p>
+        <p xml:lang="zh-CN">程序功能</p>
         <ul>
           <li>Reminders are enabled by default for all new events and to-dos. To disable this behavior, uncheck the Enable reminders options in the settings Time-&gt;Default Values tab</li>
           <li xml:lang="ar">التذكيرات مفعّلة بشكل مبدئي لجميع الأحداث والمهام الجديدة. لتعطيل هذه الميزة، أزل علامة الاختيار من خيار ”مكّن التذكيرات“ في علامة التبويب ”الوقت والتاريخ-&gt;القيم المبدئية“ في الإعدادات.</li>
@@ -1226,6 +1257,7 @@
           <li xml:lang="tr">Anımsatıcılar tüm yeni etkinlikler ve yapılacaklar için varsayılan olarak etkindir. Bu davranışı devre dışı bırakmak için Zaman → Varsayılan Değerler ayarlar sekmesindeki Anımsatıcıları etkinleştir seçeneğinin işaretini kaldırın.</li>
           <li xml:lang="uk">Типово нагадування увімкнено для усіх нових записів подій та завдань. Щоб вимкнути таку поведінку, зніміть позначки з пунктів нагадувань на вкладці параметрів «Час і дата-&gt;Типові значення»</li>
           <li xml:lang="uz">Barça yangi tadbirlar va vazifalar uçun standart böyiça eslatmalar yoqilgan. Buni öçiriş uçun sozlamalarning Vaqt-&gt;Standart qiymatlar varaqasida Eslatmalarni yoqiş parametridan belgini olib taşlang</li>
+          <li xml:lang="zh-CN">默认情况下，所有新事件和待办事项都会启用提醒。要禁用此行为，请在设置的“时间”-&gt;“默认值”选项卡中取消勾选“启用提醒”选项</li>
           <li>Month view: no longer display the month year header to save vertical space and remove redundancy</li>
           <li xml:lang="ar">عرض الشهر: لم يعد يُعرض عنوان الشهر والسنة لتوفير المساحة العمودية وإزالة التكرار</li>
           <li xml:lang="bg">Месечен изглед: да не се показва заглавката на месеца и годината, за да се спести вертикално пространство и да се премахне излишното</li>
@@ -1248,6 +1280,7 @@
           <li xml:lang="tr">Ay görünümü: Dikey alandan tasarruf etmek ve gereksiz tekrarları önlemek için artık ay–yıl başlığı gösterilmiyor.</li>
           <li xml:lang="uk">Перегляд місяця: усунено показ заголовка місяць-рік для заощадження вертикального простору і вилучення зайвих відомостей</li>
           <li xml:lang="uz">Oy körinişi: vertikal joyni tejaş va ortiqçalikni olib taşlaş uçun endi oy-yil sarlavhasi körsatilmaydi</li>
+          <li xml:lang="zh-CN">月视图：不再显示月份年份标题，以节省垂直空间并消除冗余</li>
           <li>Month view: use a slightly different color for drawing the day headers for days outside of the currently selected month</li>
           <li xml:lang="ar">عرض الشهر: استخدم لونًا مختلفًا قليلًا لرسم عناوين الأيام خارج الشهر المحدد حاليًا</li>
           <li xml:lang="bg">Месечен изглед: използване на малко по-различен цвят за изобразяване на заглавките на дните извън текущо избрания месец</li>
@@ -1270,6 +1303,7 @@
           <li xml:lang="tr">Ay görünümü: Seçili ayın dışındaki günlerin başlıklarını çizmek için hafifçe farklı bir renk kullanılır.</li>
           <li xml:lang="uk">Перегляд місяця: використано дещо інший колір для малювання заголовків днів поза межами поточного вибраного місяця</li>
           <li xml:lang="uz">Oy körinişi: hozirda tanlangan oydan taşqaridagi kunlar uçun kun sarlavhalarini çizişda biroz boşqaça rangdan foydalaniş</li>
+          <li xml:lang="zh-CN">月视图：为当前选定月份之外的日期绘制日期标题时，使用略有不同的颜色</li>
           <li>Month view: the navigation controls on the lower right side are removed in favor of the improved application navigator bar</li>
           <li xml:lang="ar">عرض الشهر: إزالة عناصر التحكم في التنقل الموجودة في الجانب الأيمن السفلي واستبدالها بشريط تنقل محسّن للتطبيق</li>
           <li xml:lang="bg">Изглед за месеца: контролите за навигация в долния десен ъгъл са премахнати в полза на подобрената лента за навигация в приложението.</li>
@@ -1292,6 +1326,7 @@
           <li xml:lang="tr">Ay görünümü: Sağ alt taraftaki gezinti denetimleri, geliştirilmiş uygulama gezinti çubuğu lehine kaldırıldı.</li>
           <li xml:lang="uk">Панель місяця: засоби керування навігацією у нижній правій частині панелі вилучено — вони вже є на удосконаленій панелі навігації програми</li>
           <li xml:lang="uz">Oy körinişi: pastki öng tomondagi navigatsiya boşqaruvlari yaxşilangan ilova navigator paneli foydasiga olib taşlandi</li>
+          <li xml:lang="zh-CN">月视图：移除了右下角的导航控件，转而使用改进后的应用程序导航栏</li>
           <li>Month view: the background color for today's date cell can be changed. To configure the color,  set the "Month view today background color" in the Colors and Fonts settings</li>
           <li xml:lang="ar">عرض الشهر: يمكن تغيير لون خلفية خلية تاريخ اليوم. لتكوين اللون،  اضبط ”لون خلفية عرض الشهر اليوم“ في إعدادات الألوان والخطوط.</li>
           <li xml:lang="bg">Месечен изглед: цветът на фона за клетката с днешна дата може да се промени. За да конфигурирате цвета, задайте „Цвят на фона за днешния месечен изглед“ в настройките „Цветове и шрифтове“</li>
@@ -1314,6 +1349,7 @@
           <li xml:lang="tr">Ay görünümü: Bugünün tarih hücre arka plan rengi değiştirilebilir. Rengi yapılandırmak için Renkler ve Yazı Tipleri ayarlarından “Ay görünümü bugün arka plan rengi” seçeneğini ayarlayın.</li>
           <li xml:lang="uk">Панель перегляду місяця: можна змінювати колір тла у комірці поточного дня. Щоб налаштувати колір, встановіть значення для пункту «Колір тла поточного дня на панелі перегляду місяця» у параметра кольорів і шрифтів програми.</li>
           <li xml:lang="uz">Oy körinişi: bugungi sana katagining fon rangini özgartiriş mumkin. Rangni sozlaş uçun Ranglar va şriftlar sozlamalarida "Oy körinişi bugungi kun fon rangi" ni belgilang</li>
+          <li xml:lang="zh-CN">月视图：可以更改今天日期单元格的背景颜色。要配置该颜色，请在“颜色和字体”设置中设置“月视图今天背景颜色”</li>
           <li>Navigator bar: improved by adding week scrolling and showing/hiding the sidebar on a per-view basis</li>
           <li xml:lang="ar">شريط التنقل: تحسين بإضافة التمرير الأسبوعي وإظهار/إخفاء الشريط الجانبي على أساس كل عرض على حدة</li>
           <li xml:lang="bg">Навигационна лента: подобрена чрез добавяне на превъртане по седмици и показване/скриване на страничната лента за всеки изглед</li>
@@ -1336,6 +1372,7 @@
           <li xml:lang="tr">Dolaşım çubuğu: Hafta kaydırma özelliği eklenerek ve yan çubuğun görünüm bazında gösterilmesi/gizlenmesi sağlanarak iyileştirildi.</li>
           <li xml:lang="uk">Панель навігації: удосконалення шляхом додавання панелі гортання тижнів та показу або приховування бічної панелі на основі вибраного режиму перегляду</li>
           <li xml:lang="uz">Navigator paneli: hafta böylab aylantirişni qöşiş va har bir köriniş böyiça yon panelni körsatiş/yaşiriş orqali yaxşilandi</li>
+          <li xml:lang="zh-CN">导航栏：通过添加按周滚动以及基于每个视图显示/隐藏侧边栏的功能进行了改进</li>
           <li>Navigator bar: added a button to scroll the view to the current date</li>
           <li xml:lang="ar">شريط التنقل: إضافة زر للتمرير إلى التاريخ الحالي</li>
           <li xml:lang="bg">Навигационна лента: добавен е бутон за превъртане на изгледа до текущата дата</li>
@@ -1358,6 +1395,7 @@
           <li xml:lang="tr">Dolaşım çubuğu: Görünümü geçerli tarihe kaydırmak için bir düğme eklendi.</li>
           <li xml:lang="uk">Панель навігації: додано кнопку для гортання перегляду до поточної дати</li>
           <li xml:lang="uz">Navigator paneli: körinişni joriy sanaga aylantiriş tugmasi qöşildi</li>
+          <li xml:lang="zh-CN">导航栏：添加了一个用于将视图滚动到当前日期的按钮</li>
           <li>Agenda view: events with short durations are displayed with their starting time in addition to their summary</li>
           <li xml:lang="ar">عرض جدول الأعمال: تُعرض الأحداث قصيرة المدة مع وقت بدايتها بالإضافة إلى ملخصها</li>
           <li xml:lang="bg">Изглед на дневен ред: събитията с кратка продължителност се показват с началния им час, както и с обобщението им</li>
@@ -1380,6 +1418,7 @@
           <li xml:lang="tr">Ajanda görünümü: Kısa süreli etkinlikler, özetlerinin yanı sıra başlangıç saatleriyle birlikte gösterilir.</li>
           <li xml:lang="uk">Панель порядку денного: записи подій короткої тривалості буде показано із їхнім часом початку на додачу до резюме</li>
           <li xml:lang="uz">Kun tartibi körinişi: qisqa davomiylikdagi tadbirlar qisqaça mazmunidan taşqari boşlaniş vaqti bilan ham körsatiladi</li>
+          <li xml:lang="zh-CN">日程视图：持续时间较短的事件除了显示摘要外，还会显示其开始时间</li>
           <li>Agenda view: optionally show the incidence descriptions inside the agenda items. To enable this behavior, check the "Show incidence descriptions in agenda view items" option in the View-&gt;Agenda View tab</li>
           <li xml:lang="ar">عرض جدول الأعمال: اختياريًا، اعرض أوصاف الحوادث داخل بنود جدول الأعمال. لتمكين هذا السلوك، حدد خيار ”عرض أوصاف الأحداث في بنود عرض جدول الأعمال” في لسان عرض-&gt;عرض جدول الأعمال.</li>
           <li xml:lang="bg">Изглед „Дневен ред“: опция за показване на описанията на събитията вътре в елементите на дневния план. За да активирате това поведение, поставете отметка на „Показване на описанията на събитията в елементите на дневния ред“ в раздела „Изглед -&gt; Дневен ред“</li>
@@ -1402,6 +1441,7 @@
           <li xml:lang="tr">Ajanda görünümü: İsteğe bağlı olarak ajanda ögelerinin içinde olay açıklamalarını gösterir. Bu davranışı etkinleştirmek için Görünüm → Ajanda Görünümü sekmesindeki “Ajanda görünümü ögelerinde olay açıklamalarını göster” seçeneğini işaretleyin.</li>
           <li xml:lang="uk">Панель порядку денного: якщо потрібно, програма може показувати описи зустрічей у пунктах. Щоб увімкнути показ, позначте пункт «Показувати описи зустрічей для пунктів перегляду порядку денного» на вкладці «Перегляд -&gt; Перегляд порядку денного».</li>
           <li xml:lang="uz">Kun tartibi körinişi: ixtiyoriy ravişda kun tartibi elementlari içida hodisa tavsiflarini körsatiş. Buni yoqiş uçun Köriniş-&gt;Kun tartibi körinişi varaqasidagi "Kun tartibi körinişi elementlarida hodisa tavsiflarini körsatiş" parametrini belgilang</li>
+          <li xml:lang="zh-CN">日程视图：可选择在日程条目内显示事件描述。要启用此行为，请在“视图”-&gt;“日程视图”选项卡中勾选“在日程视图条目中显示事件描述”选项</li>
           <li>Search: the search settings are saved/restored</li>
           <li xml:lang="ar">البحث: حفظ/استعادة إعدادات البحث</li>
           <li xml:lang="bg">Търсене: настройките за търсене са запазени/възстановени</li>
@@ -1424,6 +1464,7 @@
           <li xml:lang="tr">Arama: Arama ayarları kaydedilir ve geri yüklenir.</li>
           <li xml:lang="uk">Пошук: реалізовано зберігання і відновлення параметрів пошуку</li>
           <li xml:lang="uz">Qidiriş: qidiriş sozlamalari saqlanadi/tiklanadi</li>
+          <li xml:lang="zh-CN">搜索：搜索设置会被保存/恢复</li>
         </ul>
       </description>
     </release>
@@ -1454,6 +1495,7 @@
         <p xml:lang="tr">Hata düzeltmeleri</p>
         <p xml:lang="uk">Виправлення вад</p>
         <p xml:lang="uz">Xatoliklar tuzatişi</p>
+        <p xml:lang="zh-CN">错误修复</p>
         <ul>
           <li>Incidence editor: the tags are sorted alphabetically in the tags editor</li>
           <li xml:lang="ar">محرر الحدوث: الوسوم مرتبة أبجديًا في محرر الوسوم</li>
@@ -1477,6 +1519,7 @@
           <li xml:lang="tr">Olay düzenleyici: Etiketler, etiket düzenleyicide abecesel olarak sıralanır.</li>
           <li xml:lang="uk">Редактор зустрічей: мітки у редакторі міток упорядковано з абеткою</li>
           <li xml:lang="uz">Hodisa tahrirlovçisi: teglar tahrirlovçida alifbo tartibida saralanadi</li>
+          <li xml:lang="zh-CN">事件编辑器：标签在标签编辑器中按字母顺序排序</li>
         </ul>
         <p>Features</p>
         <p xml:lang="ar">الميزات</p>
@@ -1501,6 +1544,7 @@
         <p xml:lang="ug">ئىقتىدار</p>
         <p xml:lang="uk">Можливості</p>
         <p xml:lang="uz">Xususiyatlari</p>
+        <p xml:lang="zh-CN">程序功能</p>
         <ul>
           <li>Agenda view: added timelabels context menu to show/hide time labels for the system timezone on the right (or left) side as well</li>
           <li xml:lang="ar">عرض جدول الأعمال: إضافة قائمة سياق لإظهار/إخفاء التسميات الزمنية لمنطقة التوقيت للنظام على الجانب الأيمن (أو الأيسر) أيضًا.</li>
@@ -1524,6 +1568,7 @@
           <li xml:lang="tr">Ajanda görünümü: Sistem saat dilimi için zaman etiketlerini sağ (veya sol) tarafta da göstermek/gizlemek için zaman etiketleri sağ tık menüsü eklendi.</li>
           <li xml:lang="uk">Панель перегляду порядку денного: додано пункт контекстного часу для показу або приховування часових міток для загальносистемного часового поясу праворуч (або ліворуч)</li>
           <li xml:lang="uz">Kun tartibi körinişi: tizim vaqt mintaqasi uçun vaqt yorliqlarini öng (yoki çap) tomonda ham körsatiş/yaşiriş uçun vaqt yorliqlari kontekst menyusi qöşildi</li>
+          <li xml:lang="zh-CN">日程视图：添加了时间标签上下文菜单，用于显示/隐藏右侧（或左侧）系统时区的时间标签</li>
           <li>Incidence editor: detect and warn about creating incidences in the past</li>
           <li xml:lang="ar">محرر الحدوث: يكتشف إنشاء أحداث في الماضي وينبه عليها</li>
           <li xml:lang="bg">Редактор на събития: открива и предупреждава за създаването на събития в миналото</li>
@@ -1546,6 +1591,7 @@
           <li xml:lang="tr">Olay düzenleyicisi: Geçmişte olay oluşturma durumunu algılar ve buna karşı uyarır.</li>
           <li xml:lang="uk">Редактор зустрічей: виявлення створення зустрічей у минулому та попередження про це</li>
           <li xml:lang="uz">Hodisa tahrirlovçisi: ötmişda hodisalar yaratişni aniqlaş va bu haqda ogohlantiriş</li>
+          <li xml:lang="zh-CN">事件编辑器：检测并警告过去时间的创建事件操作</li>
           <li>Incidence editor: add emoji support</li>
           <li xml:lang="ar">محرر الأحداث: إضافة دعم الرموز التعبيرية</li>
           <li xml:lang="bg">Редактор на събития: добавена поддръжка за емотикони</li>
@@ -1568,6 +1614,7 @@
           <li xml:lang="tr">Olay düzenleyicisi: Emoji desteği eklendi.</li>
           <li xml:lang="uk">Редактор зустрічей: додано підтримку емоційок</li>
           <li xml:lang="uz">Hodisa tahrirlovçisi: emoji qöllab-quvvatlaşi qöşildi</li>
+          <li xml:lang="zh-CN">事件编辑器：添加表情符号支持</li>
         </ul>
       </description>
     </release>
@@ -1599,6 +1646,7 @@
         <p xml:lang="ug">ئادەتتىكى</p>
         <p xml:lang="uk">Загальне</p>
         <p xml:lang="uz">Umumiy</p>
+        <p xml:lang="zh-CN">常规</p>
         <ul>
           <li>Semantics are changed from a "working schedule" concept to a "week schedule" concept to accommodate non-working users</li>
           <li xml:lang="ar">تغيير الدلالات من مفهوم ”جدول العمل“ إلى مفهوم ”جدول الأسبوع“ لاستيعاب المستخدمين غير العاملين</li>
@@ -1622,6 +1670,7 @@
           <li xml:lang="tr">Çalışmayan kullanıcıları da kapsamak adına anlamsal yapı “çalışma programı” kavramından “hafta programı” kavramına dönüştürüldü.</li>
           <li xml:lang="uk">Змінено семантику з концепції «робочого розкладу» на «розклад тижня» для задоволення потреб користувачів поза робочим часом</li>
           <li xml:lang="uz">Işlamaydigan foydalanuvçilarga moslaşiş uçun semantika "iş jadvali" tuşunçasidan "haftalik jadval" tuşunçasiga özgartirildi</li>
+          <li xml:lang="zh-CN">为了适应非工作用户，语义从“工作时间表”概念更改为“周时间表”概念</li>
           <li>Initial "New Event" start times are consistent across all the views</li>
           <li xml:lang="ar">أوقات بدء ”الحدث الجديد“ الأولية متسقة في جميع طرق العرض</li>
           <li xml:lang="bg">Първоначалното начално време при „Ново събитие“ вече е еднакво във всички изгледи</li>
@@ -1644,6 +1693,7 @@
           <li xml:lang="tr">İlk “Yeni Etkinlik” başlangıç zamanları tüm görünümlerde tutarlıdır.</li>
           <li xml:lang="uk">Початкові часи початку «Нової події» у новій версії є узгодженими за усіма панелями перегляду</li>
           <li xml:lang="uz">Dastlabki "Yangi tadbir" boşlaniş vaqtlari barça körinişlarda bir xil</li>
+          <li xml:lang="zh-CN">所有视图中初始的“新建事件”开始时间保持一致</li>
           <li>Improved default event calendar handling</li>
           <li xml:lang="ar">تحسين معالجة أحداث التقويم المبدئية</li>
           <li xml:lang="bg">Подобрена обработка на календара за събития по подразбиране</li>
@@ -1666,6 +1716,7 @@
           <li xml:lang="tr">İyileştirilmiş varsayılan takvim işleme</li>
           <li xml:lang="uk">Удосконалено обробку типового календаря подій</li>
           <li xml:lang="uz">Standart tadbir taqvimini qayta işlaş yaxşilandi</li>
+          <li xml:lang="zh-CN">改进了默认事件日历的处理方式</li>
         </ul>
         <p>Bug Fixes</p>
         <p xml:lang="ar">إصلاحات الأخطاء</p>
@@ -1689,6 +1740,7 @@
         <p xml:lang="tr">Hata düzeltmeleri</p>
         <p xml:lang="uk">Виправлення вад</p>
         <p xml:lang="uz">Xatoliklar tuzatişi</p>
+        <p xml:lang="zh-CN">错误修复</p>
         <ul>
           <li>Incidences with a long excluded dates list no longer create huge tooltips</li>
           <li xml:lang="ar">لم تعد الأحداث التي تحتوي على قائمة تواريخ مستثناة طويلة تنشئ تلميحات ضخمة</li>
@@ -1712,6 +1764,7 @@
           <li xml:lang="tr">Uzun bir dışlanan tarihler listesi içeren olaylar artık devasa araç ipuçları oluşturmuyor.</li>
           <li xml:lang="uk">Програма більше не створюватиме величезних панелей підказок для зустрічей із довгими списками виключених дат</li>
           <li xml:lang="uz">Uzun istisno qilingan sanalar röyxatiga ega hodisalar endi juda katta maslahat oynalarini yaratmaydi</li>
+          <li xml:lang="zh-CN">具有较长排除日期列表的事件不再生成过大的工具提示</li>
           <li>Fixed the organizer email address for incidences with attendees</li>
           <li xml:lang="ar">إصلاح عنوان البريد الإلكتروني الخاص بالمنظم للحالات التي حدثت مع الحضور</li>
           <li xml:lang="bg">Поправен е имейл адресът на организатора за събитие с участници</li>
@@ -1734,6 +1787,7 @@
           <li xml:lang="tr">Katılımcısı olan olaylar için düzenleyici e-posta adresi düzeltildi.</li>
           <li xml:lang="uk">Виправлено адресу електронної пошти організатора для зустрічі із учасниками</li>
           <li xml:lang="uz">Iştirakçilari bor hodisalar uçun taşkilotçining e-poçta manzili tuzatildi</li>
+          <li xml:lang="zh-CN">修复了包含参与者的事件的组织者电子邮件地址</li>
           <li>Agenda view: events without a duration are displayed as 30 long (rather than 15 minutes long)</li>
           <li xml:lang="ar">منظور جدول الأعمال: تُعرض الأحداث التي لا تحتوي على مدة زمنية على أنها مدتها 30 دقيقة (بدلًا من 15 دقيقة).</li>
           <li xml:lang="bg">Изглед Дневен ред: събитията без продължителност се показват като събития с продължителност от 30 минути (вместо от 15 минути).</li>
@@ -1756,6 +1810,7 @@
           <li xml:lang="tr">Ajanda görünümü: Süresi olmayan etkinlikler (15 dakika yerine) 30 dakika uzunluğunda gösterilir.</li>
           <li xml:lang="uk">Панель порядку денного: записи подій без тривалості буде показано із тривалістю 30 (а не 15 хвилин)</li>
           <li xml:lang="uz">Kun tartibi körinişi: davomiyligi körsatilmagan tadbirlar 30 daqiqa uzunlikda körsatiladi (15 daqiqa örniga)</li>
+          <li xml:lang="zh-CN">日程视图：未指定持续时间的事件显示为 30 分钟长（而不是 15 分钟长）</li>
         </ul>
         <p>Features</p>
         <p xml:lang="ar">الميزات</p>
@@ -1780,6 +1835,7 @@
         <p xml:lang="ug">ئىقتىدار</p>
         <p xml:lang="uk">Можливості</p>
         <p xml:lang="uz">Xususiyatlari</p>
+        <p xml:lang="zh-CN">程序功能</p>
         <ul>
           <li>Add What's New menu</li>
           <li xml:lang="ar">أضِف قائمة ما الجديد</li>
@@ -1803,6 +1859,7 @@
           <li xml:lang="tr">“Neler Yeni” menüsü eklendi.</li>
           <li xml:lang="uk">Додано меню «Що нового?»</li>
           <li xml:lang="uz">Nimalar yangi menyusi qöşildi</li>
+          <li xml:lang="zh-CN">添加“新变化”菜单</li>
           <li>The current view is remembered</li>
           <li xml:lang="ar">حُفظ المنظور الحالي</li>
           <li xml:lang="bg">Текущият изглед е запомнен</li>
@@ -1825,6 +1882,7 @@
           <li xml:lang="tr">Geçerli görünüm anımsanır.</li>
           <li xml:lang="uk">Нова версія програми запам'ятовує параметри поточного перегляду</li>
           <li xml:lang="uz">Joriy köriniş eslab qolinadi</li>
+          <li xml:lang="zh-CN">记住当前视图</li>
           <li>Add a Date Picker dialog available on the Go menu</li>
           <li xml:lang="ar">أضف مربع حوار منتقي التاريخ المتاح في قائمة انتقل</li>
           <li xml:lang="bg">Добавяне на диалогов прозорец за избор на дата, достъпен от менюто „Навигация“.</li>
@@ -1847,6 +1905,7 @@
           <li xml:lang="tr">Git menüsünde kullanılabilir bir Tarih Seçicisi iletişim kutusu eklendi.</li>
           <li xml:lang="uk">Додано вікно вибору дати, доступ до якого можна отримати з меню «Перехід»</li>
           <li xml:lang="uz">Ötiş menyusida mavjud bölgan Sana tanlagiç muloqot oynasi qöşildi</li>
+          <li xml:lang="zh-CN">在“前往”菜单中添加一个可用的日期选择器对话框</li>
           <li>Agenda view: consolidated the "Day", "Next X Days", "Work Schedule", "Week" time ranges into the Agenda tool button</li>
           <li xml:lang="ar">عرض جدول الأعمال: دمج النطاقات الزمنية ”اليوم“ و”الأيام X التالية“ و”جدول العمل“ و”الأسبوع“ في زر أداة جدول الأعمال</li>
           <li xml:lang="bg">Изглед „Дневен план“: Обединяване на времевите диапазони „Ден“, „Следващите X дни“, „Работен график“ и „Седмица“ в един бутон „Дневен ред“</li>
@@ -1869,6 +1928,7 @@
           <li xml:lang="tr">Ajanda görünümü: “Gün”, “Gelecek X Gün”, “Çalışma Programı”, “Hafta” zaman aralıkları Ajanda araç düğmesinde birleştirildi.</li>
           <li xml:lang="uk">Панель порядку денного: діапазони часу «День», «Наступні X днів», «Робочий розклад», «Тиждень» зібрано у кнопці інструмента порядку денного</li>
           <li xml:lang="uz">Kun tartibi körinişi: "Kun", "Keyingi X kun", "Iş jadvali", "Hafta" vaqt oraliqlari Kun tartibi asbob tugmasiga birlaştirildi</li>
+          <li xml:lang="zh-CN">日程视图：将“日”、“未来 X 天”、“工作时间表”、“周”等时间范围整合到日程工具按钮中</li>
           <li>Agenda view: added timelabels context menu option to toggle a 24-hour (military style) clock</li>
           <li xml:lang="ar">عرض جدول الأعمال: إضافة خيار قائمة سياق علامات الوقت لتبديل ساعة 24 ساعة (النمط العسكري)</li>
           <li xml:lang="bg">Изглед на дневен ред: добавена опция в контекстното меню за времеви етикети за превключване на 24-часов часовник (военен стил)</li>
@@ -1891,6 +1951,7 @@
           <li xml:lang="tr">Ajanda görünümü: 24 saatlik saat biçimine geçiş yapmak için zaman etiketleri sağ tık menüsü seçeneği eklendi.</li>
           <li xml:lang="uk">Панель перегляду порядку денного: додано пункт контекстного часу часових міток для вмикання і вимикання 24-годинного режиму (військовий стан)</li>
           <li xml:lang="uz">Kun tartibi körinişi: 24 soatlik soatni yoqib-öçiriş uçun vaqt yorliqlari kontekst menyusi parametri qöşildi</li>
+          <li xml:lang="zh-CN">日程视图：添加了时间标签上下文菜单选项，用于切换 24 小时（军事风格）制时钟</li>
           <li>Agenda view: added context menu to create new Event or To-do</li>
           <li xml:lang="ar">عرض جدول الأعمال: إضافة قائمة سياق لإنشاء حدث أو مهمة جديدة</li>
           <li xml:lang="bg">Изглед на дневен ред: добавено контекстно меню за създаване на ново събитие или задача</li>
@@ -1913,6 +1974,7 @@
           <li xml:lang="tr">Ajanda görünümü: Yeni Etkinlik veya Yapılacak oluşturmak için sağ tık menüsü eklendi.</li>
           <li xml:lang="uk">Панель порядку денного: додано контекстне меню для створення запису події або завдання</li>
           <li xml:lang="uz">Kun tartibi körinişi: yangi Tadbir yoki Vazifa yaratiş uçun kontekst menyu qöşildi</li>
+          <li xml:lang="zh-CN">日程视图：添加了用于创建新事件或待办事项的上下文菜单</li>
           <li>To-do view: added context menu options for toggling completion and reminders</li>
           <li xml:lang="ar">طريقة عرض المهام: إضافة خيارات قائمة السياق لتبديل الإكمال والتذكيرات</li>
           <li xml:lang="bg">Изглед на задачи: добавени са опции в контекстното меню за превключване между задачи за завършване и напомняния</li>
@@ -1935,6 +1997,7 @@
           <li xml:lang="tr">Yapılacaklar görünümü: Tamamlanma durumunu ve anımsatıcıları değiştirmek için sağ tık menüsü seçenekleri eklendi.</li>
           <li xml:lang="uk">Панель перегляду завдань: додано пункти контекстного меню для перемикання стану завершеності та нагадувань</li>
           <li xml:lang="uz">Vazifalar körinişi: bajariliş va eslatmalarni yoqib-öçiriş uçun kontekst menyu parametrlari qöşildi</li>
+          <li xml:lang="zh-CN">待办事项视图：添加了用于切换完成状态和提醒的上下文菜单选项</li>
           <li>To-do view: save/restore fullview setting</li>
           <li xml:lang="ar">عرض المهام: حفظ/استعادة إعدادات العرض الكامل</li>
           <li xml:lang="bg">Изглед на задачи: запазване/възстановяване на настройката за пълен изглед</li>
@@ -1957,6 +2020,7 @@
           <li xml:lang="tr">Yapılacaklar görünümü: Tam görünüm ayarını kaydet/geri yükle</li>
           <li xml:lang="uk">Панель перегляду завдань: збереження і відновлення параметра повного перегляду</li>
           <li xml:lang="uz">Vazifalar körinişi: töliq köriniş sozlamasini saqlaş/tiklaş</li>
+          <li xml:lang="zh-CN">待办事项视图：保存/恢复全视图设置</li>
           <li>To-do view: save/restore flatview setting</li>
           <li xml:lang="ar">عرض المهام: حفظ/استعادة إعدادات العرض المسطح</li>
           <li xml:lang="bg">Изглед на задачи: запазване/възстановяване на настройката на плоския изглед</li>
@@ -1979,6 +2043,7 @@
           <li xml:lang="tr">Yapılacaklar görünümü: Düz görünüm ayarını kaydet/geri yükle</li>
           <li xml:lang="uk">Панель завдань: збереження і відновлення параметра однорангового перегляду</li>
           <li xml:lang="uz">Vazifalar körinişi: tekis köriniş sozlamasini saqlaş/tiklaş</li>
+          <li xml:lang="zh-CN">待办事项视图：保存/恢复平铺视图设置</li>
           <li>Date navigator: added an option in the Configure-&gt;Views settings for hiding the week numbers</li>
           <li xml:lang="ar">متصفح التاريخ: إضافة خيار في إعدادات التهيئة-&gt; إعدادات العروض لإخفاء أرقام الأسبوع</li>
           <li xml:lang="bg">Навигатор на дати: добавена е опция в настройките „Настройване -&gt; Изгледи“ за скриване на номерата на седмиците</li>
@@ -2001,6 +2066,7 @@
           <li xml:lang="tr">Tarih gezgini: Yapılandır → Görünümler ayarlarında hafta numaralarını gizlemek için bir seçenek eklendi.</li>
           <li xml:lang="uk">Навігація датами: додано пункт у параметрах «Налаштувати-&gt;Перегляди» для приховування номерів тижнів</li>
           <li xml:lang="uz">Sana navigatori: Sozlaş-&gt;Körinişlar sozlamalariga hafta raqamlarini yaşiriş parametri qöşildi</li>
+          <li xml:lang="zh-CN">日期导航器：在“配置”-&gt;“视图”设置中添加了隐藏周数的选项</li>
           <li>Date navigator: the "Week numbers select a work week when in work week mode" setting is true by default</li>
           <li xml:lang="ar">متصفح التاريخ: يكون إعداد ”أرقام الأسبوع تحدد أسبوع العمل عندما تكون في وضع أسبوع العمل“ صحيحًا بشكل مبدئي</li>
           <li xml:lang="bg">Навигатор на дати: настройката „Номерата на седмиците избират работна седмица в режим на работна седмица“ е включена по подразбиране</li>
@@ -2023,6 +2089,7 @@
           <li xml:lang="tr">Tarih gezgini: “Çalışma haftası kipindeyken hafta numaraları bir çalışma haftasını seçer” ayarı varsayılan olarak doğrudur.</li>
           <li xml:lang="uk">Навігація датами: типовим значенням параметра «Вибір тижня призводить до вибору робочого тижня у режимі робочого тижня» тепер є «істина»</li>
           <li xml:lang="uz">Sana navigatori: "Iş haftasi rejimida hafta raqamlari iş haftasini tanlaydi" sozlamasi standart böyiça yoqilgan</li>
+          <li xml:lang="zh-CN">日期导航器：“在工作周模式下，周数选择工作周”设置默认为真</li>
           <li>Incidence editor: remember/restore the template manager geometry</li>
           <li xml:lang="ar">محرر الأحداث: تذكّر/استعادة شكل مدير القالب</li>
           <li xml:lang="bg">Редактор на събития: запомняне/възстановяване на геометрията на мениджъра на шаблони</li>
@@ -2045,6 +2112,7 @@
           <li xml:lang="tr">Olay düzenleyici: Şablon yöneticisi geometrisini anımsa/geri yükle</li>
           <li xml:lang="uk">Редактор зустрічей: запам'ятовування і відновлення геометрії засобу керування шаблонами</li>
           <li xml:lang="uz">Hodisa tahrirlovçisi: andoza menejeri geometriyasini eslab qoliş/tiklaş</li>
+          <li xml:lang="zh-CN">事件编辑器：记住/恢复模板管理器的几何大小</li>
           <li>Incidence editor: support drag-and-drop attachments</li>
           <li xml:lang="ar">محرر الأحداث: دعم مرفقات السحب والإفلات</li>
           <li xml:lang="bg">Редактор на събития: поддръжка на прикачени файлове с плъзгане и пускане</li>
@@ -2067,6 +2135,7 @@
           <li xml:lang="tr">Olay düzenleyici: Ekleri sürükle–bırak desteği</li>
           <li xml:lang="uk">Редактор зустрічей: підтримка перетягування зі скиданням для долучень</li>
           <li xml:lang="uz">Hodisa tahrirlovçisi: ilovalarni sudrab taşlaşni qöllab-quvvatlaş</li>
+          <li xml:lang="zh-CN">事件编辑器：支持拖放附件</li>
           <li>The export calendar dialog remembers its last export folder location</li>
           <li xml:lang="ar">يتذكر مربع تصدير التقويم موقع مجلد التصدير الأخير</li>
           <li xml:lang="bg">Диалоговият прозорец за експортиране на календар запомня местоположението на последната папка за експортиране</li>
@@ -2089,6 +2158,7 @@
           <li xml:lang="tr">Takvimi dışa aktarma penceresi, en son dışa aktarılan klasör konumunu anımsar.</li>
           <li xml:lang="uk">У вікні експортування календаря реалізовано запам'ятовування останнього місце теки експортування</li>
           <li xml:lang="uz">Taqvimni eksport qiliş muloqot oynasi oxirgi eksport jildi joylaşuvini eslab qoladi</li>
+          <li xml:lang="zh-CN">导出日历对话框会记住上次导出的文件夹位置</li>
           <li>The import calendar dialog remembers its last import folder location</li>
           <li xml:lang="ar">يتذكر مربع حوار استيراد التقويم موقع مجلد الاستيراد الأخير</li>
           <li xml:lang="bg">Диалоговият прозорец за импортиране на календар запомня местоположението на последното импортиране на папката</li>
@@ -2111,6 +2181,7 @@
           <li xml:lang="tr">Takvimi içe aktarma penceresi, en son içe aktarılan klasör konumunu anımsar.</li>
           <li xml:lang="uk">У вікні імпортування календаря реалізовано запам'ятовування останнього місце теки імпортування</li>
           <li xml:lang="uz">Taqvimni import qiliş muloqot oynasi oxirgi import jildi joylaşuvini eslab qoladi</li>
+          <li xml:lang="zh-CN">导入日历对话框会记住上次导入的文件夹位置</li>
           <li>Add calendar file: remote calendars are always read-only</li>
           <li xml:lang="ar">إضافة ملف تقويم: التقويمات عن بُعد تكون دائمًا للقراءة فقط</li>
           <li xml:lang="bg">Добавяне на файл с календар: отдалечените календари винаги са само за четене</li>
@@ -2133,6 +2204,7 @@
           <li xml:lang="tr">Takvim dosyası ekle: Uzak takvimler her zaman salt okunurdur.</li>
           <li xml:lang="uk">Додавання файла календаря: віддалені календарі тепер є придатними лише для читання</li>
           <li xml:lang="uz">Taqvim faylini qöşiş: masofaviy taqvimlar har doim faqat öqiş uçun</li>
+          <li xml:lang="zh-CN">添加日历文件：远程日历始终为只读</li>
           <li>Add calendar file: will not permit an empty file path</li>
           <li xml:lang="ar">إضافة ملف تقويم: لن يسمح بمسار ملف فارغ</li>
           <li xml:lang="bg">Добавяне на файл с календар: няма да се позволи празен път към файла</li>
@@ -2155,6 +2227,7 @@
           <li xml:lang="tr">Takvim dosyası ekle: Boş bir dosya yoluna izin verilmez.</li>
           <li xml:lang="uk">Додавання файла календаря: неможливим стало визначення порожнього шляху до файла</li>
           <li xml:lang="uz">Taqvim faylini qöşiş: böş fayl yölini kiritişga ruxsat bermaydi</li>
+          <li xml:lang="zh-CN">添加日历文件：不允许文件路径为空</li>
           <li>DAV configuration: dialog allows seeing the account password when editing</li>
           <li xml:lang="ar">ضبط DAV: يتيح مربع الحوار رؤية كلمة سر الحساب عند التحرير</li>
           <li xml:lang="bg">DAV конфигурация: диалоговият прозорец позволява да видите паролата на акаунта при редактиране</li>
@@ -2177,6 +2250,7 @@
           <li xml:lang="tr">DAV yapılandırması: Pencere, düzenleme yaparken hesap parolasının görülmesine izin verir.</li>
           <li xml:lang="uk">Налаштування DAV: у вікні уможливлено перегляд пароля до облікового запису при редагуванні</li>
           <li xml:lang="uz">DAV sozlamalari: muloqot oynasi tahrirlaş paytida hisob parolini körişga ruxsat beradi</li>
+          <li xml:lang="zh-CN">DAV 配置：对话框允许在编辑时查看账户密码</li>
           <li>DAV configuration: wizard shows icons for the various providers</li>
           <li xml:lang="ar">ضبط DAV: يعرض المعالج أيقونات لمختلف المزودين</li>
           <li xml:lang="bg">Конфигурация на DAV: съветникът показва икони за различните доставчици</li>
@@ -2199,6 +2273,7 @@
           <li xml:lang="tr">DAV yapılandırması: Sihirbaz, çeşitli sağlayıcılar için simgeler gösterir.</li>
           <li xml:lang="uk">Налаштування DAV: реалізовано показ піктограм для різних надавачів даних у майстрі</li>
           <li xml:lang="uz">DAV sozlamalari: usta turli provayderlar uçun nişonçalarni körsatadi</li>
+          <li xml:lang="zh-CN">DAV 配置：向导显示各个提供程序的图标</li>
           <li>DAV configuration: wizard updated list of providers</li>
           <li xml:lang="ar">ضبط DAV: تحديث المعالج لقائمة المزودين</li>
           <li xml:lang="bg">Настройка на DAV: Помощникът обнови списъка с доставчици</li>
@@ -2221,6 +2296,7 @@
           <li xml:lang="tr">DAV yapılandırması: Sihirbaz sağlayıcı listesini güncellendi</li>
           <li xml:lang="uk">Налаштування DAV: оновлено список надавачів даних у майстрі</li>
           <li xml:lang="uz">DAV sozlamalari: usta provayderlar röyxatini yangiladi</li>
+          <li xml:lang="zh-CN">DAV 配置：向导更新了提供程序列表</li>
         </ul>
       </description>
     </release>
