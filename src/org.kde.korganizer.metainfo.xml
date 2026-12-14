@@ -493,6 +493,14 @@
     <binary>korganizer</binary>
   </provides>
   <releases>
+    <release version="6.9.40" type="snapshot">
+      <description>
+        <p>Features</p>
+        <ul>
+          <li>Agenda View: The agenda grid lines styles are now configurable: they can be drawn in any color and in solid, dotted or dashed styles; or they can be hidden completely in the view.  See the Views-&gt;Agenda View settings.</li>
+        </ul>
+      </description>
+    </release>
     <release version="6.9.0" date="2026-12-10">
       <description>
         <p>Features</p>
