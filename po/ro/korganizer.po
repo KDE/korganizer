@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer-1.1.1\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-14 01:09+0000\n"
 "PO-Revision-Date: 2022-02-06 19:07+0000\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian\n"
@@ -2526,13 +2526,13 @@ msgid ""
 "incidence."
 msgstr ""
 
-#: dialog/searchdialog.cpp:41
+#: dialog/searchdialog.cpp:42
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Find in Calendars"
 msgstr "iCalendar"
 
-#: dialog/searchdialog.cpp:74
+#: dialog/searchdialog.cpp:75
 #, fuzzy, kde-format
 #| msgctxt "@label in QuickSearchLine"
 #| msgid "Search"
@@ -2540,20 +2540,20 @@ msgctxt "@action:button search in calendar"
 msgid "&Search"
 msgstr "Caută"
 
-#: dialog/searchdialog.cpp:76
+#: dialog/searchdialog.cpp:77
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Start the search"
 msgstr "Data de început"
 
-#: dialog/searchdialog.cpp:77
+#: dialog/searchdialog.cpp:78
 #, fuzzy, kde-format
 #| msgid "Press this button to define a new filter."
 msgctxt "@info:whatsthis"
 msgid "Press this button to start the search."
 msgstr "Apăsați acest buton pentru a defini un filtru nou."
 
-#: dialog/searchdialog.cpp:147
+#: dialog/searchdialog.cpp:148
 #, fuzzy, kde-format
 msgctxt "@info"
 msgid ""
@@ -2565,7 +2565,7 @@ msgstr ""
 "căutare utilizând wildcard-urile  '*' și '?'\n"
 "acolo unde este nevoie."
 
-#: dialog/searchdialog.cpp:159
+#: dialog/searchdialog.cpp:160
 #, fuzzy, kde-format
 #| msgid "No events were found matching your search expression."
 msgctxt "@info"
@@ -2574,13 +2574,13 @@ msgstr ""
 "Nu am găsit evenimente care să se\n"
 "potrivească cu expresia căutată."
 
-#: dialog/searchdialog.cpp:160
+#: dialog/searchdialog.cpp:161
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Search Results"
 msgstr "Caută în:"
 
-#: dialog/searchdialog.cpp:175
+#: dialog/searchdialog.cpp:176
 #, kde-format
 msgctxt "@label"
 msgid "%1 match"
@@ -4300,39 +4300,39 @@ msgctxt "@info/plain"
 msgid "Audio Files (*.ogg *.wav *.mp3 *.wma *.flac *.aiff *.raw *.au *.ra)"
 msgstr ""
 
-#: prefs/koprefsdialogviews.cpp:42
+#: prefs/koprefsdialogviews.cpp:45
 #, kde-format
 msgctxt "@title:tab general settings"
 msgid "General"
 msgstr "General"
 
-#: prefs/koprefsdialogviews.cpp:48 prefs/koprefsdialogviews.cpp:86
-#: prefs/koprefsdialogviews.cpp:132 prefs/koprefsdialogviews.cpp:162
+#: prefs/koprefsdialogviews.cpp:51 prefs/koprefsdialogviews.cpp:89
+#: prefs/koprefsdialogviews.cpp:182 prefs/koprefsdialogviews.cpp:212
 #, fuzzy, kde-format
 #| msgid "Display Options"
 msgctxt "@title:group"
 msgid "Display Options"
 msgstr "Opțiuni afișare"
 
-#: prefs/koprefsdialogviews.cpp:54
+#: prefs/koprefsdialogviews.cpp:57
 #, kde-format
 msgctxt "@label suffix in the N days spin box"
 msgid " days"
 msgstr " zile"
 
-#: prefs/koprefsdialogviews.cpp:67
+#: prefs/koprefsdialogviews.cpp:70
 #, kde-format
 msgctxt "@title:group"
 msgid "Date Navigator"
 msgstr "Navigator date"
 
-#: prefs/koprefsdialogviews.cpp:80
+#: prefs/koprefsdialogviews.cpp:83
 #, kde-format
 msgctxt "@title:tab"
 msgid "Agenda View"
 msgstr "Vizualizare agendă"
 
-#: prefs/koprefsdialogviews.cpp:92
+#: prefs/koprefsdialogviews.cpp:95
 #, fuzzy, kde-format
 #| msgctxt "@label suffix in the hour size spin box"
 #| msgid " pixel"
@@ -4340,19 +4340,51 @@ msgctxt "@label suffix in the hour size spin box"
 msgid " pixels"
 msgstr " pixel"
 
-#: prefs/koprefsdialogviews.cpp:126
+#: prefs/koprefsdialogviews.cpp:119
+#, kde-format
+msgctxt "@title:group"
+msgid "Grid Lines"
+msgstr ""
+
+#: prefs/koprefsdialogviews.cpp:152
+#, fuzzy, kde-format
+#| msgctxt "NAME OF TRANSLATORS"
+#| msgid "Your names"
+msgctxt "@label"
+msgid "Hour lines:"
+msgstr "Sergiu Bivol"
+
+#: prefs/koprefsdialogviews.cpp:153
+#, kde-format
+msgctxt "@label"
+msgid "Half-hour lines:"
+msgstr ""
+
+#: prefs/koprefsdialogviews.cpp:156
+#, kde-format
+msgctxt "@label"
+msgid "Lines between days:"
+msgstr ""
+
+#: prefs/koprefsdialogviews.cpp:157
+#, kde-format
+msgctxt "@label"
+msgid "Lines in working hours:"
+msgstr ""
+
+#: prefs/koprefsdialogviews.cpp:176
 #, kde-format
 msgctxt "@title:tab"
 msgid "Month View"
 msgstr "Vizualizare lunară"
 
-#: prefs/koprefsdialogviews.cpp:156
+#: prefs/koprefsdialogviews.cpp:206
 #, kde-format
 msgctxt "@title:tab"
 msgid "Todo View"
 msgstr ""
 
-#: prefs/koprefsdialogviews.cpp:169
+#: prefs/koprefsdialogviews.cpp:219
 #, fuzzy, kde-format
 #| msgid "Other Options"
 msgctxt "@title:group"
@@ -5475,92 +5507,300 @@ msgstr ""
 msgid "Select the working hours color for the Agenda View here."
 msgstr "Culoare de fundal pentru agendă"
 
-#. i18n: ectx: label, entry, group (Colors)
+#. i18n: ectx: label, entry (AgendaGridCustomLines), group (Colors)
 #: settings/korganizer.kcfg:367
+#, fuzzy, kde-format
+#| msgid "Calendar"
+msgid "Use custom grid lines"
+msgstr "Calendar"
+
+#. i18n: ectx: tooltip, entry (AgendaGridCustomLines), group (Colors)
+#: settings/korganizer.kcfg:368
+#, kde-format
+msgid "Use your own colors and styles for the Agenda View grid lines"
+msgstr ""
+
+#. i18n: ectx: whatsthis, entry (AgendaGridCustomLines), group (Colors)
+#: settings/korganizer.kcfg:369
+#, kde-format
+msgid ""
+"Check this box to choose the color and style of the hour, half-hour, day "
+"separator and working hours lines of the Agenda View. When unchecked, the "
+"grid lines are derived from the system text color."
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridHourLineColor), group (Colors)
+#: settings/korganizer.kcfg:373
+#, fuzzy, kde-format
+msgid "Hour line color"
+msgstr "Culoare vacanță"
+
+#. i18n: ectx: tooltip, entry (AgendaGridHourLineColor), group (Colors)
+#: settings/korganizer.kcfg:374
+#, kde-format
+msgid "When using custom grid lines, set the color of the hour lines"
+msgstr ""
+
+#. i18n: ectx: whatsthis, entry (AgendaGridHourLineColor), group (Colors)
+#: settings/korganizer.kcfg:375
+#, fuzzy, kde-format
+msgid "Select the color of the hour lines in the Agenda View."
+msgstr "Culoare de fundal pentru agendă"
+
+#. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
+#: settings/korganizer.kcfg:379
+#, fuzzy, kde-format
+msgid "Hour line style"
+msgstr "Listă evenimente"
+
+#. i18n: ectx: tooltip, entry (AgendaGridHourLineStyle), group (Colors)
+#: settings/korganizer.kcfg:380
+#, kde-format
+msgid "When using custom grid lines, set the style of the hour lines"
+msgstr ""
+
+#. i18n: ectx: whatsthis, entry (AgendaGridHourLineStyle), group (Colors)
+#: settings/korganizer.kcfg:381
+#, kde-format
+msgid ""
+"Select how the hour lines in the Agenda View are drawn: solid, dashed, "
+"dotted, dash-dotted, or not at all."
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: settings/korganizer.kcfg:384 settings/korganizer.kcfg:413
+#: settings/korganizer.kcfg:442
+#, fuzzy, kde-format
+#| msgid "Holiday"
+msgid "Solid"
+msgstr "Sărbătoare"
+
+#. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: settings/korganizer.kcfg:387 settings/korganizer.kcfg:416
+#: settings/korganizer.kcfg:445
+#, kde-format
+msgid "Dashed"
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: settings/korganizer.kcfg:390 settings/korganizer.kcfg:419
+#: settings/korganizer.kcfg:448
+#, kde-format
+msgid "Dotted"
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: settings/korganizer.kcfg:393 settings/korganizer.kcfg:422
+#: settings/korganizer.kcfg:451
+#, kde-format
+msgid "Dash-dotted"
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: settings/korganizer.kcfg:396 settings/korganizer.kcfg:425
+#: settings/korganizer.kcfg:454
+#, kde-format
+msgid "Hidden"
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineColor), group (Colors)
+#: settings/korganizer.kcfg:402
+#, fuzzy, kde-format
+msgid "Half-hour line color"
+msgstr "Culoare vacanță"
+
+#. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineColor), group (Colors)
+#: settings/korganizer.kcfg:403
+#, kde-format
+msgid "When using custom grid lines, set the color of the half-hour lines"
+msgstr ""
+
+#. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineColor), group (Colors)
+#: settings/korganizer.kcfg:404
+#, fuzzy, kde-format
+msgid "Select the color of the half-hour lines in the Agenda View."
+msgstr "Culoare de fundal pentru agendă"
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: settings/korganizer.kcfg:408
+#, kde-format
+msgid "Half-hour line style"
+msgstr ""
+
+#. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: settings/korganizer.kcfg:409
+#, kde-format
+msgid "When using custom grid lines, set the style of the half-hour lines"
+msgstr ""
+
+#. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: settings/korganizer.kcfg:410
+#, kde-format
+msgid ""
+"Select how the half-hour lines in the Agenda View are drawn: solid, dashed, "
+"dotted, dash-dotted, or not at all."
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridDayLineColor), group (Colors)
+#: settings/korganizer.kcfg:431
+#, kde-format
+msgid "Day separator line color"
+msgstr ""
+
+#. i18n: ectx: tooltip, entry (AgendaGridDayLineColor), group (Colors)
+#: settings/korganizer.kcfg:432
+#, kde-format
+msgid ""
+"When using custom grid lines, set the color of the vertical lines between "
+"days"
+msgstr ""
+
+#. i18n: ectx: whatsthis, entry (AgendaGridDayLineColor), group (Colors)
+#: settings/korganizer.kcfg:433
+#, fuzzy, kde-format
+msgid "Select the color of the vertical lines between days in the Agenda View."
+msgstr "Culoare de fundal pentru agendă"
+
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: settings/korganizer.kcfg:437
+#, kde-format
+msgid "Day separator line style"
+msgstr ""
+
+#. i18n: ectx: tooltip, entry (AgendaGridDayLineStyle), group (Colors)
+#: settings/korganizer.kcfg:438
+#, kde-format
+msgid ""
+"When using custom grid lines, set the style of the vertical lines between "
+"days"
+msgstr ""
+
+#. i18n: ectx: whatsthis, entry (AgendaGridDayLineStyle), group (Colors)
+#: settings/korganizer.kcfg:439
+#, kde-format
+msgid ""
+"Select how the vertical lines between days in the Agenda View are drawn: "
+"solid, dashed, dotted, dash-dotted, or not at all."
+msgstr ""
+
+#. i18n: ectx: label, entry (AgendaGridWorkingHoursLineColor), group (Colors)
+#: settings/korganizer.kcfg:460
+#, fuzzy, kde-format
+msgid "Working hours line color"
+msgstr "Culoare ore de lucru"
+
+#. i18n: ectx: tooltip, entry (AgendaGridWorkingHoursLineColor), group (Colors)
+#: settings/korganizer.kcfg:461
+#, kde-format
+msgid ""
+"When using custom grid lines, set the color of the hour and half-hour lines "
+"inside working hours"
+msgstr ""
+
+#. i18n: ectx: whatsthis, entry (AgendaGridWorkingHoursLineColor), group (Colors)
+#: settings/korganizer.kcfg:462
+#, kde-format
+msgid ""
+"Select the color of the hour and half-hour lines inside the working hours of "
+"the Agenda View. They keep the hour and half-hour line styles."
+msgstr ""
+
+#. i18n: ectx: label, entry, group (Colors)
+#: settings/korganizer.kcfg:466
 #, fuzzy, kde-format
 msgid "Agenda View current-time (Marcus Bains) line color"
 msgstr "Ora implicită pentru întâlnire:"
 
 #. i18n: ectx: tooltip, entry, group (Colors)
-#: settings/korganizer.kcfg:368
+#: settings/korganizer.kcfg:467
 #, fuzzy, kde-format
 msgid "Set the color for the Agenda View current-time (Marcus Bains) line"
 msgstr "Dezvoltator curent"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
-#: settings/korganizer.kcfg:369
+#: settings/korganizer.kcfg:468
 #, fuzzy, kde-format
 msgid "Select a color to use for the current-time (Marcus Bains) line."
 msgstr "Dezvoltator curent"
 
 #. i18n: ectx: label, entry (TodoDueTodayColor), group (Colors)
-#: settings/korganizer.kcfg:373
+#: settings/korganizer.kcfg:472
 #, fuzzy, kde-format
 msgid "To-do due today color"
 msgstr "Culoare vacanță"
 
 #. i18n: ectx: tooltip, entry (TodoDueTodayColor), group (Colors)
-#: settings/korganizer.kcfg:374
+#: settings/korganizer.kcfg:473
 #, kde-format
 msgid "Set the color for to-dos that are due today"
 msgstr ""
 
 #. i18n: ectx: whatsthis, entry (TodoDueTodayColor), group (Colors)
-#: settings/korganizer.kcfg:375
+#: settings/korganizer.kcfg:474
 #, fuzzy, kde-format
 msgid "Select the to-do due today color here."
 msgstr "Culoare vacanță"
 
 #. i18n: ectx: label, entry (TodoOverdueColor), group (Colors)
-#: settings/korganizer.kcfg:379
+#: settings/korganizer.kcfg:478
 #, fuzzy, kde-format
 msgid "To-do overdue color"
 msgstr "Culoare vacanță"
 
 #. i18n: ectx: tooltip, entry (TodoOverdueColor), group (Colors)
-#: settings/korganizer.kcfg:380
+#: settings/korganizer.kcfg:479
 #, fuzzy, kde-format
 msgid "Set the color for overdue to-dos"
 msgstr "Culoare vacanță"
 
 #. i18n: ectx: whatsthis, entry (TodoOverdueColor), group (Colors)
-#: settings/korganizer.kcfg:381
+#: settings/korganizer.kcfg:480
 #, fuzzy, kde-format
 msgid "Select the to-do overdue color here."
 msgstr "Culoare vacanță"
 
 #. i18n: ectx: label, entry (MonthTodayColor), group (Colors)
-#: settings/korganizer.kcfg:385
+#: settings/korganizer.kcfg:484
 #, fuzzy, kde-format
 msgid "Month View today background color"
 msgstr "Culoare de fundal pentru agendă"
 
 #. i18n: ectx: tooltip, entry (MonthTodayColor), group (Colors)
-#: settings/korganizer.kcfg:386
+#: settings/korganizer.kcfg:485
 #, fuzzy, kde-format
 msgid "Set the background color for today's date in Month View"
 msgstr "Culoare de fundal pentru agendă"
 
 #. i18n: ectx: whatsthis, entry (MonthTodayColor), group (Colors)
-#: settings/korganizer.kcfg:387
+#: settings/korganizer.kcfg:486
 #, kde-format
 msgid "In Month View, select the background color for today's date."
 msgstr ""
 
 #. i18n: ectx: label, entry, group (Colors)
-#: settings/korganizer.kcfg:391
+#: settings/korganizer.kcfg:490
 #, fuzzy, kde-format
 msgid "Month View holiday color"
 msgstr "Culoare de fundal pentru agendă"
 
 #. i18n: ectx: tooltip, entry, group (Colors)
-#: settings/korganizer.kcfg:392
+#: settings/korganizer.kcfg:491
 #, fuzzy, kde-format
 msgid "Set the color for holidays in Month View"
 msgstr "Culoare de fundal pentru agendă"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
-#: settings/korganizer.kcfg:393
+#: settings/korganizer.kcfg:492
 #, kde-format
 msgid ""
 "In Month View, select the color for holidays. This color will be used for "
@@ -5569,19 +5809,19 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: label, entry, group (Colors)
-#: settings/korganizer.kcfg:397
+#: settings/korganizer.kcfg:496
 #, fuzzy, kde-format
 msgid "Date Navigator grid highlight color"
 msgstr "Culoare evidențiere"
 
 #. i18n: ectx: tooltip, entry, group (Colors)
-#: settings/korganizer.kcfg:398
+#: settings/korganizer.kcfg:497
 #, fuzzy, kde-format
 msgid "Set the Date Navigator grid highlight color here"
 msgstr "Culoare vacanță"
 
 #. i18n: ectx: whatsthis, entry, group (Colors)
-#: settings/korganizer.kcfg:399
+#: settings/korganizer.kcfg:498
 #, kde-format
 msgid ""
 "Select the color for highlighting the currently selected date range in the "
@@ -5589,19 +5829,19 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: label, entry, group (Fonts)
-#: settings/korganizer.kcfg:406
+#: settings/korganizer.kcfg:505
 #, fuzzy, kde-format
 msgid "Time bar"
 msgstr "Bară de timp"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
-#: settings/korganizer.kcfg:407
+#: settings/korganizer.kcfg:506
 #, kde-format
 msgid "Set the Agenda View time bar labels font"
 msgstr ""
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
-#: settings/korganizer.kcfg:408
+#: settings/korganizer.kcfg:507
 #, kde-format
 msgid ""
 "Press this button to configure the time bar font. The time bar is the widget "
@@ -5610,7 +5850,7 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: label, entry, group (Fonts)
-#: settings/korganizer.kcfg:411
+#: settings/korganizer.kcfg:510
 #, fuzzy, kde-format
 #| msgctxt "@title:tab"
 #| msgid "Month View"
@@ -5618,7 +5858,7 @@ msgid "Month View"
 msgstr "Vizualizare lunară"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
-#: settings/korganizer.kcfg:412
+#: settings/korganizer.kcfg:511
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Show in the month view"
@@ -5626,7 +5866,7 @@ msgid "Set the font for Month View items"
 msgstr "Arată în vizualizarea lunară"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
-#: settings/korganizer.kcfg:413
+#: settings/korganizer.kcfg:512
 #, kde-format
 msgid ""
 "Press this button to configure the Month View font. This button will open "
@@ -5635,7 +5875,7 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: label, entry, group (Fonts)
-#: settings/korganizer.kcfg:416
+#: settings/korganizer.kcfg:515
 #, fuzzy, kde-format
 #| msgctxt "@title:tab"
 #| msgid "Agenda View"
@@ -5643,13 +5883,13 @@ msgid "Agenda View"
 msgstr "Vizualizare agendă"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
-#: settings/korganizer.kcfg:417
+#: settings/korganizer.kcfg:516
 #, fuzzy, kde-format
 msgid "Set the font for Agenda View items"
 msgstr "Nici un eveniment selectat."
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
-#: settings/korganizer.kcfg:418
+#: settings/korganizer.kcfg:517
 #, kde-format
 msgid ""
 "Press this button to configure the Agenda View font. This button will open "
@@ -5658,19 +5898,19 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: label, entry, group (Fonts)
-#: settings/korganizer.kcfg:421
+#: settings/korganizer.kcfg:520
 #, fuzzy, kde-format
 msgid "Current-time (Marcus Bains) line"
 msgstr "Dezvoltator curent"
 
 #. i18n: ectx: tooltip, entry, group (Fonts)
-#: settings/korganizer.kcfg:422
+#: settings/korganizer.kcfg:521
 #, fuzzy, kde-format
 msgid "Set the font for the current-time (Marcus Bains) line in Agenda View"
 msgstr "Dezvoltator curent"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
-#: settings/korganizer.kcfg:423
+#: settings/korganizer.kcfg:522
 #, kde-format
 msgid ""
 "Press this button to configure the current-time (Marcus Bains) line font. "
@@ -5679,31 +5919,31 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
-#: settings/korganizer.kcfg:436
+#: settings/korganizer.kcfg:535
 #, fuzzy, kde-format
 msgid "Default todo attachment method"
 msgstr "Ora implicită pentru întâlnire:"
 
 #. i18n: ectx: whatsthis, entry (DefaultTodoAttachMethod), group (Hidden Options)
-#: settings/korganizer.kcfg:437
+#: settings/korganizer.kcfg:536
 #, kde-format
 msgid "The default way of attaching dropped emails to a task"
 msgstr ""
 
 #. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
-#: settings/korganizer.kcfg:440
+#: settings/korganizer.kcfg:539
 #, fuzzy, kde-format
 msgid "Always ask"
 msgstr "Întreabă întotdeauna"
 
 #. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
-#: settings/korganizer.kcfg:443
+#: settings/korganizer.kcfg:542
 #, kde-format
 msgid "Only attach link to message"
 msgstr ""
 
 #. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
-#: settings/korganizer.kcfg:446
+#: settings/korganizer.kcfg:545
 #, fuzzy, kde-format
 msgid "Attach complete message"
 msgstr "Însoțitori"
@@ -6792,10 +7032,6 @@ msgstr "De făcut: %1"
 msgctxt "@label 4 digit year"
 msgid "%1"
 msgstr "De făcut: %1"
-
-#, fuzzy
-#~ msgid "Holiday color"
-#~ msgstr "Culoare vacanță"
 
 #, fuzzy
 #~| msgid "Configure"
@@ -8532,11 +8768,6 @@ msgstr "De făcut: %1"
 #~ msgctxt "@title:window"
 #~ msgid "Print"
 #~ msgstr "Print"
-
-#, fuzzy
-#~ msgctxt "@title:group"
-#~ msgid "Print Style"
-#~ msgstr "Listă evenimente"
 
 #, fuzzy
 #~ msgctxt "@label"
