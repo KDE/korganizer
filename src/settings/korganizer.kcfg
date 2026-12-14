@@ -381,19 +381,19 @@
       <whatsthis>Select how the hour lines in the Agenda View are drawn: solid, dashed, dotted, dash-dotted, or not at all.</whatsthis>
       <choices>
         <choice name="HourLineSolid">
-          <label>Solid</label>
+          <label context="@option draw a solid line at the hour">Solid</label>
         </choice>
         <choice name="HourLineDashed">
-          <label>Dashed</label>
+          <label context="@option draw a dashed line at the hour">Dashed</label>
         </choice>
         <choice name="HourLineDotted">
-          <label>Dotted</label>
+          <label context="@option draw a dotted line at the hour">Dotted</label>
         </choice>
         <choice name="HourLineDashDotted">
-          <label>Dash-dotted</label>
+          <label context="@option draw a dash-dotted line at the hour">Dash-dotted</label>
         </choice>
         <choice name="HourLineHidden">
-          <label>Hidden</label>
+          <label context="@option do not draw a line at the hour">Hidden</label>
         </choice>
       </choices>
       <default>HourLineSolid</default>
@@ -410,19 +410,19 @@
       <whatsthis>Select how the half-hour lines in the Agenda View are drawn: solid, dashed, dotted, dash-dotted, or not at all.</whatsthis>
       <choices>
         <choice name="HalfHourLineSolid">
-          <label>Solid</label>
+          <label context="@option draw a solid line at the half-hour">Solid</label>
         </choice>
         <choice name="HalfHourLineDashed">
-          <label>Dashed</label>
+          <label context="@option draw a dashed line at the half-hour">Dashed</label>
         </choice>
         <choice name="HalfHourLineDotted">
-          <label>Dotted</label>
+          <label context="@option draw a dotted line at the half-hour">Dotted</label>
         </choice>
         <choice name="HalfHourLineDashDotted">
-          <label>Dash-dotted</label>
+          <label context="@option draw a dash-dotted line at the half-hour">Dash-dotted</label>
         </choice>
         <choice name="HalfHourLineHidden">
-          <label>Hidden</label>
+          <label context="@option do not draw a line at the half-hour">Hidden</label>
         </choice>
       </choices>
       <default>HalfHourLineDotted</default>
@@ -439,19 +439,19 @@
       <whatsthis>Select how the vertical lines between days in the Agenda View are drawn: solid, dashed, dotted, dash-dotted, or not at all.</whatsthis>
       <choices>
         <choice name="DayLineSolid">
-          <label>Solid</label>
+          <label context="@option draw a solid vertical day line">Solid</label>
         </choice>
         <choice name="DayLineDashed">
-          <label>Dashed</label>
+          <label context="@option draw a dashed vertical day line">Dashed</label>
         </choice>
         <choice name="DayLineDotted">
-          <label>Dotted</label>
+          <label context="@option draw a dotted vertical day line">Dotted</label>
         </choice>
         <choice name="DayLineDashDotted">
-          <label>Dash-dotted</label>
+          <label context="@option draw a dash-dotted vertical day line">Dash-dotted</label>
         </choice>
         <choice name="DayLineHidden">
-          <label>Hidden</label>
+          <label context="@option do not draw a solid vertical day line">Hidden</label>
         </choice>
       </choices>
       <default>DayLineSolid</default>
