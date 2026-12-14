@@ -9,8 +9,8 @@
 # SPDX-FileCopyrightText: 2010 Panagiotis Papadopoulos <pano_90@gmx.net>
 # SPDX-FileCopyrightText: 2011 Bjoern Ricks <bjoern.ricks@intevation.de>
 # SPDX-FileCopyrightText: 2011 Torbjörn Klatt <torbjoern@torbjoern-klatt.de>
-# SPDX-FileCopyrightText: 2022 Alois Spitzbart <spitz234@hotmail.com>
-# SPDX-FileCopyrightText: 2022-2023 Frank Steinmetzger <dev-kde@felsenfleischer.de>
+# SPDX-FileCopyrightText: 2022, 2026 Alois Spitzbart <spitz234@hotmail.com>
+# SPDX-FileCopyrightText: 2022-2023, 2026 Frank Steinmetzger <dev-kde@felsenfleischer.de>
 # SPDX-FileCopyrightText: 2024 Johannes Obermayr <johannesobermayr@gmx.de>
 # SPDX-FileCopyrightText: 2025-2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
 # SPDX-FileCopyrightText: 2026 Alexander Becker <alex-at-kde-l10n-de@freenet.de>
@@ -20,15 +20,15 @@ msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 03:07+0000\n"
-"PO-Revision-Date: 2026-08-08 14:02+0200\n"
-"Last-Translator: Alexander Becker <alex-at-kde-l10n-de@freenet.de>\n"
+"PO-Revision-Date: 2026-11-28 00:56+0100\n"
+"Last-Translator: Frank Steinmetzger <dev-kde@felsenfleischer.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -724,19 +724,15 @@ msgid "Filter incidences from the calendar"
 msgstr "Ereignisse aus diesem Kalender filtern"
 
 #: actionmanager.cpp:442
-#, fuzzy, kde-format
-#| msgctxt "@info:whatsthis"
-#| msgid ""
-#| "Runs user-defined view filters on the calendar collection. Filters must "
-#| "be created first. See \"Manage View Filters\" option in the Settings menu."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Runs user-defined view filters on the calendar collection. Filters must be "
 "created first. See \"Manage View Filters\" option in the Settings menu."
 msgstr ""
-"Führt benutzerdefinierte Ansichtsfilter mit Ihrer Kalendersammlung aus. Die "
-"Filter müssen zuerst erstellt werden, benutzen Sie dazu die Ansichtsfilter-"
-"Verwaltung im Menü Einstellungen."
+"Wendet benutzerdefinierte Ansichtsfilter auf Ihre Kalendersammlung an. Die "
+"Filter müssen zuerst erstellt werden. Verwenden Sie die Option "
+"„Ansichts&filter verwalten …“ in den Einstellungen, um Filter zu erstellen."
 
 #: actionmanager.cpp:454
 #, kde-format
@@ -1156,6 +1152,10 @@ msgid ""
 "view. Currently only the multi-calendar view is supported. See the Multiple "
 "Calendars options in the Views->Agenda Views settings."
 msgstr ""
+"Startet in der Mehrkalender-Ansicht einen Dialog, über den die Ansicht "
+"eingerichtet werden kann. Zurzeit wird nur die Mehrkalender-Ansicht "
+"unterstützt. Siehe die Optionen in den Einstellungen unter Ansichten → "
+"Mehrkalender-Ansicht."
 
 #: actionmanager.cpp:621 actionmanager.cpp:1331 actionmanager.cpp:1373
 #: koeventpopupmenu.cpp:39
@@ -1350,7 +1350,7 @@ msgstr "Kalender kann nicht auf <filename>%1</filename> hochgeladen werden"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Saved calendar <filename>%1</filename>"
-msgstr ""
+msgstr "Kalender <filename>%1</filename> gespeichert"
 
 #: actionmanager.cpp:1076
 #, kde-kuit-format
@@ -1589,22 +1589,19 @@ msgstr "Ereignis"
 #, kde-format
 msgctxt "@info/plain the calendar contains todos"
 msgid "Todo"
-msgstr "Aufgabe"
+msgstr "Aufgaben"
 
 #: akonadicollectionview.cpp:603
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Do you really want to set <filename>%1</filename> as your default "
-#| "calendar folder?"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "Do you really want to set <filename>%1</filename> as your default %2 "
 "calendar folder?<para>This will replace <filename>%3</filename> as the "
 "default %4 calendar folder.</para>"
 msgstr ""
-"Möchten Sie <filename>%1</filename> wirklich als Ihren Standard-"
-"Kalenderordner festlegen?"
+"Möchten Sie <filename>%1</filename> wirklich als Ihren Standard-%2-"
+"Kalenderordner festlegen?<para>Dies ersetzt <filename>%3</filename> als den "
+"Standard-%4-Kalenderordner.</para>"
 
 #: akonadicollectionview.cpp:610
 #, kde-kuit-format
@@ -1613,42 +1610,32 @@ msgid ""
 "Do you really want to set <filename>%1</filename> as your default %2 "
 "calendar folder?"
 msgstr ""
-"Möchten Sie <filename>%1</filename> wirklich als Ihren Standard-"
-"Kalenderordner für %2 festlegen?"
+"Möchten Sie <filename>%1</filename> wirklich als Ihren Standard-%2-"
+"Kalenderordner festlegen?"
 
 #: akonadicollectionview.cpp:613
 #, kde-format
 msgctxt "@title:window"
 msgid "Replace Default %1 Calendar?"
-msgstr "%1-Standardkalender ersetzen?"
+msgstr "Standard-%1kalender ersetzen?"
 
 #: akonadicollectionview.cpp:617 akonadicollectionview.cpp:1049
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Do you really want to set <filename>%1</filename> as your default "
-#| "calendar folder?"
+#, kde-kuit-format
 msgctxt "@info"
 msgid "<filename>%1</filename> is now your default %2 calendar"
-msgstr ""
-"Möchten Sie <filename>%1</filename> wirklich als Ihren Standard-"
-"Kalenderordner festlegen?"
+msgstr "<filename>%1</filename> ist jetzt Ihr Standard-%2kalender."
 
 #: akonadicollectionview.cpp:770
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Set as &Default Folder"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Set as &Default Event Calendar"
-msgstr "Als &Standardordner verwenden"
+msgstr "Als &Standard-Ereigniskalender festlegen"
 
 #: akonadicollectionview.cpp:773
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Set as &Default Folder"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Set as &Default Todo Calendar"
-msgstr "Als &Standardordner verwenden"
+msgstr "Als &Standard-Aufgabenkalender festlegen"
 
 #: akonadicollectionview.cpp:791
 #, kde-format
@@ -1671,6 +1658,10 @@ msgid ""
 "removed from its remote resource. The <filename>%1</filename> calendar can "
 "be added again at any time.</note></para>"
 msgstr ""
+"Möchten Sie den Kalender <filename>%1</filename> wirklich löschen?"
+"<para><note>Es werden weder die Kalenderdaten gelöscht, noch der Kalender "
+"von der entfernten Quelle. Der Kalender <filename>%1</filename> kann "
+"jederzeit wieder hinzugefügt werden.</note></para>"
 
 #: akonadicollectionview.cpp:900
 #, kde-kuit-format
@@ -1683,6 +1674,13 @@ msgid ""
 "contains a default calendar folder. If you delete it you may be prompted to "
 "select a new default calendar folder.</warning></para>"
 msgstr ""
+"Möchten Sie den Kalender <filename>%1</filename> wirklich löschen?"
+"<para><note>Es werden weder die Kalenderdaten gelöscht, noch der Kalender "
+"von der entfernten Quelle. Der Kalender <filename>%1</filename> kann "
+"jederzeit wieder hinzugefügt werden.</note></para><para><warning>Dieser "
+"Kalender enthält einen Standard-Kalenderordner. Wenn sie diesen löschen, "
+"werden Sie möglicherweise darum gebeten, einen neuen Standard-Kalenderordner "
+"auszuwählen.</warning></para>"
 
 #: akonadicollectionview.cpp:910
 #, kde-kuit-format
@@ -1695,6 +1693,12 @@ msgid ""
 "%2 calendar. If you delete it you may be prompted to select a new %2 default "
 "calendar.</warning></para>"
 msgstr ""
+"Möchten Sie den Kalender <filename>%1</filename> wirklich löschen?"
+"<para><note>Es werden weder die Kalenderdaten gelöscht, noch der Kalender "
+"von der entfernten Quelle. Der Kalender <filename>%1</filename> kann "
+"jederzeit wieder hinzugefügt werden</note></para><para><warning>Der Kalender "
+"ist Ihr Standard-%2kalender. Wenn sie ihn löschen, werden Sie möglicherweise "
+"darum gebeten, einen neuen Standard-%2kalender auszuwählen.</warning></para>"
 
 #: akonadicollectionview.cpp:923
 #, kde-kuit-format
@@ -1704,6 +1708,9 @@ msgid ""
 "<para><warning>This cannot be undone. Please consider carefully before "
 "pressing the %2 button.</warning></para>"
 msgstr ""
+"Möchten Sie den Ordner <filename>%1</filename> wirklich löschen?"
+"<para><warning>Dies kann nicht rückgängig gemacht werden. Bitte überlegen "
+"Sie gut, bevor Sie den %2-Knopf drücken.</warning></para>"
 
 #: akonadicollectionview.cpp:931
 #, kde-kuit-format
@@ -1715,6 +1722,12 @@ msgid ""
 "%3 calendar folder. If you delete it you may be prompted to select a new "
 "default %4 calendar.</warning></para>"
 msgstr ""
+"Möchten Sie den Ordner <filename>%1</filename> wirklich löschen?"
+"<para><warning>Dies kann nicht rückgängig gemacht werden. Bitte überlegen "
+"Sie gut, bevor Sie den %2-Knopf drücken.</warning></para><para><warning>Dies "
+"ist Ihr Standard-%3kalenderordner. Wenn sie ihn löschen, werden Sie "
+"möglicherweise darum gebeten, einen neuen Standard-%4kalender auszuwählen.</"
+"warning></para>"
 
 #: akonadicollectionview.cpp:944 akonadicollectionview.cpp:975
 #, kde-format
@@ -1731,6 +1744,10 @@ msgid ""
 "undone. Please consider carefully before pressing the %1 button.</warning></"
 "para>"
 msgstr ""
+"Der Kalender, den Sie versuchen zu löschen, ist auf irgend eine Art "
+"beschädigt. Wenn Sie fortfahren, werden die Kalenderdaten gelöscht."
+"<para><warning>Dies kann nicht rückgängig gemacht werden. Bitte überlegen "
+"Sie gut, bevor Sie den %1-Knopf drücken.</warning></para>"
 
 #: akonadicollectionview.cpp:985
 #, kde-kuit-format
@@ -1738,25 +1755,26 @@ msgctxt "@info"
 msgid ""
 "Delete calendar failed: <message>Invalid Akonadi agent instance</message>"
 msgstr ""
+"Löschen des Kalenders fehlgeschlagen: <message>Ungültige Akonadi-"
+"Agenteninstanz</message>"
 
 #: akonadicollectionview.cpp:1055
-#, fuzzy, kde-format
-#| msgid "By default, enable reminders for new events"
+#, kde-format
 msgctxt "@info"
 msgid "Consider setting a default %1 calendar"
-msgstr "Als Voreinstellung Erinnerungen für neue Ereignisse einrichten"
+msgstr "Überlegen Sie sich, einen Standard-%1kalender festzulegen"
 
 #: akonadicollectionview.cpp:1057
 #, kde-format
 msgctxt "@info"
 msgid "Consider adding a write-enabled %1 calendar"
-msgstr ""
+msgstr "Überlegen Sie sich, einen schreibbaren %1kalender hinzuzufügen"
 
 #: akonadicollectionview.cpp:1091
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Delete calendar failed: <message>%1</message>"
-msgstr ""
+msgstr "Löschen des Kalenders fehlgeschlagen: <message>%1</message>"
 
 #: calendarview.cpp:268
 #, kde-kuit-format
@@ -1839,19 +1857,19 @@ msgstr "Erinnerung umschalten"
 #, kde-kuit-format
 msgctxt "@info alarm enabled"
 msgid "<message>%1</message> reminder is enabled"
-msgstr ""
+msgstr "<message>%1</message> Erinnerung ist aktiviert"
 
 #: calendarview.cpp:1398
 #, kde-kuit-format
 msgctxt "@info alarm disabled"
 msgid "<message>%1</message> reminder is disabled"
-msgstr ""
+msgstr "<message>%1</message> Erinnerung ist deaktiviert"
 
 #: calendarview.cpp:1401
 #, kde-kuit-format
 msgctxt "@info alarm toggle failed"
 msgid "<message>%1</message> reminder toggle failed"
-msgstr ""
+msgstr "<message>%1</message> Erinnerung umschalten ist fehlgeschlagen"
 
 #: calendarview.cpp:1432 calendarview.cpp:1490
 #, kde-format
@@ -1863,13 +1881,13 @@ msgstr "Markierung „Aufgabe erledigt“ umschalten"
 #, kde-kuit-format
 msgctxt "@info percentage completed"
 msgid "To-do <message>%1</message> %2 percent completed"
-msgstr ""
+msgstr "Aufgabe <message>%1</message> zu %2 Prozent abgeschlossen"
 
 #: calendarview.cpp:1439
 #, kde-kuit-format
 msgctxt "@info completed"
 msgid "To-do <message>%1</message> failed to change completion"
-msgstr ""
+msgstr "Aufgabe <message>%1</message>: Ändern des Fortschritts fehlgeschlagen"
 
 #: calendarview.cpp:1542
 #, kde-format
@@ -2229,12 +2247,7 @@ msgstr ""
 "message>"
 
 #: calendarview.cpp:2862
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "You created an incidence in a calendar that is currently filtered out."
-#| "<para>On the left sidebar, enable it in the calendar manager to see the "
-#| "incidence.</para>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "You created an incidence in a calendar that is currently filtered out."
@@ -2242,16 +2255,11 @@ msgid ""
 "calendar manager.</para>"
 msgstr ""
 "Sie haben ein Ereignis in einem Kalender erstellt, der zurzeit ausgefiltert "
-"ist.<para>Aktivieren Sie den Kalender in der linken Seitenleiste in der "
-"Kalenderverwaltung, um das Ereignis zu sehen.</para>"
+"ist.<para>Aktivieren Sie den Kalender in der Kalenderverwaltung, um das "
+"Ereignis zu sehen.</para>"
 
 #: calendarview.cpp:2866
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "You created an incidence in a calendar that is currently filtered out."
-#| "<para>You can enable it through the calendar manager (Settings->Sidebar-"
-#| ">Show Calendar Manager)</para>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "You created an incidence in a calendar that is currently filtered out."
@@ -2261,8 +2269,10 @@ msgid ""
 "interface> menu.</para>"
 msgstr ""
 "Sie haben ein Ereignis in einem Kalender erstellt, der zurzeit ausgefiltert "
-"ist.<para>Sie könen den Kalender in der Kalenderverwaltung (Einstellungen → "
-"Seitenleisten → Kalenderverwaltung anzeigen) aktivieren.</para>"
+"ist.<para>Aktivieren Sie den Kalender in der Kalenderverwaltung, um das "
+"Ereignis zu sehen.</para><para>Die Kalenderverwaltung ist zurzeit "
+"ausgeblendet. Sie können sie über den Menüpunkt <interface>Einstellungen → "
+"Seitenleiste → Kalenderverwaltung anzeigen</interface> einblenden.</para>"
 
 #: collectiongeneralpage.cpp:32
 #, kde-format
@@ -2498,20 +2508,17 @@ msgid "Show in Context"
 msgstr "Kontextbasiert anzeigen"
 
 #: dialog/koeventviewerdialog.cpp:44
-#, fuzzy, kde-format
-#| msgctxt "@info:whatsthis"
-#| msgid "Select the identity to use as the organizer for this incidence."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Start the editor for this incidence"
-msgstr "Wählen Sie Ihre Identität als Organisator für dieses Ereignis."
+msgstr "Den Editor für dieses Ereignis öffnen"
 
 #: dialog/koeventviewerdialog.cpp:45
-#, fuzzy, kde-format
-#| msgctxt "@info:whatsthis"
-#| msgid "Press this button to remove the currently active filter."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Press the Edit button to pop-up the incidence editor dialog"
-msgstr "Drücken Sie diesen Knopf, um den ausgewählten Filter zu löschen."
+msgstr ""
+"Drücken Sie diesen Knopf, um den Dialog zur Ereignisbearbeitung zu öffnen"
 
 #: dialog/koeventviewerdialog.cpp:46
 #, kde-format
@@ -2520,6 +2527,8 @@ msgid ""
 "Scroll to the appropriate calendar view so the incidence can be seen in "
 "context"
 msgstr ""
+"Die entsprechende Kalenderansicht so scrollen, sodass der Ereigniskontext "
+"sichtbar wird"
 
 #: dialog/koeventviewerdialog.cpp:48
 #, kde-format
@@ -2529,6 +2538,9 @@ msgid ""
 "do, agenda or journal view (as appropriate) and scrolling it to show the "
 "incidence."
 msgstr ""
+"Drücken Sie diesen Knopf, um den Kontext eines Ereignisses anzuzeigen. Das "
+"bedeutet, dass die jeweilige Ansicht (Aufgaben, Terminplan oder Journal) "
+"geöffnet und so gescrollt wird, dass das Ereignis zu sehen ist."
 
 #: dialog/searchdialog.cpp:40
 #, kde-format
@@ -2929,9 +2941,7 @@ msgid "Upcoming Events"
 msgstr "Anstehende Termine"
 
 #: kontactplugin/korganizer/apptsummarywidget.cpp:199
-#, fuzzy, kde-format
-#| msgid "No upcoming events starting within the next day"
-#| msgid_plural "No upcoming events starting within the next %1 days"
+#, kde-format
 msgctxt "@label"
 msgid "No upcoming events starting within the next day"
 msgid_plural "No upcoming events starting within the next %1 days"
@@ -3114,8 +3124,8 @@ msgctxt ""
 "least 1 hour ago"
 msgid "ended 1 hr ago"
 msgid_plural "ended %1 hrs ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Vor 1 Std geendet"
+msgstr[1] "Vor %1 Std geendet"
 
 #: kontactplugin/korganizer/summaryeventinfo.cpp:239
 #, kde-format
@@ -3124,8 +3134,8 @@ msgctxt ""
 "few minutes ago"
 msgid "ended 1 min ago"
 msgid_plural "ended %1 mins ago"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Vor 1 min geendet"
+msgstr[1] "Vor %1 min geendet"
 
 #: kontactplugin/korganizer/summaryeventinfo.cpp:247
 #, kde-format
@@ -3417,21 +3427,19 @@ msgstr[1] "Vor %1 Tagen"
 #, kde-format
 msgctxt "@label the to-do is due today"
 msgid "due any time today"
-msgstr ""
+msgstr "heute zu einer beliebigen Zeit fällig"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:251
-#, fuzzy, kde-format
-#| msgid "No due date"
+#, kde-format
 msgctxt "@label the to-do is due at specified time"
 msgid "is due at %1"
-msgstr "Kein Fälligkeitsdatum"
+msgstr "ist um %1 fällig"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:255
-#, fuzzy, kde-format
-#| msgid "No due date"
+#, kde-format
 msgctxt "@label the to-do was due at specified time"
 msgid "was due at %1"
-msgstr "Kein Fälligkeitsdatum"
+msgstr "war um %1 fällig"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:304
 #, kde-format
@@ -3446,15 +3454,12 @@ msgid "Show To-do: \"%1\""
 msgstr "Aufgabe anzeigen: „%1“"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:329
-#, fuzzy, kde-format
-#| msgid "No pending to-dos due within the next day"
-#| msgid_plural "No pending to-dos due within the next %1 days"
+#, kde-format
 msgctxt "@label"
 msgid "No pending to-dos due within the next day"
 msgid_plural "No pending to-dos due within the next %1 days"
-msgstr[0] "Heute stehen keine noch zu erledigenden Aufgaben an"
-msgstr[1] ""
-"In den nächsten %1 Tagen stehen keine noch zu erledigenden Aufgaben an"
+msgstr[0] "Heute sind keine Aufgaben fällig"
+msgstr[1] "In den nächsten %1 Tagen sind keine Aufgaben fällig"
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:396
 #, kde-format
@@ -3505,9 +3510,7 @@ msgid "in-progress "
 msgstr "laufend "
 
 #: kontactplugin/korganizer/todosummarywidget.cpp:449
-#, fuzzy, kde-format
-#| msgctxt "@item:intext delimiter for joining holiday names"
-#| msgid ","
+#, kde-format
 msgctxt "@label Separator for status like this: overdue, completed"
 msgid ","
 msgstr ","
@@ -3791,9 +3794,7 @@ msgid "Mail to:\"%1\""
 msgstr "E-Mail an: „%1“"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:569
-#, fuzzy, kde-format
-#| msgid "one year"
-#| msgid_plural "%1 years"
+#, kde-format
 msgctxt "@label"
 msgid "one year"
 msgid_plural "%1 years"
@@ -3809,12 +3810,10 @@ msgstr[0] "Heute stehen keine besonderen Termine an"
 msgstr[1] "Keine besonderen Termine in den nächsten %1 Tagen"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:656
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Delegated to %1"
+#, kde-format
 msgctxt "@info/plain default subject line for a new mail message"
 msgid "New Message to %1"
-msgstr "Delegiert an %1"
+msgstr "Neue Nachricht an %1"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:687
 #, kde-format
@@ -3902,8 +3901,7 @@ msgid "Display the specified incidence (by URL)"
 msgstr "Das ausgewählte Ereignis nach Adresse anzeigen"
 
 #: korganizer_options.h:25
-#, fuzzy, kde-format
-#| msgid "Url"
+#, kde-format
 msgctxt "@info:shell"
 msgid "Url"
 msgstr "Adresse (URL)"
@@ -4036,7 +4034,7 @@ msgstr "E-Mail-Einstellungen"
 #, kde-format
 msgctxt "@title:group"
 msgid "Default Access Classification"
-msgstr ""
+msgstr "Standard-Zugriffsklassifikation"
 
 #: prefs/koprefsdialogmain.cpp:82 prefs/koprefsdialogtime.cpp:237
 #, kde-format
@@ -4088,28 +4086,22 @@ msgid "Show at the bottom of the agenda views"
 msgstr "Unten in der Terminplanansicht anzeigen"
 
 #: prefs/koprefsdialogplugins.cpp:124
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Calendar Decorations"
+#, kde-format
 msgctxt "@title:group"
 msgid "Agenda View Decorations"
-msgstr "Kalender-Dekorationen"
+msgstr "Terminplanansicht-Dekorationen"
 
 #: prefs/koprefsdialogplugins.cpp:143
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Configure the view"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Configure the %1 plugin"
-msgstr "Die Ansicht einrichten"
+msgstr "Das %1-Modul einrichten"
 
 #: prefs/koprefsdialogplugins.cpp:144
-#, fuzzy, kde-format
-#| msgctxt "@info:whatsthis"
-#| msgid "Press this button to start the search."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Press this button to configure the %1 plugin."
-msgstr "Drücken Sie diesen Knopf, um die Suche zu starten."
+msgstr "Drücken Sie diesen Knopf, um das %1-Modul einzurichten."
 
 #: prefs/koprefsdialogplugins.cpp:206
 #, kde-format
@@ -4410,10 +4402,9 @@ msgstr "Zum Standard-Kalender hinzufügen"
 
 #. i18n: ectx: tooltip, entry (Destination), group (Save Settings)
 #: settings/korganizer.kcfg:19
-#, fuzzy, kde-format
-#| msgid "Be added to the default calendar"
+#, kde-format
 msgid "Always save to the default calendar"
-msgstr "Zum Standard-Kalender hinzufügen"
+msgstr "Immer im Standard-Kalender speichern"
 
 #. i18n: ectx: whatsthis, entry (Destination), group (Save Settings)
 #: settings/korganizer.kcfg:20
@@ -4674,10 +4665,7 @@ msgstr ""
 
 #. i18n: ectx: whatsthis, entry (HighlightTodos), group (General View)
 #: settings/korganizer.kcfg:95
-#, fuzzy, kde-format
-#| msgid ""
-#| "Check this box to show the days containing to-dos in bold typeface in the "
-#| "Date Navigator when in to-do view."
+#, kde-format
 msgid ""
 "Check this box to show the days containing to-dos in bold typeface in the "
 "Date Navigator when in Todo View."
@@ -4700,10 +4688,7 @@ msgstr ""
 
 #. i18n: ectx: whatsthis, entry (HighlightJournals), group (General View)
 #: settings/korganizer.kcfg:101
-#, fuzzy, kde-format
-#| msgid ""
-#| "Check this box to show the days containing journals in bold typeface in "
-#| "the Date Navigator when in journal view."
+#, kde-format
 msgid ""
 "Check this box to show the days containing journals in bold typeface in the "
 "Date Navigator when in Journal View."
@@ -4719,11 +4704,9 @@ msgstr "Wochennummern anzeigen"
 
 #. i18n: ectx: tooltip, entry (WeekNumbersShow), group (General View)
 #: settings/korganizer.kcfg:106
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Show Date Navigator"
+#, kde-format
 msgid "Show week numbers in the Date Navigator"
-msgstr "Datumsnavigator anzeigen"
+msgstr "Wochennummern im Datumsnavigator anzeigen"
 
 #. i18n: ectx: whatsthis, entry (WeekNumbersShow), group (General View)
 #: settings/korganizer.kcfg:107
@@ -4786,36 +4769,31 @@ msgstr "Legen Sie die Höhe (in Pixeln) für eine Stunde im Terminplan fest."
 
 #. i18n: ectx: label, entry (EnableAgendaItemIcons), group (Agenda View)
 #: settings/korganizer.kcfg:128
-#, fuzzy, kde-format
-#| msgid "Show icons in agenda view items"
+#, kde-format
 msgid "Show icons in Agenda View items"
-msgstr "Symbole in Terminplanansicht anzeigen"
+msgstr "Symbole in Terminplanansicht-Elementen anzeigen"
 
 #. i18n: ectx: whatsthis, entry (EnableAgendaItemIcons), group (Agenda View)
 #: settings/korganizer.kcfg:129
-#, fuzzy, kde-format
-#| msgid ""
-#| "Check this box to display icons (alarm, recursion, etc.) in agenda view "
-#| "items."
+#, kde-format
 msgid ""
 "Check this box to display icons (alarm, recursion, etc.) in Agenda View "
 "items."
 msgstr ""
-"Aktivieren Sie diese Einstellung, um in der Terminplanansicht auch Ereignis-"
-"Symbole anzeigen zu lassen (Erinnerung, Wiederholung usw.)."
+"Aktivieren Sie diese Einstellung, um Symbole in Terminplanansicht-Elementen "
+"anzuzeigen (Erinnerung, Wiederholung usw.)."
 
 #. i18n: ectx: tooltip, entry (EnableAgendaItemIcons), group (Agenda View)
 #: settings/korganizer.kcfg:130
-#, fuzzy, kde-format
-#| msgid "Display icons in agenda view items"
+#, kde-format
 msgid "Display icons in Agenda View items"
-msgstr "Ereignis-Symbole in Terminplanansicht anzeigen"
+msgstr "Symbole in Terminplanansicht-Elementen anzeigen"
 
 #. i18n: ectx: label, entry (EnableAgendaBoldEvenHours), group (Agenda View)
 #: settings/korganizer.kcfg:134
 #, kde-format
 msgid "Draw bold horizontal grid lines for the even hours"
-msgstr ""
+msgstr "Fette waagerechte Rasterlinien für die geraden Stunden zeichnen"
 
 #. i18n: ectx: whatsthis, entry (EnableAgendaBoldEvenHours), group (Agenda View)
 #: settings/korganizer.kcfg:135
@@ -4823,63 +4801,55 @@ msgstr ""
 msgid ""
 "Draw a bolder horizontal grid line for the even hours (12am, 2am, 4am, etc)."
 msgstr ""
+"Fettere waagerechte Rasterlinien für die geraden Stunden (0:00, 2:00, "
+"4:00, …) zeichnen."
 
 #. i18n: ectx: tooltip, entry (EnableAgendaBoldEvenHours), group (Agenda View)
 #: settings/korganizer.kcfg:136
 #, kde-format
 msgid "Draw bolder even hour grid lines"
-msgstr ""
+msgstr "Fettere Rasterlinien für gerade Stunden zeichnen"
 
 #. i18n: ectx: label, entry (EnableAgendaItemDesc), group (Agenda View)
 #: settings/korganizer.kcfg:140
-#, fuzzy, kde-format
-#| msgid "Show icons in agenda view items"
+#, kde-format
 msgid "Show incidence descriptions in Agenda View items"
-msgstr "Symbole in Terminplanansicht anzeigen"
+msgstr "Ereignisbeschreibungen in Terminplanansicht-Elementen anzeigen"
 
 #. i18n: ectx: whatsthis, entry (EnableAgendaItemDesc), group (Agenda View)
 #: settings/korganizer.kcfg:141
-#, fuzzy, kde-format
-#| msgid ""
-#| "Check this box to display icons (alarm, recursion, etc.) in agenda view "
-#| "items."
+#, kde-format
 msgid ""
 "Check this box to display the incidence descriptions in Agenda View items."
 msgstr ""
-"Aktivieren Sie diese Einstellung, um in der Terminplanansicht auch Ereignis-"
-"Symbole anzeigen zu lassen (Erinnerung, Wiederholung usw.)."
+"Aktivieren Sie diese Einstellung, um Ereignisbeschreibungen in "
+"Terminplanansicht-Elementen anzuzeigen."
 
 #. i18n: ectx: tooltip, entry (EnableAgendaItemDesc), group (Agenda View)
 #: settings/korganizer.kcfg:142
-#, fuzzy, kde-format
-#| msgid "Display icons in agenda view items"
+#, kde-format
 msgid "Display incidence descriptions in Agenda View items"
-msgstr "Ereignis-Symbole in Terminplanansicht anzeigen"
+msgstr "Ereignisbeschreibungen in Terminplanansicht-Elementen anzeigen"
 
 #. i18n: ectx: label, entry (EnableAgendaItemLocation), group (Agenda View)
 #: settings/korganizer.kcfg:146
-#, fuzzy, kde-format
-#| msgid "Show icons in agenda view items"
+#, kde-format
 msgid "Show incidence locations in Agenda View items"
-msgstr "Symbole in Terminplanansicht anzeigen"
+msgstr "Ereignisorte in Terminplanansicht-Elementen anzeigen"
 
 #. i18n: ectx: whatsthis, entry (EnableAgendaItemLocation), group (Agenda View)
 #: settings/korganizer.kcfg:147
-#, fuzzy, kde-format
-#| msgid ""
-#| "Check this box to display icons (alarm, recursion, etc.) in agenda view "
-#| "items."
+#, kde-format
 msgid "Check this box to display the incidence locations in Agenda View items."
 msgstr ""
-"Aktivieren Sie diese Einstellung, um in der Terminplanansicht auch Ereignis-"
-"Symbole anzeigen zu lassen (Erinnerung, Wiederholung usw.)."
+"Aktivieren Sie diese Einstellung, um Ereignisorte in Terminplanansicht-"
+"Elementen anzuzeigen."
 
 #. i18n: ectx: tooltip, entry (EnableAgendaItemLocation), group (Agenda View)
 #: settings/korganizer.kcfg:148
-#, fuzzy, kde-format
-#| msgid "Display icons in agenda view items"
+#, kde-format
 msgid "Display incidence locations in Agenda View items"
-msgstr "Ereignis-Symbole in Terminplanansicht anzeigen"
+msgstr "Ereignisorte in Terminplanansicht-Elementen anzeigen"
 
 #. i18n: ectx: label, entry (ColorBusyDaysEnabled), group (Agenda View)
 #. i18n: ectx: label, entry (ColorMonthBusyDaysEnabled), group (Month View)
@@ -4956,10 +4926,9 @@ msgstr "Aktuelle Zeit (Marcus-Bains-Linie) anzeigen"
 
 #. i18n: ectx: label, entry (MarcusBainsShowSeconds), group (Agenda View)
 #: settings/korganizer.kcfg:170
-#, fuzzy, kde-format
-#| msgid "Show seconds on the current-time (Marcus Bains) line"
+#, kde-format
 msgid "Show seconds and timezone on the current-time (Marcus Bains) line"
-msgstr "Sekunden auf der Marcus-Bains-Linie anzeigen"
+msgstr "Sekunden und Zeitzone auf der Marcus-Bains-Linie anzeigen"
 
 #. i18n: ectx: whatsthis, entry (MarcusBainsShowSeconds), group (Agenda View)
 #: settings/korganizer.kcfg:171
@@ -5206,10 +5175,9 @@ msgstr "Mit Tabulator durch Kalender wechseln"
 
 #. i18n: ectx: label, entry (EnableMonthItemIcons), group (Month View)
 #: settings/korganizer.kcfg:232
-#, fuzzy, kde-format
-#| msgid "Show icons in month view items"
+#, kde-format
 msgid "Show icons in Month View items"
-msgstr "Ereignis-Symbole in der Monatsansicht anzeigen"
+msgstr "Ereignis-Symbole in Monatsansicht-Elementen anzeigen"
 
 #. i18n: ectx: whatsthis, entry (EnableMonthItemIcons), group (Month View)
 #: settings/korganizer.kcfg:233
@@ -5225,58 +5193,51 @@ msgstr ""
 
 #. i18n: ectx: tooltip, entry (EnableMonthItemIcons), group (Month View)
 #: settings/korganizer.kcfg:234
-#, fuzzy, kde-format
-#| msgid "Display icons in month view items"
+#, kde-format
 msgid "Display icons in Month View items"
-msgstr "Ereignis-Symbole in der Monatsansicht anzeigen"
+msgstr "Ereignis-Symbole in Monatsansicht-Elementen anzeigen"
 
 #. i18n: ectx: label, entry (ShowTimeInMonthView), group (Month View)
 #: settings/korganizer.kcfg:238
-#, fuzzy, kde-format
-#| msgid "Show time in month view items"
+#, kde-format
 msgid "Show start-times without end-times in Month View items"
-msgstr "Zeit in der Monatsansicht anzeigen"
+msgstr "Startzeiten ohne Endzeiten in Monatsansicht-Elementen anzeigen"
 
 #. i18n: ectx: whatsthis, entry (ShowTimeInMonthView), group (Month View)
 #: settings/korganizer.kcfg:239
-#, fuzzy, kde-format
-#| msgid "Check this box to display the time in month view items."
+#, kde-format
 msgid ""
 "Check this box to display the start-time without the end-time in Month View "
 "items."
 msgstr ""
-"Aktivieren Sie diese Einstellung, um die Zeit in der Monatsansicht "
-"anzuzeigen."
+"Aktivieren Sie diese Einstellung, um die Startzeit ohne die Endzeit in "
+"Monatsansicht-Elementen anzuzeigen."
 
 #. i18n: ectx: tooltip, entry (ShowTimeInMonthView), group (Month View)
 #: settings/korganizer.kcfg:240
-#, fuzzy, kde-format
-#| msgid "Display time in month view items"
+#, kde-format
 msgid "Display start-time without the end-time in Month View items"
-msgstr "Zeit in der Monatsansicht anzeigen"
+msgstr "Die Startzeit ohne die Endzeit in Monatsansicht-Elementen anzeigen"
 
 #. i18n: ectx: label, entry (ShowEndTimeInMonthView), group (Month View)
 #: settings/korganizer.kcfg:244
-#, fuzzy, kde-format
-#| msgid "Show time in month view items"
+#, kde-format
 msgid "Show the start-time and the end-time in Month View items"
-msgstr "Zeit in der Monatsansicht anzeigen"
+msgstr "Die Start- und die Endzeit in Monatsansicht-Elementen anzeigen"
 
 #. i18n: ectx: whatsthis, entry (ShowEndTimeInMonthView), group (Month View)
 #: settings/korganizer.kcfg:245
-#, fuzzy, kde-format
-#| msgid "Check this box to display the time in month view items."
+#, kde-format
 msgid "Check this box to display the start and end times in Month View items."
 msgstr ""
-"Aktivieren Sie diese Einstellung, um die Zeit in der Monatsansicht "
-"anzuzeigen."
+"Aktivieren Sie diese Einstellung, um die Start- und Endzeiten in "
+"Monatsansicht-Elementen anzuzeigen."
 
 #. i18n: ectx: tooltip, entry (ShowEndTimeInMonthView), group (Month View)
 #: settings/korganizer.kcfg:246
-#, fuzzy, kde-format
-#| msgid "Display time in month view items"
+#, kde-format
 msgid "Display the start and end times in Month View items"
-msgstr "Zeit in der Monatsansicht anzeigen"
+msgstr "Die Start- und die Endzeiten in Monatsansicht-Elementen anzeigen"
 
 #. i18n: ectx: whatsthis, entry (ColorMonthBusyDaysEnabled), group (Month View)
 #: settings/korganizer.kcfg:252
@@ -5352,10 +5313,11 @@ msgstr "Feiertage in der Monatsansicht anzeigen"
 
 #. i18n: ectx: label, entry (ShowHolidaysBackgroundMonthView), group (Month View)
 #: settings/korganizer.kcfg:274
-#, fuzzy, kde-format
-#| msgid "Select the working hours background color for the Month view here."
+#, kde-format
 msgid "Use the Holiday background color when a holiday lands on the date"
-msgstr "Wählen Sie hier die Hintergrundfarbe für die Monatsansicht aus."
+msgstr ""
+"Die Hintergrundfarbe für Feiertage verwenden, wenn an diesem Datum ein "
+"Feiertag ist"
 
 #. i18n: ectx: tooltip, entry (ShowHolidaysBackgroundMonthView), group (Month View)
 #: settings/korganizer.kcfg:275
@@ -5364,6 +5326,8 @@ msgid ""
 "Use the custom holiday color as the date's background color if a holiday "
 "lands on the date"
 msgstr ""
+"Die benutzerdefinierte Hintergrundfarbe für Feiertage verwenden, wenn an "
+"diesem Datum ein Feiertag ist"
 
 #. i18n: ectx: whatsthis, entry (ShowHolidaysBackgroundMonthView), group (Month View)
 #: settings/korganizer.kcfg:276
@@ -5443,8 +5407,7 @@ msgstr ""
 
 #. i18n: ectx: label, entry, group (Month View)
 #: settings/korganizer.kcfg:307
-#, fuzzy, kde-format
-#| msgid "Month view uses full window"
+#, kde-format
 msgid "Month View uses full window"
 msgstr "Monatsansicht fensterfüllend anzeigen"
 
@@ -5457,23 +5420,18 @@ msgstr "Aufgabenliste fensterfüllend in KOrganizer anzeigen"
 
 #. i18n: ectx: whatsthis, entry, group (Month View)
 #: settings/korganizer.kcfg:309
-#, fuzzy, kde-format
-#| msgid ""
-#| "Check this box to use the full KOrganizer window when displaying the "
-#| "month view. If this box is checked, you will gain some space for the "
-#| "monthly view, but other widgets, such as the date navigator, the item "
-#| "details and the calendars list, will not be displayed."
+#, kde-format
 msgid ""
 "Check this box to use the full KOrganizer window when displaying the Month "
 "View. If this box is checked, you will gain some space for the monthly view, "
 "but other widgets, such as the date navigator, the item details and the "
 "calendars list, will not be displayed."
 msgstr ""
-"Kreuzen Sie dieses Feld an, wenn bei der Monatsansicht die gesamte "
-"Fenstergröße des KOrganizer-Fensters verwendet werden soll. Dadurch erhalten "
-"Sie mehr Platz für die Monatsansicht. Allerdings werden andere Elemente, wie "
-"zum Beispiel der Datumsnavigator, die Detailansicht für Einträge und die "
-"Kalenderliste nicht angezeigt."
+"Kreuzen Sie dieses Feld an, wenn bei der Monatsansicht die gesamte Größe des "
+"KOrganizer-Fensters verwendet werden soll. Dadurch erhalten Sie mehr Platz "
+"für die Monatsansicht. Allerdings werden andere Elemente, wie zum Beispiel "
+"der Datumsnavigator, die Detailansicht für Einträge und die Kalenderliste, "
+"nicht angezeigt."
 
 #. i18n: ectx: label, entry, group (Todo View)
 #: settings/korganizer.kcfg:316
@@ -5592,6 +5550,9 @@ msgid ""
 "background color\", \"Busy days background color\" and the \"Working hours "
 "color\" (and possibly others)."
 msgstr ""
+"System- statt benutzerdefinierte Farben für „Hintergrundfarbe für "
+"Terminplanansicht“, „Hintergrundfarbe für belegte Tage“ und „Farbe für "
+"Arbeitsstunden“ (und möglicherweise weitere) verwenden."
 
 #. i18n: ectx: label, entry, group (Colors)
 #: settings/korganizer.kcfg:349
@@ -5728,23 +5689,21 @@ msgstr "Hintergrundfarbe für „Heute“ in der Monatsansicht"
 
 #. i18n: ectx: tooltip, entry (MonthTodayColor), group (Colors)
 #: settings/korganizer.kcfg:386
-#, fuzzy, kde-format
-#| msgid "Select the working hours background color for the Month view here."
+#, kde-format
 msgid "Set the background color for today's date in Month View"
-msgstr "Wählen Sie hier die Hintergrundfarbe für die Monatsansicht aus."
+msgstr "Legen Sie die Hintergrundfarbe für „Heute“ in der Monatsansicht fest."
 
 #. i18n: ectx: whatsthis, entry (MonthTodayColor), group (Colors)
 #: settings/korganizer.kcfg:387
 #, kde-format
 msgid "In Month View, select the background color for today's date."
-msgstr ""
+msgstr "Wählen Sie die Hintergrundfarbe für „Heute“ in der Monatsansicht aus."
 
 #. i18n: ectx: label, entry, group (Colors)
 #: settings/korganizer.kcfg:391
-#, fuzzy, kde-format
-#| msgid "Month View today background color"
+#, kde-format
 msgid "Month View holiday color"
-msgstr "Hintergrundfarbe für „Heute“ in der Monatsansicht"
+msgstr "Farbe für Feiertage in der Monatsansicht"
 
 #. i18n: ectx: tooltip, entry, group (Colors)
 #: settings/korganizer.kcfg:392
@@ -5811,18 +5770,13 @@ msgstr ""
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: settings/korganizer.kcfg:408
-#, fuzzy, kde-format
-#| msgid ""
-#| "Press this button to configure the time bar font. The time bar is the "
-#| "widget that shows the hours in the agenda view. This button will open the "
-#| "\"Select Font\" dialog, allowing you to choose the hour font for the time "
-#| "bar."
+#, kde-format
 msgid ""
 "Press this button to configure the time bar font. The time bar is the widget "
 "that shows the hours in the Agenda View. This button will open the \"Select "
 "Font\" dialog, allowing you to choose the hour font for the time bar."
 msgstr ""
-"Drücken Sie diesen Knopf, um die Schriftart für die Zeitleiste einzustellen. "
+"Drücken Sie diesen Knopf, um die Schriftart für die Zeitleiste festzulegen. "
 "Die Zeitleiste befindet sich links neben der Terminplanansicht und zeigt die "
 "Stunden des Tages an. Dieser Knopf öffnet einen Dialog zur Schriftauswahl, "
 "in dem Sie die gewünschte Schriftart auswählen können."
@@ -5842,20 +5796,15 @@ msgstr "Ereignis-Symbole in der Monatsansicht anzeigen"
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: settings/korganizer.kcfg:413
-#, fuzzy, kde-format
-#| msgid ""
-#| "Press this button to configure the month View font. This button will open "
-#| "the \"Select Font\" dialog, allowing you to choose the font for the items "
-#| "in the Month View."
+#, kde-format
 msgid ""
 "Press this button to configure the Month View font. This button will open "
 "the \"Select Font\" dialog, allowing you to choose the font for the items in "
 "the Month View."
 msgstr ""
 "Drücken Sie diesen Knopf, um die Schriftart für die Monatsansicht "
-"einzurichten. Dieser Knopf öffnet einen Dialog zur Schriftauswahl, in dem "
-"Sie die gewünschte Schriftart für Einträge in der Monatsansicht auswählen "
-"können."
+"festzulegen. Dieser Knopf öffnet einen Dialog zur Schriftauswahl, in dem Sie "
+"die gewünschte Schriftart für Einträge in der Monatsansicht auswählen können."
 
 #. i18n: ectx: label, entry, group (Fonts)
 #: settings/korganizer.kcfg:416
@@ -5901,20 +5850,16 @@ msgstr ""
 
 #. i18n: ectx: whatsthis, entry, group (Fonts)
 #: settings/korganizer.kcfg:423
-#, fuzzy, kde-format
-#| msgid ""
-#| "Press this button to configure the current-time line font. This button "
-#| "will open the \"Select Font\" dialog, allowing you to choose the font for "
-#| "the current-time line in the agenda view."
+#, kde-format
 msgid ""
 "Press this button to configure the current-time (Marcus Bains) line font. "
 "This button will open the \"Select Font\" dialog, allowing you to choose the "
 "font for the current-time line in the Agenda View."
 msgstr ""
 "Drücken Sie diesen Knopf, um die Schriftart für die Anzeige der aktuellen "
-"Zeit einzustellen. Dieser Knopf öffnet einen Dialog zur Schriftauswahl, in "
-"dem Sie die gewünschte Schriftart für die Zeitanzeige in der "
-"Terminplanansicht auswählen können."
+"Zeit (Marcus-Bains-Linie) einzustellen. Dieser Knopf öffnet einen Dialog zur "
+"Schriftauswahl, in dem Sie die gewünschte Schriftart für die Zeitanzeige in "
+"der Terminplanansicht auswählen können."
 
 #. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
 #: settings/korganizer.kcfg:436
