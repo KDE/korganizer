@@ -496,6 +496,29 @@
     <release version="6.9.40" type="snapshot">
       <description>
         <p>Features</p>
+        <p xml:lang="ar">الميزات</p>
+        <p xml:lang="bg">Функции</p>
+        <p xml:lang="ca">Característiques</p>
+        <p xml:lang="ca-valencia">Característiques</p>
+        <p xml:lang="cs">Vlastnosti</p>
+        <p xml:lang="es">Funcionalidades</p>
+        <p xml:lang="fi">Ominaisuuksia</p>
+        <p xml:lang="fr">Fonctionnalités</p>
+        <p xml:lang="he">יכולות</p>
+        <p xml:lang="ia">Characteristicas</p>
+        <p xml:lang="it">Funzionalità</p>
+        <p xml:lang="ka">თვისებები</p>
+        <p xml:lang="nl">Mogelijkheden</p>
+        <p xml:lang="pt-BR">Recursos</p>
+        <p xml:lang="ru">Возможности</p>
+        <p xml:lang="sk">Funkcie</p>
+        <p xml:lang="sl">Zmožnosti</p>
+        <p xml:lang="sv">Funktioner</p>
+        <p xml:lang="tr">Özellikler</p>
+        <p xml:lang="ug">ئىقتىدار</p>
+        <p xml:lang="uk">Можливості</p>
+        <p xml:lang="uz">Xususiyatlari</p>
+        <p xml:lang="zh-CN">程序功能</p>
         <ul>
           <li>Agenda View: The agenda grid lines styles are now configurable: they can be drawn in any color and in solid, dotted or dashed styles; or they can be hidden completely in the view.  See the Views-&gt;Agenda View settings.</li>
         </ul>
