@@ -19,14 +19,14 @@ msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:09+0000\n"
-"PO-Revision-Date: 2026-10-27 16:17+0100\n"
-"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-12-14 14:59+0100\n"
+"Last-Translator: Freek de Kruijf <f.de.kruijf@gmail.com>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.04.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -2300,7 +2300,7 @@ msgid ""
 "Check this box if you do not want to receive reminders from items associated "
 "with this calendar."
 msgstr ""
-"Selecteer dit keuzevakje als u geen herinneringen vanuit deze agenda wilt "
+"Activeer dit keuzevakje als u geen herinneringen vanuit deze agenda wilt "
 "krijgen."
 
 #: collectiongeneralpage.cpp:53
@@ -2320,7 +2320,7 @@ msgstr "Een aangepast pictogram instellen"
 msgctxt "@info:whatsthis"
 msgid "Check this box if you want to set a custom icon for this folder."
 msgstr ""
-"Selecteer dit keuzevakje als u een aangepast pictogram voor deze map wilt "
+"Activeer dit keuzevakje als u een aangepast pictogram voor deze map wilt "
 "instellen."
 
 #. i18n: ectx: Menu (file)
@@ -2759,7 +2759,7 @@ msgstr "Alleen gebeurtenissen voor vandaag tonen"
 #, kde-format
 msgid "Check this box if you want to see events occurring on this date only."
 msgstr ""
-"Selecteer dit keuzevakje om gebeurtenissen te zien die alleen op deze datum "
+"Activeer dit keuzevakje om gebeurtenissen te zien die alleen op deze datum "
 "plaatsvinden."
 
 #. i18n: ectx: property (text), widget (QRadioButton, mDateTodayButton)
@@ -2783,7 +2783,7 @@ msgid ""
 "Check this box if you want to see events that start sometime during the next "
 "31 days."
 msgstr ""
-"Selecteer dit keuzevakje om gebeurtenissen te zien die starten ergens in de "
+"Activeer dit keuzevakje om gebeurtenissen te zien die starten ergens in de "
 "volgende 31 dagen."
 
 #. i18n: ectx: property (text), widget (QRadioButton, mDateMonthButton)
@@ -3203,8 +3203,7 @@ msgstr "Alleen taken met een gereeddatum vandaag tonen"
 #, kde-format
 msgid "Check this box if you want to see To-dos due on this date only."
 msgstr ""
-"Selecteer dit keuzevakje als u taken wilt zien met deze datum als "
-"gereeddatum."
+"Activeer dit keuzevakje als u taken wilt zien met deze datum als gereeddatum."
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mDateMonthButton)
 #: kontactplugin/korganizer/todosummaryconfig_base.ui:44
@@ -3235,7 +3234,7 @@ msgid ""
 "Check this box if you want specify the number of days in the future for "
 "pending To-dos."
 msgstr ""
-"Selecteer dit keuzevakje als u het aantal dagen in de toekomst wilt "
+"Activeer dit keuzevakje als u het aantal dagen in de toekomst wilt "
 "specificeren voor nog lopende taken."
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, mCustomDays)
@@ -3273,7 +3272,7 @@ msgid ""
 "Check this box if you do not want to see To-dos that have already been "
 "completed."
 msgstr ""
-"Selecteer dit keuzevakje als u geen taken wilt zien die al zijn voltooid."
+"Activeer dit keuzevakje als u geen taken wilt zien die al zijn voltooid."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mHideCompletedBox)
 #: kontactplugin/korganizer/todosummaryconfig_base.ui:145
@@ -3292,7 +3291,7 @@ msgstr "Taken zonder een gereeddatum verbergen"
 #, kde-format
 msgid "Check this box if you do not want to see open-ended To-dos."
 msgstr ""
-"Selecteer dit keuzevakje als u geen taken wilt zien met een open eind zijn."
+"Activeer dit keuzevakje als u geen taken wilt zien met een open eind zijn."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mHideOpenEndedBox)
 #: kontactplugin/korganizer/todosummaryconfig_base.ui:161
@@ -3313,8 +3312,8 @@ msgid ""
 "Check this box if you do not want to see To-dos with a start date in the "
 "future."
 msgstr ""
-"Selecteer dit keuzevakje als u geen taken wilt zien die op een de "
-"toekomstige datum beginnen."
+"Activeer dit keuzevakje als u geen taken wilt zien die op een de toekomstige "
+"datum beginnen."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mHideUnstartedBox)
 #: kontactplugin/korganizer/todosummaryconfig_base.ui:177
@@ -3335,8 +3334,8 @@ msgid ""
 "Check this box if you do not want to see To-dos that have been started but "
 "are not yet completed."
 msgstr ""
-"Selecteer dit keuzevakje als u geen taken wilt zien waaraan is begonnen, "
-"maar die nog niet gereed zijn."
+"Activeer dit keuzevakje als u geen taken wilt zien waaraan is begonnen, maar "
+"die nog niet gereed zijn."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mHideInProgressBox)
 #: kontactplugin/korganizer/todosummaryconfig_base.ui:190
@@ -3357,7 +3356,7 @@ msgid ""
 "Check this box if you do not want to see To-dos that are past their due date "
 "but have not yet been completed."
 msgstr ""
-"Selecteer dit keuzevakje als u geen taken wilt zien die achterlopen op de "
+"Activeer dit keuzevakje als u geen taken wilt zien die achterlopen op de "
 "gereeddatum en dus nog niet gereed zijn."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mHideOverdueBox)
@@ -3515,8 +3514,8 @@ msgid ""
 "Check this box if you want to see special occasions occurring on this date "
 "only."
 msgstr ""
-"Selecteer dit keuzevakje als u alleen speciale gelegenheden die op deze "
-"datum gebeuren wilt zien."
+"Activeer dit keuzevakje als u alleen speciale gelegenheden die op deze datum "
+"gebeuren wilt zien."
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, mDateMonthButton)
 #: kontactplugin/specialdates/sdsummaryconfig_base.ui:44
@@ -3547,7 +3546,7 @@ msgid ""
 "Check this box if you want to specify the number of days in the future for "
 "upcoming special occasions."
 msgstr ""
-"Selecteer dit keuzevakje om het aantal dagen in de toekomst te specificeren "
+"Activeer dit keuzevakje om het aantal dagen in de toekomst te specificeren "
 "voor komende speciale gelegenheden."
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, mCustomDays)
@@ -4297,32 +4296,31 @@ msgstr " pixels"
 #, kde-format
 msgctxt "@title:group"
 msgid "Grid Lines"
-msgstr ""
+msgstr "Roosterlijnen"
 
 #: prefs/koprefsdialogviews.cpp:152
-#, fuzzy, kde-format
-#| msgid "Hour size"
+#, kde-format
 msgctxt "@label"
 msgid "Hour lines:"
-msgstr "Hoogte uurrijen"
+msgstr "Uurlijnen:"
 
 #: prefs/koprefsdialogviews.cpp:153
 #, kde-format
 msgctxt "@label"
 msgid "Half-hour lines:"
-msgstr ""
+msgstr "Half-uurlijnen:"
 
 #: prefs/koprefsdialogviews.cpp:156
 #, kde-format
 msgctxt "@label"
 msgid "Lines between days:"
-msgstr ""
+msgstr "Lijnen tussen dagen:"
 
 #: prefs/koprefsdialogviews.cpp:157
 #, kde-format
 msgctxt "@label"
 msgid "Lines in working hours:"
-msgstr ""
+msgstr "Lijnen in werkuren:"
 
 #: prefs/koprefsdialogviews.cpp:176
 #, kde-format
@@ -4393,7 +4391,7 @@ msgstr "Altijd bevestigen bij verwijderen"
 #, kde-format
 msgid "Check this box to display a confirmation dialog when deleting items."
 msgstr ""
-"Selecteer dit keuzevakje wanneer u een bevestiging wilt wanneer iets wordt "
+"Activeer dit keuzevakje wanneer u een bevestiging wilt wanneer iets wordt "
 "verwijderd."
 
 #. i18n: ectx: label, entry (Destination), group (Save Settings)
@@ -4555,7 +4553,7 @@ msgid ""
 "Check this box to display summary tooltips when hovering the mouse over an "
 "event or a to-do."
 msgstr ""
-"Selecteer dit keuzevakje voor een tekstballon met een korte beschrijving "
+"Activeer dit keuzevakje voor een tekstballon met een korte beschrijving "
 "wanneer u de muisaanwijzer boven een afspraak of taak houdt."
 
 #. i18n: ectx: label, entry, group (General View)
@@ -4577,7 +4575,7 @@ msgid ""
 "Check this box so that to-dos will use tag colors and not colors specific to "
 "their due, due today or overdue state"
 msgstr ""
-"Selecteer dit keuzevakje zodat voor taken gebruik wordt gemaakt van "
+"Activeer dit keuzevakje zodat voor taken gebruik wordt gemaakt van "
 "tagkleuren in plaats van de kleurinstellingen specifiek voor hun "
 "voltooiingstoestand"
 
@@ -4627,7 +4625,7 @@ msgid ""
 "bold typeface in the Date Navigator, or uncheck it to give more prominence "
 "to other (non daily recurring) incidences."
 msgstr ""
-"Selecteer dit keuzevakje om dagelijks herhaalde afspraken met een vet "
+"Activeer dit keuzevakje om dagelijks herhaalde afspraken met een vet "
 "lettertype te markeren in de datumnavigator. U kunt deze optie ook uit laten "
 "staan om andere (niet dagelijkse) afspraken wat prominenter te laten zijn."
 
@@ -4653,7 +4651,7 @@ msgid ""
 "typeface in the Date Navigator, or uncheck it to give more prominence to "
 "other (non weekly recurring) events."
 msgstr ""
-"Selecteer dit keuzevakje om wekelijks herhaalde afspraken met een vet "
+"Activeer dit keuzevakje om wekelijks herhaalde afspraken met een vet "
 "lettertype te markeren in de datumnavigator. U kunt deze optie ook uit laten "
 "staan om andere (niet wekelijkse) afspraken wat prominenter te laten zijn."
 
@@ -4678,7 +4676,7 @@ msgid ""
 "Check this box to show the days containing to-dos in bold typeface in the "
 "Date Navigator when in Todo View."
 msgstr ""
-"Selecteer dit keuzevakje om in het takenoverzicht de dagen met taken met een "
+"Activeer dit keuzevakje om in het takenoverzicht de dagen met taken met een "
 "vet lettertype te tonen in de datumnavigator."
 
 #. i18n: ectx: label, entry (HighlightJournals), group (General View)
@@ -4702,7 +4700,7 @@ msgid ""
 "Check this box to show the days containing journals in bold typeface in the "
 "Date Navigator when in Journal View."
 msgstr ""
-"Selecteer dit keuzevakje om in het journalenoverzicht de dagen met journalen "
+"Activeer dit keuzevakje om in het journalenoverzicht de dagen met journalen "
 "met een vet lettertype te tonen in de datumnavigator."
 
 #. i18n: ectx: label, entry (WeekNumbersShow), group (General View)
@@ -4786,7 +4784,7 @@ msgid ""
 "Check this box to display icons (alarm, recursion, etc.) in Agenda View "
 "items."
 msgstr ""
-"Selecteer dit keuzevakje als u pictogrammen (herinnering, herhaling, etc) in "
+"Activeer dit keuzevakje als u pictogrammen (herinnering, herhaling, etc) in "
 "de agendaweergaven wilt laten weergeven."
 
 #. i18n: ectx: tooltip, entry (EnableAgendaItemIcons), group (Agenda View)
@@ -4880,8 +4878,8 @@ msgid ""
 "you can change the background color used for this option on the Colors "
 "configuration page. Look for the \"Busy days background color\" setting."
 msgstr ""
-"Kies dit als u wilt dat dagen met minstens een afspraak voor de gehele dag, "
-"in uw maandoverzicht met een andere achtergrondkleur als bezet worden "
+"Activeer dit als u wilt dat dagen met minstens een afspraak voor de gehele "
+"dag, in uw maandoverzicht met een andere achtergrondkleur als bezet worden "
 "gemarkeerd. U kunt de achtergrondkleur ook instellen in de pagina voor "
 "kleuren in de instellingen. Zoek naar de instelling: \"Achtergrondkleur van "
 "bezette dagen\"."
@@ -4897,8 +4895,7 @@ msgstr "Taken tonen"
 #: settings/korganizer.kcfg:159
 #, kde-format
 msgid "Check this box to display to-dos in the Agenda View."
-msgstr ""
-"Selecteer dit keuzevakje voor het tonen van taken in de agendaweergave."
+msgstr "Activeer dit keuzevakje voor het tonen van taken in de agendaweergave."
 
 #. i18n: ectx: tooltip, entry (ShowTodosAgendaView), group (Agenda View)
 #: settings/korganizer.kcfg:160
@@ -4941,7 +4938,7 @@ msgid ""
 "Check this box if you want to show seconds on the current-time (Marcus "
 "Bains) line. Depending on your locale, the timezone will also be displayed."
 msgstr ""
-"Selecteer dit keuzevakje om seconden te tonen op de actuele tijdlijn (Marcus "
+"Activeer dit keuzevakje om seconden te tonen op de actuele tijdlijn (Marcus "
 "Bain). Afhankelijk van uw taalcode zal de tijdzone ook getoond worden."
 
 #. i18n: ectx: tooltip, entry (MarcusBainsShowSeconds), group (Agenda View)
@@ -4967,10 +4964,10 @@ msgid ""
 "time range in the daily and weekly view. To select a time range, drag the "
 "mouse from the start time to the end time of the event you are about to plan."
 msgstr ""
-"Selecteer dit keuzevakje om de afspraakbewerker automatisch te openen "
-"wanneer u een tijdbereik selecteert in de dagelijkse of wekelijkse "
-"agendaweergave.U kunt een tijdbereik selecteren door met de muis te slepen "
-"vanaf de begintijd tot de eindtijd van de afspraak die u wilt plannen."
+"Activeer dit keuzevakje om de afspraakbewerker automatisch te openen wanneer "
+"u een tijdbereik selecteert in de dagelijkse of wekelijkse agendaweergave.U "
+"kunt een tijdbereik selecteren door met de muis te slepen vanaf de begintijd "
+"tot de eindtijd van de afspraak die u wilt plannen."
 
 #. i18n: ectx: tooltip, entry (SelectionStartsEditor), group (Agenda View)
 #: settings/korganizer.kcfg:178
@@ -5184,7 +5181,7 @@ msgstr "Pictogrammen tonen in maandweergave"
 msgid ""
 "Check this box to display icons (alarm, recursion, etc.) in Month View items."
 msgstr ""
-"Selecteer dit keuzevakje als u pictogrammen (herinnering, herhaling, etc) in "
+"Activeer dit keuzevakje als u pictogrammen (herinnering, herhaling, etc) in "
 "de maandweergave wilt laten weergeven."
 
 #. i18n: ectx: tooltip, entry (EnableMonthItemIcons), group (Month View)
@@ -5226,7 +5223,7 @@ msgstr "De starttijd en de eindtijd in de items in de maandweergave tonen"
 #, kde-format
 msgid "Check this box to display the start and end times in Month View items."
 msgstr ""
-"Selecteer dit keuzevakje om de starttijd en de eindtijd in de items van de "
+"Activeer dit keuzevakje om de starttijd en de eindtijd in de items van de "
 "maandweergave te tonen."
 
 #. i18n: ectx: tooltip, entry (ShowEndTimeInMonthView), group (Month View)
@@ -5245,8 +5242,8 @@ msgid ""
 "Colors configuration page. Look for the \"Busy days background color\" "
 "setting."
 msgstr ""
-"Kies dit als u wilt dat dagen met minstens één afspraak voor de gehele dag, "
-"in het maandoverzicht met een andere achtergrondkleur als bezet worden "
+"Activeer dit als u wilt dat dagen met minstens één afspraak voor de gehele "
+"dag, in het maandoverzicht met een andere achtergrondkleur als bezet worden "
 "gemarkeerd. U kunt de achtergrondkleur ook instellen in de pagina voor "
 "kleuren in de instellingen. Zoek naar de instelling: \"Achtergrondkleur van "
 "bezette dagen\"."
@@ -5256,8 +5253,7 @@ msgstr ""
 #, kde-format
 msgid "Check this box to display to-dos in the Month View."
 msgstr ""
-"Selecteer dit keuzevakje als u taken in de maandweergave wilt laten "
-"weergeven."
+"Activeer dit keuzevakje als u taken in de maandweergave wilt laten weergeven."
 
 #. i18n: ectx: tooltip, entry (ShowTodosMonthView), group (Month View)
 #: settings/korganizer.kcfg:258
@@ -5422,10 +5418,10 @@ msgid ""
 "but other widgets, such as the date navigator, the item details and the "
 "calendars list, will not be displayed."
 msgstr ""
-"Selecteer deze optie om het volledige KOrganizer-venster te gebruiken voor "
-"de maanweergave. Daar is dan meer ruimte voor beschikbaar, maar andere "
-"zaken, zoals de datumnavigator, taakdetails, en de lijst van agenda's worden "
-"niet weergegeven."
+"Activeer deze optie om het volledige KOrganizer-venster te gebruiken voor de "
+"maanweergave. Daar is dan meer ruimte voor beschikbaar, maar andere zaken, "
+"zoals de datumnavigator, taakdetails, en de lijst van agenda's worden niet "
+"weergegeven."
 
 #. i18n: ectx: label, entry, group (Todo View)
 #: settings/korganizer.kcfg:316
@@ -5449,7 +5445,7 @@ msgid ""
 "Check this box if you want all completed to-dos to be always grouped at the "
 "bottom of the to-do list."
 msgstr ""
-"Selecteer dit keuzevakje als u wilt dat alle voltooide taken onder aan de "
+"Activeer dit keuzevakje als u wilt dat alle voltooide taken onder aan de "
 "lijst gegroepeerd worden weergegeven."
 
 #. i18n: ectx: label, entry, group (Todo View)
@@ -5467,8 +5463,8 @@ msgid ""
 "list view, but other widgets, such as the Date Navigator, the to-do details "
 "and the calendars list, will not be displayed."
 msgstr ""
-"Selecteer deze optie om het volledige KOrganizer-venster te gebruiken voor "
-"de takenlijstweergave. Daar is dan meer ruimte voor beschikbaar, maar andere "
+"Activeer deze optie om het volledige KOrganizer-venster te gebruiken voor de "
+"takenlijstweergave. Daar is dan meer ruimte voor beschikbaar, maar andere "
 "zaken, zoals de datumnavigator, taakdetails, en de lijst van agenda's worden "
 "niet weergegeven."
 
@@ -5493,7 +5489,7 @@ msgid ""
 "Check this box if you want to see all your to-dos in a flat list instead of "
 "being arranged in a hierarchical tree."
 msgstr ""
-"Selecteer dit keuzevakje als u alle taken wilt zien in een platte lijst en "
+"Activeer dit keuzevakje als u alle taken wilt zien in een platte lijst en "
 "niet in een hiërarchische boomstructuur."
 
 #. i18n: ectx: label, entry, group (Todo View)
@@ -5517,7 +5513,7 @@ msgid ""
 "Check this box to record the completion of a to-do in a new entry of your "
 "journal automatically."
 msgstr ""
-"Wanneer u dit keuzevakje selecteert wordt het voltooien van een taak "
+"Wanneer u dit keuzevakje activeert wordt het voltooien van een taak "
 "automatisch in uw journaal geregistreerd."
 
 #. i18n: ectx: label, entry, group (Colors)
@@ -5617,17 +5613,17 @@ msgstr "uSelecteer hier de kleur voor de werkuren in de agendaweergave."
 
 #. i18n: ectx: label, entry (AgendaGridCustomLines), group (Colors)
 #: settings/korganizer.kcfg:367
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "&Use custom icon:"
+#, kde-format
 msgid "Use custom grid lines"
-msgstr "&Aangepast pictogram gebruiken:"
+msgstr "Aangepast roosterlijnen gebruiken"
 
 #. i18n: ectx: tooltip, entry (AgendaGridCustomLines), group (Colors)
 #: settings/korganizer.kcfg:368
 #, kde-format
 msgid "Use your own colors and styles for the Agenda View grid lines"
 msgstr ""
+"Gebruik uw eigen kleuren en stijlen voor de roosterlijnen in de "
+"agendeweergave"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridCustomLines), group (Colors)
 #: settings/korganizer.kcfg:369
@@ -5637,45 +5633,42 @@ msgid ""
 "separator and working hours lines of the Agenda View. When unchecked, the "
 "grid lines are derived from the system text color."
 msgstr ""
+"Activeer dit selectievakje om de kleur en stijl te kiezen voor de lijnen die "
+"in de agendeweergave de uren, halve uren, dagafscheidingen en werkuren "
+"markeren. Indien uitgeschakeld, worden de rasterlijnen afgeleid van de "
+"tekstkleur van het systeem."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:373
-#, fuzzy, kde-format
-#| msgid "Holiday color"
+#, kde-format
 msgid "Hour line color"
-msgstr "Feestdagkleur"
+msgstr "Kleur van uurlijn"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:374
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View working "
-#| "hours grid"
+#, kde-format
 msgid "When using custom grid lines, set the color of the hour lines"
 msgstr ""
-"Bij geen gebruik van systeemkleuren stel de kleur in voor het werkurenraster "
-"van de agendaweergave"
+"Stel bij gebruik van aangepaste rasterlijnen de kleur van de uurlijnen in"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:375
-#, fuzzy, kde-format
-#| msgid "Select the working hours color for the Agenda View here."
+#, kde-format
 msgid "Select the color of the hour lines in the Agenda View."
-msgstr "uSelecteer hier de kleur voor de werkuren in de agendaweergave."
+msgstr "Selecteer de kleur van de uurlijnen in de agendaweergave."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:379
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Print Style"
+#, kde-format
 msgid "Hour line style"
-msgstr "Afdrukstijl"
+msgstr "Stijl van uurlijn"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:380
 #, kde-format
 msgid "When using custom grid lines, set the style of the hour lines"
 msgstr ""
+"Stel bij gebruik van aangepaste rasterlijnen de stijl van de uurlijnen in"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:381
@@ -5684,17 +5677,17 @@ msgid ""
 "Select how the hour lines in the Agenda View are drawn: solid, dashed, "
 "dotted, dash-dotted, or not at all."
 msgstr ""
+"Selecteer hoe de uurlijnen in de agendeweergave worden getekend: "
+"doorgetrokken, gestreept, gestippeld, streep-gestippeld of helemaal niet."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:384 settings/korganizer.kcfg:413
 #: settings/korganizer.kcfg:442
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Holiday"
+#, kde-format
 msgid "Solid"
-msgstr "Feestdag"
+msgstr "Doorgetrokken"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
@@ -5703,7 +5696,7 @@ msgstr "Feestdag"
 #: settings/korganizer.kcfg:445
 #, kde-format
 msgid "Dashed"
-msgstr ""
+msgstr "Streepjes"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
@@ -5712,7 +5705,7 @@ msgstr ""
 #: settings/korganizer.kcfg:448
 #, kde-format
 msgid "Dotted"
-msgstr ""
+msgstr "Gestippeld"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
@@ -5721,7 +5714,7 @@ msgstr ""
 #: settings/korganizer.kcfg:451
 #, kde-format
 msgid "Dash-dotted"
-msgstr ""
+msgstr "Streep-gestippeld"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
@@ -5730,44 +5723,41 @@ msgstr ""
 #: settings/korganizer.kcfg:454
 #, kde-format
 msgid "Hidden"
-msgstr ""
+msgstr "Verborgen"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:402
-#, fuzzy, kde-format
-#| msgid "Holiday color"
+#, kde-format
 msgid "Half-hour line color"
-msgstr "Feestdagkleur"
+msgstr "Kleur van half-uurlijn"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:403
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View working "
-#| "hours grid"
+#, kde-format
 msgid "When using custom grid lines, set the color of the half-hour lines"
 msgstr ""
-"Bij geen gebruik van systeemkleuren stel de kleur in voor het werkurenraster "
-"van de agendaweergave"
+"Stel bij gebruik van aangepaste rasterlijnen de kleur van de half-uurlijnen "
+"in"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:404
-#, fuzzy, kde-format
-#| msgid "Select the working hours color for the Agenda View here."
+#, kde-format
 msgid "Select the color of the half-hour lines in the Agenda View."
-msgstr "uSelecteer hier de kleur voor de werkuren in de agendaweergave."
+msgstr "Selecteer de kleur van de half-uurlijnen in de agendaweergave."
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:408
 #, kde-format
 msgid "Half-hour line style"
-msgstr ""
+msgstr "Stijl van half-uurlijn"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:409
 #, kde-format
 msgid "When using custom grid lines, set the style of the half-hour lines"
 msgstr ""
+"Stel bij gebruik van aangepaste rasterlijnen de stijl van de half-uurlijnen "
+"in"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:410
@@ -5776,40 +5766,37 @@ msgid ""
 "Select how the half-hour lines in the Agenda View are drawn: solid, dashed, "
 "dotted, dash-dotted, or not at all."
 msgstr ""
+"Selecteer hoe de half-uurlijnen in de agendeweergave worden getekend: "
+"doorgetrokken, gestreept, gestippeld, streep-gestippeld of helemaal niet."
 
 #. i18n: ectx: label, entry (AgendaGridDayLineColor), group (Colors)
 #: settings/korganizer.kcfg:431
 #, kde-format
 msgid "Day separator line color"
-msgstr ""
+msgstr "Lijnkleur van dagscheiding"
 
 #. i18n: ectx: tooltip, entry (AgendaGridDayLineColor), group (Colors)
 #: settings/korganizer.kcfg:432
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View background"
+#, kde-format
 msgid ""
 "When using custom grid lines, set the color of the vertical lines between "
 "days"
 msgstr ""
-"Gij geen gebruik van systeemkleuren stel de kleur in voor de "
-"achtergrondkleurvan de agendaweergave"
+"Bij gebruik van aangepaste roosterlijnen, stel de kleur in voor de verticale "
+"lijnen tussen dagen"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridDayLineColor), group (Colors)
 #: settings/korganizer.kcfg:433
-#, fuzzy, kde-format
-#| msgctxt "@info:whatsthis"
-#| msgid "Select this option to show a week at a time in Agenda View."
+#, kde-format
 msgid "Select the color of the vertical lines between days in the Agenda View."
 msgstr ""
-"Deze optie selecteren om slechts een week per keer in Agendaweergave te "
-"tonen."
+"Selecteer de kleur van de verticale lijnen tussen dagen in de agendaweergave."
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:437
 #, kde-format
 msgid "Day separator line style"
-msgstr ""
+msgstr "Lijnstijl van dagscheiding"
 
 #. i18n: ectx: tooltip, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:438
@@ -5818,6 +5805,8 @@ msgid ""
 "When using custom grid lines, set the style of the vertical lines between "
 "days"
 msgstr ""
+"Bij gebruik van aangepaste roosterlijnen, stel de stijl in voor de verticale "
+"lijnen tussen dagen"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:439
@@ -5826,26 +5815,25 @@ msgid ""
 "Select how the vertical lines between days in the Agenda View are drawn: "
 "solid, dashed, dotted, dash-dotted, or not at all."
 msgstr ""
+"Selecteer hoe de verticale lijnen tussen dagen in de agendeweergave worden "
+"getekend: doorgetrokken, gestreept, gestippeld, streep-gestippeld of "
+"helemaal niet."
 
 #. i18n: ectx: label, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: settings/korganizer.kcfg:460
-#, fuzzy, kde-format
-#| msgid "Working hours color"
+#, kde-format
 msgid "Working hours line color"
-msgstr "Kleur voor werkuren"
+msgstr "Lijnkleur voor werkuren"
 
 #. i18n: ectx: tooltip, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: settings/korganizer.kcfg:461
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View working "
-#| "hours grid"
+#, kde-format
 msgid ""
 "When using custom grid lines, set the color of the hour and half-hour lines "
 "inside working hours"
 msgstr ""
-"Bij geen gebruik van systeemkleuren stel de kleur in voor het werkurenraster "
-"van de agendaweergave"
+"Stel bij gebruik van aangepaste roosterlijnen de kleur in voor de lijnen die "
+"de uren en halve uren binnen de werktijden markeren."
 
 #. i18n: ectx: whatsthis, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: settings/korganizer.kcfg:462
@@ -5854,6 +5842,9 @@ msgid ""
 "Select the color of the hour and half-hour lines inside the working hours of "
 "the Agenda View. They keep the hour and half-hour line styles."
 msgstr ""
+"Selecteer de kleur van de uur- en half-uurlijnen binnen de werkuren in de "
+"agendeweergave. De lijnstijlen voor de uren en halve uren blijven hierbij "
+"behouden."
 
 #. i18n: ectx: label, entry, group (Colors)
 #: settings/korganizer.kcfg:466
@@ -6322,7 +6313,7 @@ msgid ""
 "as the Kolab2 server taking care of publishing your Free/Busy information "
 "and manages the access to it from other users."
 msgstr ""
-"Selecteer dit vakje om uw vrij/bezetinformatie automatisch te uploaden.\n"
+"Activeer dit vakje om uw vrij/bezetinformatie automatisch te uploaden.\n"
 "Het is mogelijk deze optie over te slaan of uw vrij/bezetinformatie te "
 "uploaden of te e-mailen via het menu Planning in KOrganizer.\n"
 "Opmerking: Wanneer KOrganizer als KDE Kolab-client fungeert is dit niet "
@@ -6453,7 +6444,7 @@ msgid ""
 "For security reasons, it is not recommended to store your password in the "
 "configuration file."
 msgstr ""
-"Selecteer dit vakje zodat KOrganizer uw wachtwoord onthoudt. Hierdoor zal er "
+"Activeer dit vakje zodat KOrganizer uw wachtwoord onthoudt. Hierdoor zal er "
 "niet telkens om een wachtwoord worden gevraagd bij het uploaden van vrij/"
 "bezetinformatie.\n"
 "Uit veiligheidsoverwegingen is het niet verstandig om uw wachtwoord in het "
@@ -6502,7 +6493,7 @@ msgid ""
 "automatically. Note that you have to fill the correct server information to "
 "make this possible."
 msgstr ""
-"Selecteer dit vakje om de vrij/bezetinformatie van anderen automatisch op te "
+"Activeer dit vakje om de vrij/bezetinformatie van anderen automatisch op te "
 "halen. U moet wel de juiste serverinformatie opgeven om dit mogelijk te "
 "maken."
 
@@ -6530,11 +6521,11 @@ msgid ""
 "busy file in the format user.ifb (for example joe.ifb). Ask the server "
 "Administrator if you are not sure about how to configure this option."
 msgstr ""
-"Selecteer dit keuzevakje om een vrij/bezet-bestand op te halen in het "
-"formaat \"gebruiker@domein.ifb\" (bijvoorbeeld jan@voorbeeld.net.ifb). "
-"Anders wordt een vrij/bezet-bestand opgehaald in het formaat: gebruiker.ifb "
-"(bijvoorbeeld jan.ifb). Neem contact op met de beheerder van de server "
-"wanneer u niet precies weet hoe u deze optie moet instellen."
+"Activeer dit keuzevakje om een vrij/bezet-bestand op te halen in het formaat "
+"\"gebruiker@domein.ifb\" (bijvoorbeeld jan@voorbeeld.net.ifb). Anders wordt "
+"een vrij/bezet-bestand opgehaald in het formaat: gebruiker.ifb (bijvoorbeeld "
+"jan.ifb). Neem contact op met de beheerder van de server wanneer u niet "
+"precies weet hoe u deze optie moet instellen."
 
 #. i18n: ectx: property (text), widget (QCheckBox, fullDomainRetrieval)
 #: ui/kogroupwareprefspage.ui:388
@@ -6644,7 +6635,7 @@ msgid ""
 "Check this box if you want to search for events that match the search "
 "pattern and have start dates or end dates in the given date range."
 msgstr ""
-"Selecteer dit keuzevakje als u naar gebeurtenissen wilt zoeken volgens "
+"Activeer dit keuzevakje als u naar gebeurtenissen wilt zoeken volgens "
 "bepaalde criteria, met start- en einddata in het gegeven datumbereik."
 
 #. i18n: ectx: property (text), widget (QCheckBox, eventsCheck)
@@ -6666,7 +6657,7 @@ msgid ""
 "Check this box if you want to search for journal entries that match the "
 "search pattern and have start dates in the given date range."
 msgstr ""
-"Selecteer dit keuzevakje om naar journaalingangen te zoeken volgens bepaalde "
+"Activeer dit keuzevakje om naar journaalingangen te zoeken volgens bepaalde "
 "criteria, en met start- en einddata in het gegeven datumbereik."
 
 #. i18n: ectx: property (text), widget (QCheckBox, journalsCheck)
@@ -6688,7 +6679,7 @@ msgid ""
 "Check this box if you want to search for to-dos that match the search "
 "pattern and have due dates in the given date range."
 msgstr ""
-"Selecteer dit keuzevakje om naar taken te zoeken volgens bepaalde criteria, "
+"Activeer dit keuzevakje om naar taken te zoeken volgens bepaalde criteria, "
 "en met data waarop ze moeten zijn gedaan  in het gegeven datumbereik."
 
 #. i18n: ectx: property (text), widget (QCheckBox, todosCheck)
@@ -6713,7 +6704,7 @@ msgstr "Tags gebruiken bij het zoeken."
 #: ui/searchdialog_base.ui:130
 #, kde-format
 msgid "Check this box if you want to match tags against your search pattern."
-msgstr "Selecteer dit keuzevakje indien u tags wilt gebruiken bij het zoeken."
+msgstr "Activeer dit keuzevakje indien u tags wilt gebruiken bij het zoeken."
 
 #. i18n: ectx: property (text), widget (QCheckBox, categoryCheck)
 #: ui/searchdialog_base.ui:133
@@ -6733,7 +6724,7 @@ msgstr "Locaties gebruiken bij het zoeken."
 msgid ""
 "Check this box if you want to match locations against your search pattern."
 msgstr ""
-"Selecteer dit keuzevakje indien u locaties wilt gebruiken bij het zoeken."
+"Activeer dit keuzevakje indien u locaties wilt gebruiken bij het zoeken."
 
 #. i18n: ectx: property (text), widget (QCheckBox, locationCheck)
 #: ui/searchdialog_base.ui:146
@@ -6753,7 +6744,7 @@ msgstr "Beschrijvingen opnemen in uw zoekopdracht"
 msgid ""
 "Check this box if you want to match descriptions against your search pattern."
 msgstr ""
-"Selecteer dit keuzevakje indien u beschrijvingen wilt gebruiken in uw "
+"Activeer dit keuzevakje indien u beschrijvingen wilt gebruiken in uw "
 "zoekopdracht."
 
 #. i18n: ectx: property (text), widget (QCheckBox, descriptionCheck)
@@ -6774,7 +6765,7 @@ msgstr "Samenvattingen opnemen in uw zoekopdracht"
 msgid ""
 "Check this box if you want to match summaries against your search pattern."
 msgstr ""
-"Selecteer dit keuzevakje indien u samenvattingen wilt gebruiken in uw "
+"Activeer dit keuzevakje indien u samenvattingen wilt gebruiken in uw "
 "zoekopdracht."
 
 #. i18n: ectx: property (text), widget (QCheckBox, summaryCheck)
@@ -6795,7 +6786,7 @@ msgstr "Deelnemers opnemen in uw zoekopdracht."
 msgid ""
 "Check this box if you want to match attendees against your search pattern."
 msgstr ""
-"Selecteer dit keuzevakje indien u deelnemers in uw zoekopdracht wilt opnemen."
+"Activeer dit keuzevakje indien u deelnemers in uw zoekopdracht wilt opnemen."
 
 #. i18n: ectx: property (text), widget (QCheckBox, attendeeCheck)
 #: ui/searchdialog_base.ui:188
@@ -6897,7 +6888,7 @@ msgid ""
 "after it, or end during the date range but start before it, will be excluded "
 "from the search results."
 msgstr ""
-"Kies deze optie indien u alleen afspraken zoekt die helemaal binnen de "
+"Activeer deze optie indien u alleen afspraken zoekt die helemaal binnen de "
 "gegeven periode vallen. Afspraken die hier niet helemaal aan voldoen worden "
 "in de zoekresultaten niet weergegeven."
 
@@ -6929,7 +6920,7 @@ msgid ""
 "nor an end date.  If the box is unchecked, only to-dos that have a due date "
 "in the date range will be displayed."
 msgstr ""
-"Kies dit als u naar taken zoekt met een begindatum, een datum waarop die "
+"Activeer dit als u naar taken zoekt met een begindatum, een datum waarop die "
 "moeten worden gedaan, of worden afgemaakt, in de opgegeven periode, of die "
 "noch een  begin-, noch een einddatum hebben. Indien niet gekozen worden "
 "alleen taken gevonden die binnen de opgegeven periode moeten worden gedaan."
