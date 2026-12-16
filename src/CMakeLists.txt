@@ -529,6 +529,7 @@ target_link_libraries(
         korganizer_interfaces
         KPim6::AkonadiCore
         KPim6::AkonadiCalendar
+        KPim6::AkonadiCalendarCore
         KF6::Contacts
         KF6::CalendarCore
         KF6::Holidays

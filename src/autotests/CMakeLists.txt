@@ -65,7 +65,6 @@ ecm_add_test(testtoggletodo.cpp
   LINK_LIBRARIES
     Qt::Test
     KF6::CalendarCore
-    KPim6::IdentityManagementCore
     korganizer_core
     korganizerprivate
 )
