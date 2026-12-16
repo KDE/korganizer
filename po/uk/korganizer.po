@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:09+0000\n"
+"POT-Creation-Date: 2026-12-16 01:04+0000\n"
 "PO-Revision-Date: 2026-12-14 10:23+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -5722,47 +5722,42 @@ msgstr ""
 "показано."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
-#: settings/korganizer.kcfg:384 settings/korganizer.kcfg:413
-#: settings/korganizer.kcfg:442
-#, kde-format
+#: settings/korganizer.kcfg:384
+#, fuzzy, kde-format
+#| msgid "Solid"
+msgctxt "@option draw a solid line at the hour"
 msgid "Solid"
 msgstr "Суцільна"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
-#: settings/korganizer.kcfg:387 settings/korganizer.kcfg:416
-#: settings/korganizer.kcfg:445
-#, kde-format
+#: settings/korganizer.kcfg:387
+#, fuzzy, kde-format
+#| msgid "Dashed"
+msgctxt "@option draw a dashed line at the hour"
 msgid "Dashed"
 msgstr "Штрихова"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
-#: settings/korganizer.kcfg:390 settings/korganizer.kcfg:419
-#: settings/korganizer.kcfg:448
-#, kde-format
+#: settings/korganizer.kcfg:390
+#, fuzzy, kde-format
+#| msgid "Dotted"
+msgctxt "@option draw a dotted line at the hour"
 msgid "Dotted"
 msgstr "Пунктирна"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
-#: settings/korganizer.kcfg:393 settings/korganizer.kcfg:422
-#: settings/korganizer.kcfg:451
-#, kde-format
+#: settings/korganizer.kcfg:393
+#, fuzzy, kde-format
+#| msgid "Dash-dotted"
+msgctxt "@option draw a dash-dotted line at the hour"
 msgid "Dash-dotted"
 msgstr "Штрих-пунктирна"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
-#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
-#: settings/korganizer.kcfg:396 settings/korganizer.kcfg:425
-#: settings/korganizer.kcfg:454
-#, kde-format
+#: settings/korganizer.kcfg:396
+#, fuzzy, kde-format
+#| msgid "Hidden"
+msgctxt "@option do not draw a line at the hour"
 msgid "Hidden"
 msgstr "Прихована"
 
@@ -5808,6 +5803,46 @@ msgstr ""
 "Виберіть, як буде показано лінії півгодин у режимі перегляду порядку "
 "денного: суцільні, штрихові, пунктирні, штрих-пунктирні або їх взагалі не "
 "буде показано."
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: settings/korganizer.kcfg:413
+#, fuzzy, kde-format
+#| msgid "Solid"
+msgctxt "@option draw a solid line at the half-hour"
+msgid "Solid"
+msgstr "Суцільна"
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: settings/korganizer.kcfg:416
+#, fuzzy, kde-format
+#| msgid "Dashed"
+msgctxt "@option draw a dashed line at the half-hour"
+msgid "Dashed"
+msgstr "Штрихова"
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: settings/korganizer.kcfg:419
+#, fuzzy, kde-format
+#| msgid "Dotted"
+msgctxt "@option draw a dotted line at the half-hour"
+msgid "Dotted"
+msgstr "Пунктирна"
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: settings/korganizer.kcfg:422
+#, fuzzy, kde-format
+#| msgid "Dash-dotted"
+msgctxt "@option draw a dash-dotted line at the half-hour"
+msgid "Dash-dotted"
+msgstr "Штрих-пунктирна"
+
+#. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
+#: settings/korganizer.kcfg:425
+#, fuzzy, kde-format
+#| msgid "Hidden"
+msgctxt "@option do not draw a line at the half-hour"
+msgid "Hidden"
+msgstr "Прихована"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineColor), group (Colors)
 #: settings/korganizer.kcfg:431
@@ -5858,6 +5893,46 @@ msgstr ""
 "Виберіть, як буде показано вертикальні лінії між днями у режимі перегляду "
 "порядку денного: суцільні, штрихові, пунктирні, штрих-пунктирні або їх "
 "взагалі не буде показано."
+
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: settings/korganizer.kcfg:442
+#, fuzzy, kde-format
+#| msgid "Solid"
+msgctxt "@option draw a solid vertical day line"
+msgid "Solid"
+msgstr "Суцільна"
+
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: settings/korganizer.kcfg:445
+#, fuzzy, kde-format
+#| msgid "Dashed"
+msgctxt "@option draw a dashed vertical day line"
+msgid "Dashed"
+msgstr "Штрихова"
+
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: settings/korganizer.kcfg:448
+#, fuzzy, kde-format
+#| msgid "Dotted"
+msgctxt "@option draw a dotted vertical day line"
+msgid "Dotted"
+msgstr "Пунктирна"
+
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: settings/korganizer.kcfg:451
+#, fuzzy, kde-format
+#| msgid "Dash-dotted"
+msgctxt "@option draw a dash-dotted vertical day line"
+msgid "Dash-dotted"
+msgstr "Штрих-пунктирна"
+
+#. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
+#: settings/korganizer.kcfg:454
+#, fuzzy, kde-format
+#| msgid "Hidden"
+msgctxt "@option do not draw a solid vertical day line"
+msgid "Hidden"
+msgstr "Прихована"
 
 #. i18n: ectx: label, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: settings/korganizer.kcfg:460
