@@ -521,6 +521,14 @@
         <p xml:lang="zh-CN">程序功能</p>
         <ul>
           <li>Agenda View: The agenda grid lines styles are now configurable: they can be drawn in any color and in solid, dotted or dashed styles; or they can be hidden completely in the view.  See the Views-&gt;Agenda View settings.</li>
+          <li xml:lang="bg">Изглед на дневния ред: Стиловете на линиите на мрежата вече могат да се настройват: те могат да се чертаят във всеки цвят и като плътни, точкови или прекъснати; или да бъдат напълно скрити в изгледа. Вижте настройките в Изгледи -&gt; Изглед на дневния ред.</li>
+          <li xml:lang="ca">Vista d'agenda: els estils de les línies de la quadrícula d'agenda ara són configurables: es poden dibuixar en qualsevol color i en estils continu, puntejats o amb guionets; o es poden ocultar completament a la vista. Vegeu la configuració Vistes-&gt;Vista d'agenda.</li>
+          <li xml:lang="ka">დღის წესრიგის ხედვა: დღის წესრიგის გრადის ხაზების სტილები ახლა კონფიგურირებადია: ისინი შეიძლება დახატოთ ნებისმიერ ფერში და მყარ, წერტილოვან ან წერტილოვან სტილებში; ან შეიძლება მთლიანად დამალული იყოს ხედში. იხილეთ Views-&gt;Agenda View პარამეტრები.</li>
+          <li xml:lang="nl">Agendaweergave: de lijnen in het agendarooster zijn nu naar wens in te stellen: ze kunnen in elke gewenste kleur worden weergegeven en in verschillende stijlen (doorgetrokken, gestippeld of gestreept) of ze kunnen volledig uit het beeld worden verborgen. Zie de instellingen onder Beeld-&gt;Agendaweergave.</li>
+          <li xml:lang="pt-BR">Visão de Agenda: Os estilos das linhas da grade da agenda agora são configuráveis: elas podem ser exibidas em qualquer cor e com traços contínuos, pontilhados ou tracejados; ou podem ser totalmente ocultadas na visualização. Consulte as configurações em Visões -&gt; Visão de Agenda.</li>
+          <li xml:lang="ru">Режим просмотра «Расписание»: теперь можно настраивать линии сетки расписания — задавать им любой цвет и вид (сплошная, пунктирная или штриховая) либо полностью скрывать их. Это делается в параметрах «Режимы просмотра → Расписание».</li>
+          <li xml:lang="sl">Pogled dnevnega reda: Slogi mrežnih črt v pogledu dnevnega reda so zdaj nastavljivi: izrišete jih lahko v poljubni barvi ter kot polne, pikčaste ali črtkane črte, lahko pa jih v tem pogledu tudi povsem skrijete. Glejte nastavitve v razdelku Pogledi -&gt; Pogled dnevnega reda.</li>
+          <li xml:lang="uk">Перегляд порядку денного: у новій версії можна налаштовувати стиль ліній сітки — їх можна показувати будь-яким кольором, суцільними, пунктирними або штриховими лініями, а також повністю приховати. Див. налаштування в розділі Перегляди -&gt; параметри порядку денного.</li>
         </ul>
       </description>
     </release>
