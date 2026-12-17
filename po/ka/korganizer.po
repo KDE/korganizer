@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:04+0000\n"
-"PO-Revision-Date: 2026-12-14 06:12+0100\n"
+"PO-Revision-Date: 2026-12-16 08:26+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -5628,40 +5628,35 @@ msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:384
-#, fuzzy, kde-format
-#| msgid "Solid"
+#, kde-format
 msgctxt "@option draw a solid line at the hour"
 msgid "Solid"
 msgstr "მყარი"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:387
-#, fuzzy, kde-format
-#| msgid "Dashed"
+#, kde-format
 msgctxt "@option draw a dashed line at the hour"
 msgid "Dashed"
 msgstr "დაშტრიხული"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:390
-#, fuzzy, kde-format
-#| msgid "Dotted"
+#, kde-format
 msgctxt "@option draw a dotted line at the hour"
 msgid "Dotted"
 msgstr "წერტილოვანი"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:393
-#, fuzzy, kde-format
-#| msgid "Dash-dotted"
+#, kde-format
 msgctxt "@option draw a dash-dotted line at the hour"
 msgid "Dash-dotted"
 msgstr "შტრიხ-წყვეტილი"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:396
-#, fuzzy, kde-format
-#| msgid "Hidden"
+#, kde-format
 msgctxt "@option do not draw a line at the hour"
 msgid "Hidden"
 msgstr "დამალული"
@@ -5710,40 +5705,35 @@ msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:413
-#, fuzzy, kde-format
-#| msgid "Solid"
+#, kde-format
 msgctxt "@option draw a solid line at the half-hour"
 msgid "Solid"
 msgstr "მყარი"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:416
-#, fuzzy, kde-format
-#| msgid "Dashed"
+#, kde-format
 msgctxt "@option draw a dashed line at the half-hour"
 msgid "Dashed"
 msgstr "დაშტრიხული"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:419
-#, fuzzy, kde-format
-#| msgid "Dotted"
+#, kde-format
 msgctxt "@option draw a dotted line at the half-hour"
 msgid "Dotted"
 msgstr "წერტილოვანი"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:422
-#, fuzzy, kde-format
-#| msgid "Dash-dotted"
+#, kde-format
 msgctxt "@option draw a dash-dotted line at the half-hour"
 msgid "Dash-dotted"
 msgstr "შტრიხ-წყვეტილი"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:425
-#, fuzzy, kde-format
-#| msgid "Hidden"
+#, kde-format
 msgctxt "@option do not draw a line at the half-hour"
 msgid "Hidden"
 msgstr "დამალული"
@@ -5798,40 +5788,35 @@ msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:442
-#, fuzzy, kde-format
-#| msgid "Solid"
+#, kde-format
 msgctxt "@option draw a solid vertical day line"
 msgid "Solid"
 msgstr "მყარი"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:445
-#, fuzzy, kde-format
-#| msgid "Dashed"
+#, kde-format
 msgctxt "@option draw a dashed vertical day line"
 msgid "Dashed"
 msgstr "დაშტრიხული"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:448
-#, fuzzy, kde-format
-#| msgid "Dotted"
+#, kde-format
 msgctxt "@option draw a dotted vertical day line"
 msgid "Dotted"
 msgstr "წერტილოვანი"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:451
-#, fuzzy, kde-format
-#| msgid "Dash-dotted"
+#, kde-format
 msgctxt "@option draw a dash-dotted vertical day line"
 msgid "Dash-dotted"
 msgstr "შტრიხ-წყვეტილი"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:454
-#, fuzzy, kde-format
-#| msgid "Hidden"
+#, kde-format
 msgctxt "@option do not draw a solid vertical day line"
 msgid "Hidden"
 msgstr "დამალული"
