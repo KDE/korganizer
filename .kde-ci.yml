@@ -5,7 +5,6 @@ Dependencies:
   - 'on': ['Linux', 'FreeBSD', 'Windows', 'macOS']
     'require':
       'frameworks/extra-cmake-modules': '@latest-kf6'
-      'graphics/kdiagram': '@latest-kf6'
       'pim/akonadi': '@same'
       'pim/akonadi-calendar': '@same'
       'pim/akonadi-contacts': '@same'
