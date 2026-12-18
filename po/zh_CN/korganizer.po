@@ -4110,11 +4110,10 @@ msgid "Grid Lines"
 msgstr ""
 
 #: prefs/koprefsdialogviews.cpp:152
-#, fuzzy, kde-format
-#| msgid "Hour size"
+#, kde-format
 msgctxt "@label"
 msgid "Hour lines:"
-msgstr "小时大小"
+msgstr ""
 
 #: prefs/koprefsdialogviews.cpp:153
 #, kde-format
@@ -5306,11 +5305,9 @@ msgstr "在此选择日程视图的工作时间颜色。"
 
 #. i18n: ectx: label, entry (AgendaGridCustomLines), group (Colors)
 #: settings/korganizer.kcfg:367
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "&Use custom icon:"
+#, kde-format
 msgid "Use custom grid lines"
-msgstr "使用自定义图标(&U)："
+msgstr ""
 
 #. i18n: ectx: tooltip, entry (AgendaGridCustomLines), group (Colors)
 #: settings/korganizer.kcfg:368
@@ -5335,19 +5332,15 @@ msgstr ""
 
 #. i18n: ectx: tooltip, entry (AgendaGridHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:374
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View working "
-#| "hours grid"
+#, kde-format
 msgid "When using custom grid lines, set the color of the hour lines"
-msgstr "未使用系统颜色时，设置日程视图工作时间网格的颜色"
+msgstr ""
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:375
-#, fuzzy, kde-format
-#| msgid "Select the working hours color for the Agenda View here."
+#, kde-format
 msgid "Select the color of the hour lines in the Agenda View."
-msgstr "在此选择日程视图的工作时间颜色。"
+msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:379
@@ -5371,12 +5364,10 @@ msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:384
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Holiday"
+#, kde-format
 msgctxt "@option draw a solid line at the hour"
 msgid "Solid"
-msgstr "假日"
+msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:387
@@ -5414,19 +5405,15 @@ msgstr ""
 
 #. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:403
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View working "
-#| "hours grid"
+#, kde-format
 msgid "When using custom grid lines, set the color of the half-hour lines"
-msgstr "未使用系统颜色时，设置日程视图工作时间网格的颜色"
+msgstr ""
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:404
-#, fuzzy, kde-format
-#| msgid "Select the working hours color for the Agenda View here."
+#, kde-format
 msgid "Select the color of the half-hour lines in the Agenda View."
-msgstr "在此选择日程视图的工作时间颜色。"
+msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:408
@@ -5450,12 +5437,10 @@ msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:413
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Holiday"
+#, kde-format
 msgctxt "@option draw a solid line at the half-hour"
 msgid "Solid"
-msgstr "假日"
+msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:416
@@ -5493,21 +5478,17 @@ msgstr ""
 
 #. i18n: ectx: tooltip, entry (AgendaGridDayLineColor), group (Colors)
 #: settings/korganizer.kcfg:432
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View background"
+#, kde-format
 msgid ""
 "When using custom grid lines, set the color of the vertical lines between "
 "days"
-msgstr "未使用系统颜色时，设置日程视图的背景颜色"
+msgstr ""
 
 #. i18n: ectx: whatsthis, entry (AgendaGridDayLineColor), group (Colors)
 #: settings/korganizer.kcfg:433
-#, fuzzy, kde-format
-#| msgctxt "@info:whatsthis"
-#| msgid "Select this option to show a week at a time in Agenda View."
+#, kde-format
 msgid "Select the color of the vertical lines between days in the Agenda View."
-msgstr "选择此选项，在日程视图中每次显示一个星期。"
+msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:437
@@ -5533,12 +5514,10 @@ msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:442
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Holiday"
+#, kde-format
 msgctxt "@option draw a solid vertical day line"
 msgid "Solid"
-msgstr "假日"
+msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:445
@@ -5570,21 +5549,17 @@ msgstr ""
 
 #. i18n: ectx: label, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: settings/korganizer.kcfg:460
-#, fuzzy, kde-format
-#| msgid "Working hours color"
+#, kde-format
 msgid "Working hours line color"
-msgstr "上班时间颜色"
+msgstr ""
 
 #. i18n: ectx: tooltip, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: settings/korganizer.kcfg:461
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View working "
-#| "hours grid"
+#, kde-format
 msgid ""
 "When using custom grid lines, set the color of the hour and half-hour lines "
 "inside working hours"
-msgstr "未使用系统颜色时，设置日程视图工作时间网格的颜色"
+msgstr ""
 
 #. i18n: ectx: whatsthis, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: settings/korganizer.kcfg:462
