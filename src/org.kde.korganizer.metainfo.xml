@@ -521,6 +521,7 @@
         <p xml:lang="zh-CN">程序功能</p>
         <ul>
           <li>Agenda View: The agenda grid lines styles are now configurable: they can be drawn in any color and in solid, dotted or dashed styles; or they can be hidden completely in the view.  See the Views-&gt;Agenda View settings.</li>
+          <li xml:lang="ar">عرض جدول الأعمال: أصبحت أنماط خطوط شبكة جدول الأعمال قابلة للضبط الآن: يمكن رسمها بأي لون وبأنماط متصلة أو منقطة أو متقطعة؛ أو يمكن إخفاؤها بالكامل في العرض.انظر إعدادات العرض -&lt; عرض جدول الأعمال..</li>
           <li xml:lang="bg">Изглед на дневния ред: Стиловете на линиите на мрежата вече могат да се настройват: те могат да се чертаят във всеки цвят и като плътни, точкови или прекъснати; или да бъдат напълно скрити в изгледа. Вижте настройките в Изгледи -&gt; Изглед на дневния ред.</li>
           <li xml:lang="ca">Vista d'agenda: els estils de les línies de la quadrícula d'agenda ara són configurables: es poden dibuixar en qualsevol color i en estils continu, puntejats o amb guionets; o es poden ocultar completament a la vista. Vegeu la configuració Vistes-&gt;Vista d'agenda.</li>
           <li xml:lang="cs">Zobrazení agendy: Styly čar mřížky agendy lze nyní nastavit: lze je vykreslit v libovolné barvě a jako plné, tečkované nebo přerušované čáry; případně je lze v tomto zobrazení zcela skrýt. Viz nastavení Zobrazení-&gt;Zobrazení agendy.</li>
