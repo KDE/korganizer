@@ -36,6 +36,7 @@
         "Description[sv]": "Inställning av översikt över väntande uppgifter",
         "Description[tr]": "Bekleyen yapılacaklar özeti yapılandırması",
         "Description[uk]": "Зведення налаштування призначених завдань",
+        "Description[uz]": "Kutilayotgan vazifalar xulosasini sozlaş",
         "Description[zh_CN]": "未决待办事项摘要设置",
         "Description[zh_TW]": "未決定的待辦事項摘要設定",
         "Icon": "view-calendar-tasks",
@@ -96,6 +97,7 @@
         "Name[tr]": "Bekleyen Yapılacak Ögeleri",
         "Name[ug]": "كۈتۈۋاتقان بېجىرىدىغانلار",
         "Name[uk]": "Призначені завдання",
+        "Name[uz]": "Kutilayotgan vazifalar",
         "Name[wa]": "Afés co a fé",
         "Name[zh_CN]": "未决的待办事宜",
         "Name[zh_TW]": "未決定的待辦事項"
