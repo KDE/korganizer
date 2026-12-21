@@ -3,14 +3,15 @@
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2004, 2006.
 # Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
+# Mirzobek Idiyev <idiyevmh@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-15 00:47+0000\n"
 "PO-Revision-Date: 2006-12-17 13:34+0000\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -19,73 +20,66 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: datenums/configdialog.cpp:28
-#, fuzzy, kde-format
-#| msgid "Configure Day Numbers"
+#, kde-format
 msgctxt "@title:window"
 msgid "Configure Day Numbers"
-msgstr "Kun raqamlarini moslash"
+msgstr "Kun raqamlarini moslaş"
 
 #: datenums/configdialog.cpp:43
-#, fuzzy, kde-format
-#| msgid "New Calendar"
+#, kde-format
 msgctxt "@title:group"
 msgid "Show Date Number"
-msgstr "Yangi kalendar"
+msgstr "Sana raqamini körsatiş"
 
 #: datenums/configdialog.cpp:48
-#, fuzzy, kde-format
-#| msgid "New Calendar"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Show day number"
-msgstr "Yangi kalendar"
+msgstr "Kun raqamini körsatiş"
 
 #: datenums/configdialog.cpp:49
-#, fuzzy, kde-format
-#| msgid "New Calendar"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the year's day number"
-msgstr "Yangi kalendar"
+msgstr "Yilning kun raqamini körsatiş"
 
 #: datenums/configdialog.cpp:50
-#, fuzzy, kde-format
-#| msgid "Sets the Title of this event or to-do."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show the day number of the current year."
-msgstr "Ushbu hodisa yoki vazifa sarlavhasini moslash."
+msgstr "Joriy yilning kun raqamini körsatiş uçun uşbu variantni tanlang."
 
 #: datenums/configdialog.cpp:53
-#, fuzzy, kde-format
-#| msgid "Import Calendar"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Show days to end of year"
-msgstr "Kalendarni import qilish"
+msgstr "Yil oxirigaça qolgan kunlarni körsatiş"
 
 #: datenums/configdialog.cpp:54
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the number of days remaining in the year"
-msgstr ""
+msgstr "Yilda qolgan kunlar sonini körsatiş"
 
 #: datenums/configdialog.cpp:55
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select this option to show the number of days remaining in the current year."
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr "Joriy yilda qolgan kunlar sonini körsatiş uçun uşbu variantni tanlang."
 
 #: datenums/configdialog.cpp:58
-#, fuzzy, kde-format
-#| msgid "Show both"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Show both"
-msgstr "Ikalasini ham koʻrsatish"
+msgstr "Ikkalasini ham körsatiş"
 
 #: datenums/configdialog.cpp:59
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Show both the year's day number and the number of days remaining in the year"
-msgstr ""
+msgstr "Ham yilning kun raqamini, ham yilda qolgan kunlar sonini körsatiş"
 
 #: datenums/configdialog.cpp:61
 #, kde-format
@@ -94,116 +88,116 @@ msgid ""
 "Select this option to show both the year's day number and the number of days "
 "remaining in the current year. The format is dayOfYear / daysTillEndOfYear"
 msgstr ""
+"Joriy yilning kun raqamini ham, yilda qolgan kunlar sonini ham körsatiş uçun "
+"uşbu variantni tanlang. Format: dayOfYear / daysTillEndOfYear"
 
 #: datenums/datenums.cpp:36
 #, kde-format
 msgid "This plugin shows information on a day's position in the year."
-msgstr ""
+msgstr "Uşbu plagin kunning yildagi örni haqida ma’lumot beradi."
 
 #: datenums/datenums.cpp:54
-#, fuzzy, kde-format
+#, kde-format
 msgid "1 day before the end of the year"
 msgid_plural "%1 days before the end of the year"
-msgstr[0] "Ishga tushirilmasin"
+msgstr[0] "Yil oxirigaça 1 kun qoldi"
+msgstr[1] "Yil oxirigaça %1 kun qoldi"
 
 #: datenums/datenums.cpp:59
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "dayOfYear / daysTillEndOfYear"
 msgid "%1 / %2"
-msgstr "%1 %2"
+msgstr "%1 / %2"
 
 #: datenums/datenums.cpp:60
 #, kde-format
 msgid "1 day since the beginning of the year,\n"
 msgid_plural "%1 days since the beginning of the year,\n"
-msgstr[0] ""
+msgstr[0] "Yil boşidan beri 1 kun ötdi,\n"
+msgstr[1] "Yil boşidan beri %1 kun ötdi,\n"
 
 #: datenums/datenums.cpp:61
 #, kde-format
 msgid "1 day until the end of the year"
 msgid_plural "%1 days until the end of the year"
-msgstr[0] ""
+msgstr[0] "Yil oxirigaça 1 kun qoldi"
+msgstr[1] "Yil oxirigaça %1 kun qoldi"
 
 #: datenums/datenums.cpp:102
-#, fuzzy, kde-format
-#| msgid "Week"
+#, kde-format
 msgctxt "Week weekOfYear"
 msgid "Week %1"
-msgstr "Hafta"
+msgstr "%1-hafta"
 
 #: datenums/datenums.cpp:103 datenums/datenums.cpp:113
 #: datenums/datenums.cpp:118
 #, kde-format
 msgid "1 week since the beginning of the year"
 msgid_plural "%1 weeks since the beginning of the year"
-msgstr[0] ""
+msgstr[0] "Yil boşidan beri 1 hafta ötdi"
+msgstr[1] "Yil boşidan beri %1 hafta ötdi"
 
 #: datenums/datenums.cpp:106
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "weekOfYear (year)"
 msgid "%1 (%2)"
-msgstr "%1 %2"
+msgstr "%1 (%2)"
 
 #: datenums/datenums.cpp:107
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "Week weekOfYear (year)"
 msgid "Week %1 (%2)"
-msgstr "%1 %2"
+msgstr "%1-hafta (%2)"
 
 #: datenums/datenums.cpp:122
 #, kde-format
 msgid "1 week remaining"
 msgid_plural "%1 weeks remaining"
-msgstr[0] ""
+msgstr[0] "1 hafta qoldi"
+msgstr[1] "%1 hafta qoldi"
 
 #: datenums/datenums.cpp:123
 #, kde-format
 msgid "1 week until the end of the year"
 msgid_plural "%1 weeks until the end of the year"
-msgstr[0] ""
+msgstr[0] "Yil oxirigaça 1 hafta qoldi"
+msgstr[1] "Yil oxirigaça %1 hafta qoldi"
 
 #: datenums/datenums.cpp:124
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "weekOfYear / weeksTillEndOfYear"
 msgid "%1 / %2"
-msgstr "%1 %2"
+msgstr "%1 / %2"
 
 #: datenums/datenums.cpp:140
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "n weeks since the beginning of the year\n"
 "n weeks until the end of the year"
 msgid ""
 "%1\n"
 "%2"
-msgstr "%1 %2"
+msgstr ""
+"%1\n"
+"%2"
 
 #: hebrewcalendar/configdialog.cpp:28
-#, fuzzy, kde-format
-#| msgid "Configure Day Numbers"
+#, kde-format
 msgctxt "@title:window"
 msgid "Configure Holidays"
-msgstr "Kun raqamlarini moslash"
+msgstr "Bayramlarni moslaş"
 
 #: hebrewcalendar/configdialog.cpp:42
 #, kde-format
 msgctxt "@option:check"
 msgid "Use Israeli holidays"
-msgstr ""
+msgstr "Isroil bayramlaridan foydalaniş"
 
 #: hebrewcalendar/configdialog.cpp:43
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include Israeli holidays"
-msgstr ""
+msgstr "Isroil bayramlarini qöşiş"
 
 #: hebrewcalendar/configdialog.cpp:44
 #, kde-format
@@ -212,154 +206,149 @@ msgid ""
 "Select this option to show Israeli holidays; including national, non-"
 "religious holidays."
 msgstr ""
+"Isroil bayramlarini, jumladan milliy va diniy bölmagan bayramlarni körsatiş "
+"uçun uşbu variantni tanlang."
 
 #: hebrewcalendar/configdialog.cpp:48
 #, kde-format
 msgctxt "@option:check"
 msgid "Show weekly parsha"
-msgstr ""
+msgstr "Haftalik parşani körsatiş"
 
 #: hebrewcalendar/configdialog.cpp:49
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include weekly parsha days"
-msgstr ""
+msgstr "Haftalik parşa kunlarini qöşiş"
 
 #: hebrewcalendar/configdialog.cpp:50
-#, fuzzy, kde-format
-#| msgid "Sets the Title of this event or to-do."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show weekly parsha days."
-msgstr "Ushbu hodisa yoki vazifa sarlavhasini moslash."
+msgstr "Haftalik parşa kunlarini körsatiş uçun uşbu variantni tanlang."
 
 #: hebrewcalendar/configdialog.cpp:54
-#, fuzzy, kde-format
-#| msgid "New Calendar"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show day of Omer"
-msgstr "Yangi kalendar"
+msgstr "Omer kunini körsatiş"
 
 #: hebrewcalendar/configdialog.cpp:55
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include days of the Omer"
-msgstr ""
+msgstr "Omer kunlarini qöşiş"
 
 #: hebrewcalendar/configdialog.cpp:56
-#, fuzzy, kde-format
-#| msgid "Sets the Title of this event or to-do."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show days of the Omer period."
-msgstr "Ushbu hodisa yoki vazifa sarlavhasini moslash."
+msgstr "Omer davri kunlarini körsatiş uçun uşbu variantni tanlang."
 
 #: hebrewcalendar/configdialog.cpp:60
-#, fuzzy, kde-format
-#| msgid "&Show To-do"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show Chol HaMoed"
-msgstr "Vazifani &koʻrsatish"
+msgstr "Xol HaMoed ni körsatiş"
 
 #: hebrewcalendar/configdialog.cpp:61
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include days of the Chol HaMoed"
-msgstr ""
+msgstr "Xol HaMoed kunlarini qöşiş"
 
 #: hebrewcalendar/configdialog.cpp:62
-#, fuzzy, kde-format
-#| msgid "Sets the Title of this event or to-do."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show days of the Chol HaMoed."
-msgstr "Ushbu hodisa yoki vazifa sarlavhasini moslash."
+msgstr "Xol HaMoed kunlarini körsatiş uçun uşbu variantni tanlang."
 
 #: hebrewcalendar/hebrew.cpp:189
 #, kde-format
 msgctxt "Hebrew month 1 - KLocale::LongName"
 msgid "Tishrey"
-msgstr ""
+msgstr "Tişrey"
 
 #: hebrewcalendar/hebrew.cpp:191
 #, kde-format
 msgctxt "Hebrew month 2 - KLocale::LongName"
 msgid "Heshvan"
-msgstr ""
+msgstr "Xeşvan"
 
 #: hebrewcalendar/hebrew.cpp:193
 #, kde-format
 msgctxt "Hebrew month 3 - KLocale::LongName"
 msgid "Kislev"
-msgstr ""
+msgstr "Kislev"
 
 #: hebrewcalendar/hebrew.cpp:195
 #, kde-format
 msgctxt "Hebrew month 4 - KLocale::LongName"
 msgid "Tevet"
-msgstr ""
+msgstr "Tevet"
 
 #: hebrewcalendar/hebrew.cpp:197
 #, kde-format
 msgctxt "Hebrew month 5 - KLocale::LongName"
 msgid "Shvat"
-msgstr ""
+msgstr "Şvat"
 
 #: hebrewcalendar/hebrew.cpp:199
 #, kde-format
 msgctxt "Hebrew month 6 - KLocale::LongName"
 msgid "Adar"
-msgstr ""
+msgstr "Adar"
 
 #: hebrewcalendar/hebrew.cpp:201
 #, kde-format
 msgctxt "Hebrew month 7 - KLocale::LongName"
 msgid "Nisan"
-msgstr ""
+msgstr "Nisan"
 
 #: hebrewcalendar/hebrew.cpp:203
 #, kde-format
 msgctxt "Hebrew month 8 - KLocale::LongName"
 msgid "Iyar"
-msgstr ""
+msgstr "Iyar"
 
 #: hebrewcalendar/hebrew.cpp:205
 #, kde-format
 msgctxt "Hebrew month 9 - KLocale::LongName"
 msgid "Sivan"
-msgstr ""
+msgstr "Sivan"
 
 #: hebrewcalendar/hebrew.cpp:207
 #, kde-format
 msgctxt "Hebrew month 10 - KLocale::LongName"
 msgid "Tamuz"
-msgstr ""
+msgstr "Tamuz"
 
 #: hebrewcalendar/hebrew.cpp:209
 #, kde-format
 msgctxt "Hebrew month 11 - KLocale::LongName"
 msgid "Av"
-msgstr ""
+msgstr "Av"
 
 #: hebrewcalendar/hebrew.cpp:211
 #, kde-format
 msgctxt "Hebrew month 12 - KLocale::LongName"
 msgid "Elul"
-msgstr ""
+msgstr "Elul"
 
 #: hebrewcalendar/hebrew.cpp:213
 #, kde-format
 msgctxt "Hebrew month 13 - KLocale::LongName"
 msgid "Adar I"
-msgstr ""
+msgstr "Adar I"
 
 #: hebrewcalendar/hebrew.cpp:215
 #, kde-format
 msgctxt "Hebrew month 14 - KLocale::LongName"
 msgid "Adar II"
-msgstr ""
+msgstr "Adar II"
 
 #: hebrewcalendar/hebrew.cpp:227
-#, fuzzy, kde-format
-#| msgctxt "short_weekday date (e.g. Mon 13)"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "1. day of the month 2. hebrew month"
 msgid "%1 %2"
 msgstr "%1 %2"
@@ -373,556 +362,562 @@ msgid ""
 "%1\n"
 "</i></p></qt>"
 msgstr ""
+"<qt><p align=\"center\"><i>\n"
+"%1\n"
+"</i></p></qt>"
 
 #: hebrewcalendar/hebrew.cpp:240
 #, kde-format
 msgid "This plugin provides the date in the Jewish calendar."
-msgstr ""
+msgstr "Uşbu plagin yahudiy taqvimidagi sanani taqdim etadi."
 
 #: hebrewcalendar/holiday.cpp:78
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "These are Jewish holidays and mostly do not have translations. They may have "
 "different spellings in your language; otherwise, just translate the sound to "
 "your characters."
 msgid "Sh. HaHodesh"
-msgstr "Nissan"
+msgstr "Ş. HaHodeş"
 
 #: hebrewcalendar/holiday.cpp:86
 #, kde-format
 msgid "Erev Pesach"
-msgstr ""
+msgstr "Erev Pesax"
 
 #: hebrewcalendar/holiday.cpp:97
-#, fuzzy, kde-format
+#, kde-format
 msgid "Sh. HaGadol"
-msgstr "Nissan"
+msgstr "Ş. HaGadol"
 
 #: hebrewcalendar/holiday.cpp:105
 #, kde-format
 msgid "Pesach"
-msgstr ""
+msgstr "Pesax"
 
 #: hebrewcalendar/holiday.cpp:116 hebrewcalendar/holiday.cpp:310
 #, kde-format
 msgid "Chol Hamoed"
-msgstr ""
+msgstr "Xol Hamoed"
 
 #: hebrewcalendar/holiday.cpp:127 hebrewcalendar/holiday.cpp:132
 #: hebrewcalendar/holiday.cpp:141
 #, kde-format
 msgid "Yom HaShoah"
-msgstr ""
+msgstr "Yom HaŞoa"
 
 #: hebrewcalendar/holiday.cpp:167 hebrewcalendar/holiday.cpp:174
 #: hebrewcalendar/holiday.cpp:185
 #, kde-format
 msgid "Yom HaAtzmaut"
-msgstr ""
+msgstr "Yom HaAtsmaut"
 
 #: hebrewcalendar/holiday.cpp:169 hebrewcalendar/holiday.cpp:183
 #, kde-format
 msgid "Yom HaZikaron"
-msgstr ""
+msgstr "Yom HaZikaron"
 
 #: hebrewcalendar/holiday.cpp:193
 #, kde-format
 msgid "Yom Yerushalayim"
-msgstr ""
+msgstr "Yom Yeruşalayim"
 
 #: hebrewcalendar/holiday.cpp:197
 #, kde-format
 msgid "Lag BaOmer"
-msgstr ""
+msgstr "Lag BaOmer"
 
 #: hebrewcalendar/holiday.cpp:223
 #, kde-format
 msgid "Erev Shavuot"
-msgstr ""
+msgstr "Erev Şavuot"
 
 #: hebrewcalendar/holiday.cpp:228
 #, kde-format
 msgid "Shavuot"
-msgstr ""
+msgstr "Şavuot"
 
 #: hebrewcalendar/holiday.cpp:237
 #, kde-format
 msgid "Tzom Tammuz"
-msgstr ""
+msgstr "Tsom Tammuz"
 
 #: hebrewcalendar/holiday.cpp:245
-#, fuzzy, kde-format
+#, kde-format
 msgid "Sh. Hazon"
-msgstr "Nissan"
+msgstr "Ş. Hazon"
 
 #: hebrewcalendar/holiday.cpp:247
 #, kde-format
 msgid "Sh. Nahamu"
-msgstr ""
+msgstr "Ş. Nahamu"
 
 #: hebrewcalendar/holiday.cpp:251
 #, kde-format
 msgid "Tisha B'Av"
-msgstr ""
+msgstr "Tişa B’Av"
 
 #: hebrewcalendar/holiday.cpp:257
 #, kde-format
 msgid "S'lichot"
-msgstr ""
+msgstr "S’lixot"
 
 #: hebrewcalendar/holiday.cpp:259
 #, kde-format
 msgid "Erev R.H."
-msgstr ""
+msgstr "Erev R.H."
 
 #: hebrewcalendar/holiday.cpp:267
 #, kde-format
 msgid "Rosh Hashana"
-msgstr ""
+msgstr "Roş Haşana"
 
 #: hebrewcalendar/holiday.cpp:271 hebrewcalendar/holiday.cpp:286
 #, kde-format
 msgid "Sh. Shuvah"
-msgstr ""
+msgstr "Ş. Şuva"
 
 #: hebrewcalendar/holiday.cpp:273 hebrewcalendar/holiday.cpp:278
 #, kde-format
 msgid "Tzom Gedalia"
-msgstr ""
+msgstr "Tsom Gedaliya"
 
 #: hebrewcalendar/holiday.cpp:290
 #, kde-format
 msgid "Erev Y.K."
-msgstr ""
+msgstr "Erev Y.K."
 
 #: hebrewcalendar/holiday.cpp:293
 #, kde-format
 msgid "Yom Kippur"
-msgstr ""
+msgstr "Yom Kippur"
 
 #: hebrewcalendar/holiday.cpp:296
 #, kde-format
 msgid "Erev Sukkot"
-msgstr ""
+msgstr "Erev Sukkot"
 
 #: hebrewcalendar/holiday.cpp:301
 #, kde-format
 msgid "Sukkot"
-msgstr ""
+msgstr "Sukkot"
 
 #: hebrewcalendar/holiday.cpp:314
 #, kde-format
 msgid "Hoshana Rabah"
-msgstr ""
+msgstr "Hoşana Raba"
 
 #: hebrewcalendar/holiday.cpp:317
 #, kde-format
 msgid "Shmini Atzeret"
-msgstr ""
+msgstr "Şmini Atseret"
 
 #: hebrewcalendar/holiday.cpp:321
 #, kde-format
 msgid "Simchat Torah"
-msgstr ""
+msgstr "Simxat Tora"
 
 #: hebrewcalendar/holiday.cpp:332
 #, kde-format
 msgid "Erev Hanukah"
-msgstr ""
+msgstr "Erev Hanuka"
 
 #: hebrewcalendar/holiday.cpp:334 hebrewcalendar/holiday.cpp:342
 #, kde-format
 msgid "Hanukah"
-msgstr ""
+msgstr "Hanuka"
 
 #: hebrewcalendar/holiday.cpp:345
 #, kde-format
 msgid "Tzom Tevet"
-msgstr ""
+msgstr "Tsom Tevet"
 
 #: hebrewcalendar/holiday.cpp:355 hebrewcalendar/holiday.cpp:364
 #: hebrewcalendar/holiday.cpp:369 hebrewcalendar/holiday.cpp:375
 #, kde-format
 msgid "Sh. Shirah"
-msgstr ""
+msgstr "Ş. Şira"
 
 #: hebrewcalendar/holiday.cpp:371
 #, kde-format
 msgid "Tu B'Shvat"
-msgstr ""
+msgstr "Tu B’Şvat"
 
 #: hebrewcalendar/holiday.cpp:386 hebrewcalendar/holiday.cpp:398
 #: hebrewcalendar/holiday.cpp:406
 #, kde-format
 msgid "Sh. Shekalim"
-msgstr ""
+msgstr "Ş. Şekalim"
 
 #: hebrewcalendar/holiday.cpp:395
 #, kde-format
 msgid "Purim Katan"
-msgstr ""
+msgstr "Purim Katan"
 
 #: hebrewcalendar/holiday.cpp:414 hebrewcalendar/holiday.cpp:434
 #, kde-format
 msgid "Ta'anit Ester"
-msgstr ""
+msgstr "Ta’anit Ester"
 
 #: hebrewcalendar/holiday.cpp:423 hebrewcalendar/holiday.cpp:428
 #, kde-format
 msgid "Sh. Zachor"
-msgstr ""
+msgstr "Ş. Zaxor"
 
 #: hebrewcalendar/holiday.cpp:430
 #, kde-format
 msgid "Erev Purim"
-msgstr ""
+msgstr "Erev Purim"
 
 #: hebrewcalendar/holiday.cpp:438
 #, kde-format
 msgid "Purim"
-msgstr ""
+msgstr "Purim"
 
 #: hebrewcalendar/holiday.cpp:442 hebrewcalendar/holiday.cpp:447
 #, kde-format
 msgid "Shushan Purim"
-msgstr ""
+msgstr "Şuşan Purim"
 
 #: hebrewcalendar/holiday.cpp:458
 #, kde-format
 msgid "Sh. Parah"
-msgstr ""
+msgstr "Ş. Para"
 
 #: hebrewcalendar/holiday.cpp:468
-#, fuzzy, kde-format
+#, kde-format
 msgid "Sh. HaHodesh"
-msgstr "Nissan"
+msgstr "Ş. HaHodeş"
 
 #: hebrewcalendar/holiday.cpp:483
 #, kde-format
 msgid "%1 Omer"
-msgstr ""
+msgstr "%1 Omer"
 
 #: hebrewcalendar/parsha.cpp:27
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "These are weekly readings and do not have translations. They may have "
 "different spellings in your language; otherwise, just translate the sound to "
 "your characters"
 msgid "Bereshit"
-msgstr "Nissan"
+msgstr "Bereşit"
 
 #: hebrewcalendar/parsha.cpp:28
 #, kde-format
 msgid "Noach"
-msgstr ""
+msgstr "Noax"
 
 #: hebrewcalendar/parsha.cpp:29
 #, kde-format
 msgid "Lech L'cha"
-msgstr ""
+msgstr "Lex L’xa"
 
 #: hebrewcalendar/parsha.cpp:30
 #, kde-format
 msgid "Vayera"
-msgstr ""
+msgstr "Vayera"
 
 #: hebrewcalendar/parsha.cpp:31
 #, kde-format
 msgid "Chaye Sarah"
-msgstr ""
+msgstr "Xaye Sara"
 
 #: hebrewcalendar/parsha.cpp:32
 #, kde-format
 msgid "Toldot"
-msgstr ""
+msgstr "Toldot"
 
 #: hebrewcalendar/parsha.cpp:33
 #, kde-format
 msgid "Vayetze"
-msgstr ""
+msgstr "Vayetse"
 
 #: hebrewcalendar/parsha.cpp:34
 #, kde-format
 msgid "Vayishlach"
-msgstr ""
+msgstr "Vayişlax"
 
 #: hebrewcalendar/parsha.cpp:35
 #, kde-format
 msgid "Vayeshev"
-msgstr ""
+msgstr "Vayeşev"
 
 #: hebrewcalendar/parsha.cpp:36
 #, kde-format
 msgid "Miketz"
-msgstr ""
+msgstr "Mikets"
 
 #: hebrewcalendar/parsha.cpp:37
 #, kde-format
 msgid "Vayigash"
-msgstr ""
+msgstr "Vayigaş"
 
 #: hebrewcalendar/parsha.cpp:38
 #, kde-format
 msgid "Vayechi"
-msgstr ""
+msgstr "Vayexi"
 
 #: hebrewcalendar/parsha.cpp:39
 #, kde-format
 msgid "Shemot"
-msgstr ""
+msgstr "Şemot"
 
 #: hebrewcalendar/parsha.cpp:40
 #, kde-format
 msgid "Vaera"
-msgstr ""
+msgstr "Vaera"
 
 #: hebrewcalendar/parsha.cpp:41
 #, kde-format
 msgid "Bo"
-msgstr ""
+msgstr "Bo"
 
 #: hebrewcalendar/parsha.cpp:42
 #, kde-format
 msgid "Beshalach"
-msgstr ""
+msgstr "Beşalax"
 
 #: hebrewcalendar/parsha.cpp:43
 #, kde-format
 msgid "Yitro"
-msgstr ""
+msgstr "Yitro"
 
 #: hebrewcalendar/parsha.cpp:44
 #, kde-format
 msgid "Mishpatim"
-msgstr ""
+msgstr "Mişpatim"
 
 #: hebrewcalendar/parsha.cpp:45
 #, kde-format
 msgid "Terumah"
-msgstr ""
+msgstr "Teruma"
 
 #: hebrewcalendar/parsha.cpp:46
 #, kde-format
 msgid "Tetzaveh"
-msgstr ""
+msgstr "Tetsave"
 
 #: hebrewcalendar/parsha.cpp:47
 #, kde-format
 msgid "Ki Tisa"
-msgstr ""
+msgstr "Ki Tisa"
 
 #: hebrewcalendar/parsha.cpp:48
 #, kde-format
 msgid "Vayakhel"
-msgstr ""
+msgstr "Vayakhel"
 
 #: hebrewcalendar/parsha.cpp:49
 #, kde-format
 msgid "Pekudei"
-msgstr ""
+msgstr "Pekudey"
 
 #: hebrewcalendar/parsha.cpp:50
 #, kde-format
 msgid "Vayikra"
-msgstr ""
+msgstr "Vayikra"
 
 #: hebrewcalendar/parsha.cpp:51
 #, kde-format
 msgid "Tzav"
-msgstr ""
+msgstr "Tsav"
 
 #: hebrewcalendar/parsha.cpp:52
 #, kde-format
 msgid "Shemini"
-msgstr ""
+msgstr "Şemini"
 
 #: hebrewcalendar/parsha.cpp:53
 #, kde-format
 msgid "Tazria"
-msgstr ""
+msgstr "Tazriya"
 
 #: hebrewcalendar/parsha.cpp:54
 #, kde-format
 msgid "Metzora"
-msgstr ""
+msgstr "Metsora"
 
 #: hebrewcalendar/parsha.cpp:55
 #, kde-format
 msgid "Acharei Mot"
-msgstr ""
+msgstr "Axarey Mot"
 
 #: hebrewcalendar/parsha.cpp:56
 #, kde-format
 msgid "Kedoshim"
-msgstr ""
+msgstr "Kedoşim"
 
 #: hebrewcalendar/parsha.cpp:57
 #, kde-format
 msgid "Emor"
-msgstr ""
+msgstr "Emor"
 
 #: hebrewcalendar/parsha.cpp:58
 #, kde-format
 msgid "Behar"
-msgstr ""
+msgstr "Behar"
 
 #: hebrewcalendar/parsha.cpp:59
 #, kde-format
 msgid "Bechukotai"
-msgstr ""
+msgstr "Bexukotay"
 
 #: hebrewcalendar/parsha.cpp:60
 #, kde-format
 msgid "Bemidbar"
-msgstr ""
+msgstr "Bemidbar"
 
 #: hebrewcalendar/parsha.cpp:61
 #, kde-format
 msgid "Naso"
-msgstr ""
+msgstr "Naso"
 
 #: hebrewcalendar/parsha.cpp:62
 #, kde-format
 msgid "Behaalotcha"
-msgstr ""
+msgstr "Behaalotxa"
 
 #: hebrewcalendar/parsha.cpp:63
 #, kde-format
 msgid "Shelach"
-msgstr ""
+msgstr "Şelax"
 
 #: hebrewcalendar/parsha.cpp:64
 #, kde-format
 msgid "Korach"
-msgstr ""
+msgstr "Korax"
 
 #: hebrewcalendar/parsha.cpp:65
 #, kde-format
 msgid "Chukat"
-msgstr ""
+msgstr "Xukat"
 
 #: hebrewcalendar/parsha.cpp:66
 #, kde-format
 msgid "Balak"
-msgstr ""
+msgstr "Balak"
 
 #: hebrewcalendar/parsha.cpp:67
 #, kde-format
 msgid "Pinchas"
-msgstr ""
+msgstr "Pinxas"
 
 #: hebrewcalendar/parsha.cpp:68
 #, kde-format
 msgid "Matot"
-msgstr ""
+msgstr "Matot"
 
 #: hebrewcalendar/parsha.cpp:69
 #, kde-format
 msgid "Masei"
-msgstr ""
+msgstr "Masey"
 
 #: hebrewcalendar/parsha.cpp:70
 #, kde-format
 msgid "Devarim"
-msgstr ""
+msgstr "Devarim"
 
 #: hebrewcalendar/parsha.cpp:71
 #, kde-format
 msgid "Vaetchanan"
-msgstr ""
+msgstr "Vaetxanan"
 
 #: hebrewcalendar/parsha.cpp:72
 #, kde-format
 msgid "Ekev"
-msgstr ""
+msgstr "Ekev"
 
 #: hebrewcalendar/parsha.cpp:73
 #, kde-format
 msgid "Reeh"
-msgstr ""
+msgstr "Ree"
 
 #: hebrewcalendar/parsha.cpp:74
 #, kde-format
 msgid "Shoftim"
-msgstr ""
+msgstr "Şoftim"
 
 #: hebrewcalendar/parsha.cpp:75
 #, kde-format
 msgid "Ki Tetze"
-msgstr ""
+msgstr "Ki Tetse"
 
 #: hebrewcalendar/parsha.cpp:76
 #, kde-format
 msgid "Ki Tavo"
-msgstr ""
+msgstr "Ki Tavo"
 
 #: hebrewcalendar/parsha.cpp:77
 #, kde-format
 msgid "Nitzavim"
-msgstr ""
+msgstr "Nitsavim"
 
 #: hebrewcalendar/parsha.cpp:78
 #, kde-format
 msgid "Vayelech"
-msgstr ""
+msgstr "Vayelex"
 
 #: hebrewcalendar/parsha.cpp:79
 #, kde-format
 msgid "Haazinu"
-msgstr ""
+msgstr "Haazinu"
 
 #: lunarphases/configdialog.cpp:26
-#, fuzzy, kde-format
-#| msgid "Configure Day Numbers"
+#, kde-format
 msgctxt "@title:window"
 msgid "Configure Lunar Phases"
-msgstr "Kun raqamlarini moslash"
+msgstr "Oy fazalarini moslaş"
 
 #: lunarphases/configdialog.cpp:41
 #, kde-format
 msgctxt "@title:group"
 msgid "Choose your hemisphere"
-msgstr ""
+msgstr "Yarim şarni tanlang"
 
 #: lunarphases/configdialog.cpp:46
 #, kde-format
 msgctxt "@option:radio"
 msgid "Northern Hemisphere"
-msgstr ""
+msgstr "Şimoliy yarim şar"
 
 #: lunarphases/configdialog.cpp:47
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the lunar phases for the northern hemisphere"
-msgstr ""
+msgstr "Şimoliy yarim şar uçun oy fazalarini körsatiş"
 
 #: lunarphases/configdialog.cpp:48
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select this option to show the moon phases if you live in the northern "
 "hemisphere."
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr ""
+"Agar şimoliy yarim şarda yaşasangiz, oy fazalarini körsatiş uçun uşbu "
+"variantni tanlang."
 
 #: lunarphases/configdialog.cpp:51
 #, kde-format
 msgctxt "@option:radio"
 msgid "Southern Hemisphere"
-msgstr ""
+msgstr "Janubiy yarim şar"
 
 #: lunarphases/configdialog.cpp:52
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the lunar phases for the southern hemisphere"
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr "Janubiy yarim şar uçun oy fazalarini körsatiş"
 
 #: lunarphases/configdialog.cpp:53
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select this option to show the moon phases if you live in the southern "
 "hemisphere."
-msgstr "Faqat tanlanganni koʻrsatish"
+msgstr ""
+"Agar janubiy yarim şarda yaşasangiz, oy fazalarini körsatiş uçun uşbu "
+"variantni tanlang."
 
 #: lunarphases/lunarphases.cpp:99
 #, kde-format
@@ -931,25 +926,27 @@ msgid ""
 "phase is computed for noon in the system timezone. Crescent and Gibbous "
 "phases are not displayed."
 msgstr ""
+"Uşbu plagin kunning oy fazasini (Yangi, Birinçi, Oxirgi, Tölin) körsatadi. "
+"Faza tizim vaqt mintaqasida tuş vaqti uçun hisoblanadi. Hilol va qavariq "
+"fazalar körsatilmaydi."
 
 #: picoftheday/configdialog.cpp:28
-#, fuzzy, kde-format
-#| msgid "Configure &Date && Time..."
+#, kde-format
 msgctxt "@title:window"
 msgid "Configure Picture of the Day"
-msgstr "Sana va vaqtni &moslash"
+msgstr "Kunning rasmini moslaş"
 
 #: picoftheday/configdialog.cpp:42
 #, kde-format
 msgctxt "@title:group"
 msgid "Thumbnail Aspect Ratio Mode"
-msgstr ""
+msgstr "Eskiz tomonlar nisbati rejimi"
 
 #: picoftheday/configdialog.cpp:46
 #, kde-format
 msgctxt "@option:radio"
 msgid "Ignore aspect ratio"
-msgstr ""
+msgstr "Tomonlar nisbatini e’tiborga olmaslik"
 
 #: picoftheday/configdialog.cpp:47
 #, kde-format
@@ -957,25 +954,28 @@ msgctxt "@info:tooltip"
 msgid ""
 "Scale the thumbnail as needed to fill the space, ignoring the aspect ratio"
 msgstr ""
+"Tomonlar nisbatini e’tiborga olmasdan, böşliqni töldiriş uçun eskizni "
+"kerakliça ölçamlaş"
 
 #: picoftheday/configdialog.cpp:49
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "The thumbnail will be scaled freely. The aspect ratio will not be preserved."
-msgstr ""
+msgstr "Eskiz erkin ölçamlanadi. Tomonlar nisbati saqlanmaydi."
 
 #: picoftheday/configdialog.cpp:53
 #, kde-format
 msgctxt "@option:radio"
 msgid "Keep aspect ratio"
-msgstr ""
+msgstr "Tomonlar nisbatini saqlab qoliş"
 
 #: picoftheday/configdialog.cpp:54
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scale the thumbnail as large as possible with the same aspect ratio"
 msgstr ""
+"Bir xil tomonlar nisbatini saqlagan holda eskizni iloji boriça kattalaştiriş"
 
 #: picoftheday/configdialog.cpp:56
 #, kde-format
@@ -984,18 +984,20 @@ msgid ""
 "The thumbnail will be scaled to a rectangle as large as possible inside a "
 "given rectangle, preserving the aspect ratio."
 msgstr ""
+"Eskiz berilgan töğri törtburçak içida tomonlar nisbatini saqlagan holda "
+"iloji boriça katta töğri törtburçak qilib ölçamlanadi."
 
 #: picoftheday/configdialog.cpp:61
 #, kde-format
 msgctxt "@option:radio"
 msgid "Keep aspect ratio by expanding"
-msgstr ""
+msgstr "Kengaytiriş orqali tomonlar nisbatini saqlaş"
 
 #: picoftheday/configdialog.cpp:62
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scale the thumbnail to fill the space, possibly cropping the image"
-msgstr ""
+msgstr "Böşliqni töldiriş uçun eskizni ölçamlaş (rasm qirqilişi mumkin)"
 
 #: picoftheday/configdialog.cpp:64
 #, kde-format
@@ -1004,67 +1006,71 @@ msgid ""
 "The thumbnail will be scaled to a rectangle as small as possible outside a "
 "given rectangle, preserving the aspect ratio."
 msgstr ""
+"Eskiz berilgan töğri törtburçak taşqarisida tomonlar nisbatini saqlagan "
+"holda iloji boriça kiçik töğri törtburçak qilib ölçamlanadi."
 
 #: picoftheday/element.cpp:210
 #, kde-format
 msgid "Wikipedia POTD: %1"
-msgstr ""
+msgstr "Vikipediya kun rasmi: %1"
 
 #: picoftheday/element.cpp:327
-#, fuzzy, kde-format
+#, kde-format
 msgid "Picture Page"
-msgstr "%1'ni oʻchirish"
+msgstr "Rasm sahifasi"
 
 #: picoftheday/element.cpp:327
-#, fuzzy, kde-format
-#| msgid "Go &Forward"
+#, kde-format
 msgid "Loading..."
-msgstr "Oldin&ga oʻtish"
+msgstr "Yuklanmoqda..."
 
 #: picoftheday/element.cpp:333
-#, fuzzy, kde-format
-#| msgid "Configure &Date && Time..."
+#, kde-format
 msgid "<qt>Loading <i>Picture of the Day</i>...</qt>"
-msgstr "Sana va vaqtni &moslash"
+msgstr "<qt><i>Kunning rasmi</i> yuklanmoqda...</qt>"
 
 #: picoftheday/picoftheday.cpp:48
 #, kde-format
 msgid "<qt>This plugin provides the Wikipedia <i>Picture of the Day</i>.</qt>"
 msgstr ""
+"<qt>Uşbu plagin Vikipediyaning <i>Kunning rasmi</i> xizmatini taqdim etadi.</"
+"qt>"
 
 #: thisdayinhistory/thisdayinhistory.cpp:27
 #, kde-format
 msgid "This plugin provides links to Wikipedia's 'This Day in History' pages."
 msgstr ""
+"Uşbu plagin Vikipediyaning «Tarixdagi bu kun» sahifalariga havolalarni "
+"taqdim etadi."
 
 #: thisdayinhistory/thisdayinhistory.cpp:35
 #, kde-format
 msgid "This day in history"
-msgstr ""
+msgstr "Tarixdagi bu kun"
 
 #: thisdayinhistory/thisdayinhistory.cpp:37
 #: thisdayinhistory/thisdayinhistory.cpp:51
 #, kde-format
 msgctxt "Localized Wikipedia website"
 msgid "https://en.wikipedia.org/wiki/"
-msgstr ""
+msgstr "https://uz.wikipedia.org/wiki/"
 
 #: thisdayinhistory/thisdayinhistory.cpp:38
 #, kde-format
 msgctxt "Qt date format used by the localized Wikipedia"
 msgid "MMMM_d"
-msgstr ""
+msgstr "d-MMMM"
 
 #: thisdayinhistory/thisdayinhistory.cpp:49
 #, kde-format
 msgid "This month in history"
-msgstr ""
+msgstr "Tarixdagi bu oy"
 
 #: thisdayinhistory/thisdayinhistory.cpp:52
 #, kde-format
 msgctxt "Qt date format used by the localized Wikipedia"
 msgid "MMMM_yyyy"
-msgstr ""
+msgstr "MMMM_yyyy"
 
 #~ msgctxt "NAME OF TRANSLATORS"
 #~ msgid "Your names"
