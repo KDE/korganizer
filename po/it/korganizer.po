@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:04+0000\n"
-"PO-Revision-Date: 2026-11-04 16:05+0100\n"
+"PO-Revision-Date: 2026-12-19 01:07+0100\n"
 "Last-Translator: Luigi Toscano <luigi.toscano@tiscali.it>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -4307,32 +4307,31 @@ msgstr " pixel"
 #, kde-format
 msgctxt "@title:group"
 msgid "Grid Lines"
-msgstr ""
+msgstr "Linee della griglia"
 
 #: prefs/koprefsdialogviews.cpp:152
-#, fuzzy, kde-format
-#| msgid "Hour size"
+#, kde-format
 msgctxt "@label"
 msgid "Hour lines:"
-msgstr "Dimensione dell'ora"
+msgstr "Linee dell'ora:"
 
 #: prefs/koprefsdialogviews.cpp:153
 #, kde-format
 msgctxt "@label"
 msgid "Half-hour lines:"
-msgstr ""
+msgstr "Linee della mezz'ora:"
 
 #: prefs/koprefsdialogviews.cpp:156
 #, kde-format
 msgctxt "@label"
 msgid "Lines between days:"
-msgstr ""
+msgstr "Linee tra i giorni:"
 
 #: prefs/koprefsdialogviews.cpp:157
 #, kde-format
 msgctxt "@label"
 msgid "Lines in working hours:"
-msgstr ""
+msgstr "Linee nelle ore lavorative:"
 
 #: prefs/koprefsdialogviews.cpp:176
 #, kde-format
@@ -5637,17 +5636,16 @@ msgstr "Scegli qui il colore delle ore lavorative nella vista agenda."
 
 #. i18n: ectx: label, entry (AgendaGridCustomLines), group (Colors)
 #: settings/korganizer.kcfg:367
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "&Use custom icon:"
+#, kde-format
 msgid "Use custom grid lines"
-msgstr "&Usa icona personalizzata:"
+msgstr "Usa linee della griglia personalizzate"
 
 #. i18n: ectx: tooltip, entry (AgendaGridCustomLines), group (Colors)
 #: settings/korganizer.kcfg:368
 #, kde-format
 msgid "Use your own colors and styles for the Agenda View grid lines"
 msgstr ""
+"Usa colori e stili personali per le linee della griglia nella vista agenda"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridCustomLines), group (Colors)
 #: settings/korganizer.kcfg:369
@@ -5657,45 +5655,44 @@ msgid ""
 "separator and working hours lines of the Agenda View. When unchecked, the "
 "grid lines are derived from the system text color."
 msgstr ""
+"Seleziona questa casella per scegliere il colore e lo stile delle linee "
+"dell'ora, della mezz'ora, del separatore del giorno e delle ore lavorative "
+"della vista agenda. Se non selezionata, le linee della griglia sono derivate "
+"dal colore di sistema del testo."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:373
-#, fuzzy, kde-format
-#| msgid "Holiday color"
+#, kde-format
 msgid "Hour line color"
-msgstr "Colore festività"
+msgstr "Colore della linea dell'ora"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:374
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View working "
-#| "hours grid"
+#, kde-format
 msgid "When using custom grid lines, set the color of the hour lines"
 msgstr ""
-"Quando non vengono usati i colore di sistema, imposta il colore per la "
-"griglia delle ore lavorative della vista agenda"
+"Quando si usano linee di griglia personalizzate, imposta il colore delle "
+"linee dell'ora"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:375
-#, fuzzy, kde-format
-#| msgid "Select the working hours color for the Agenda View here."
+#, kde-format
 msgid "Select the color of the hour lines in the Agenda View."
-msgstr "Scegli qui il colore delle ore lavorative nella vista agenda."
+msgstr "Seleziona il colore delle linee dell'ora nella vista agenda."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:379
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Print Style"
+#, kde-format
 msgid "Hour line style"
-msgstr "Stile di stampa"
+msgstr "Stile della linea dell'ora"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:380
 #, kde-format
 msgid "When using custom grid lines, set the style of the hour lines"
 msgstr ""
+"Quando si usano linee di griglia personalizzate, imposta lo stile delle "
+"linee dell'ora"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:381
@@ -5704,80 +5701,77 @@ msgid ""
 "Select how the hour lines in the Agenda View are drawn: solid, dashed, "
 "dotted, dash-dotted, or not at all."
 msgstr ""
+"Seleziona lo stile di disegno per le linee dell'ora nella vista agenda: "
+"solido, tratteggiato, puntinato, tratto-punto, o nessuno."
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:384
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Holiday"
+#, kde-format
 msgctxt "@option draw a solid line at the hour"
 msgid "Solid"
-msgstr "Festività"
+msgstr "Solido"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:387
 #, kde-format
 msgctxt "@option draw a dashed line at the hour"
 msgid "Dashed"
-msgstr ""
+msgstr "Tratteggiato"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:390
 #, kde-format
 msgctxt "@option draw a dotted line at the hour"
 msgid "Dotted"
-msgstr ""
+msgstr "Puntinato"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:393
 #, kde-format
 msgctxt "@option draw a dash-dotted line at the hour"
 msgid "Dash-dotted"
-msgstr ""
+msgstr "Tratto-punto"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:396
 #, kde-format
 msgctxt "@option do not draw a line at the hour"
 msgid "Hidden"
-msgstr ""
+msgstr "Nascosto"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:402
-#, fuzzy, kde-format
-#| msgid "Holiday color"
+#, kde-format
 msgid "Half-hour line color"
-msgstr "Colore festività"
+msgstr "Colore della linea della mezz'ora"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:403
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View working "
-#| "hours grid"
+#, kde-format
 msgid "When using custom grid lines, set the color of the half-hour lines"
 msgstr ""
-"Quando non vengono usati i colore di sistema, imposta il colore per la "
-"griglia delle ore lavorative della vista agenda"
+"Quando si usano linee di griglia personalizzate, imposta il colore delle "
+"linee della mezz'ora"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:404
-#, fuzzy, kde-format
-#| msgid "Select the working hours color for the Agenda View here."
+#, kde-format
 msgid "Select the color of the half-hour lines in the Agenda View."
-msgstr "Scegli qui il colore delle ore lavorative nella vista agenda."
+msgstr "Seleziona il colore delle linee della mezz'ora nella vista agenda."
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:408
 #, kde-format
 msgid "Half-hour line style"
-msgstr ""
+msgstr "Stile della linea della mezz'ora"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:409
 #, kde-format
 msgid "When using custom grid lines, set the style of the half-hour lines"
 msgstr ""
+"Quando si usano linee di griglia personalizzate, imposta lo stile delle "
+"linee della mezz'ora"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:410
@@ -5786,77 +5780,72 @@ msgid ""
 "Select how the half-hour lines in the Agenda View are drawn: solid, dashed, "
 "dotted, dash-dotted, or not at all."
 msgstr ""
+"Seleziona lo stile di disegno per le linee della mezz'ora nella vista "
+"agenda: solido, tratteggiato, puntinato, tratto-punto, o nessuno."
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:413
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Holiday"
+#, kde-format
 msgctxt "@option draw a solid line at the half-hour"
 msgid "Solid"
-msgstr "Festività"
+msgstr "Solido"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:416
 #, kde-format
 msgctxt "@option draw a dashed line at the half-hour"
 msgid "Dashed"
-msgstr ""
+msgstr "Tratteggiato"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:419
 #, kde-format
 msgctxt "@option draw a dotted line at the half-hour"
 msgid "Dotted"
-msgstr ""
+msgstr "Puntinato"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:422
 #, kde-format
 msgctxt "@option draw a dash-dotted line at the half-hour"
 msgid "Dash-dotted"
-msgstr ""
+msgstr "Tratto-punto"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:425
 #, kde-format
 msgctxt "@option do not draw a line at the half-hour"
 msgid "Hidden"
-msgstr ""
+msgstr "Nascosto"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineColor), group (Colors)
 #: settings/korganizer.kcfg:431
 #, kde-format
 msgid "Day separator line color"
-msgstr ""
+msgstr "Colore della linea del separatore del giorno"
 
 #. i18n: ectx: tooltip, entry (AgendaGridDayLineColor), group (Colors)
 #: settings/korganizer.kcfg:432
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View background"
+#, kde-format
 msgid ""
 "When using custom grid lines, set the color of the vertical lines between "
 "days"
 msgstr ""
-"Quando non vengono usati i colore di sistema, imposta il colore di sfondo "
-"della vista agenda"
+"Quando si usano linee di griglia personalizzate, imposta il colore delle "
+"linee verticali tra i giorni"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridDayLineColor), group (Colors)
 #: settings/korganizer.kcfg:433
-#, fuzzy, kde-format
-#| msgctxt "@info:whatsthis"
-#| msgid "Select this option to show a week at a time in Agenda View."
+#, kde-format
 msgid "Select the color of the vertical lines between days in the Agenda View."
 msgstr ""
-"Seleziona questa opzione per mostrare solo una settimana alla volta nella "
-"vista agenda."
+"Seleziona il colore delle linee verticali tra i giorni nella vista agenda."
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:437
 #, kde-format
 msgid "Day separator line style"
-msgstr ""
+msgstr "Stile della linea del separatore del giorno"
 
 #. i18n: ectx: tooltip, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:438
@@ -5865,6 +5854,8 @@ msgid ""
 "When using custom grid lines, set the style of the vertical lines between "
 "days"
 msgstr ""
+"Quando si usano linee di griglia personalizzate, imposta lo stile delle "
+"linee verticali tra i giorni"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:439
@@ -5873,63 +5864,59 @@ msgid ""
 "Select how the vertical lines between days in the Agenda View are drawn: "
 "solid, dashed, dotted, dash-dotted, or not at all."
 msgstr ""
+"Seleziona lo stile di disegno per le linee verticali tra i giorni nella "
+"vista agenda: solido, tratteggiato, puntinato, tratto-punto, o nessuno."
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:442
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Holiday"
+#, kde-format
 msgctxt "@option draw a solid vertical day line"
 msgid "Solid"
-msgstr "Festività"
+msgstr "Solido"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:445
 #, kde-format
 msgctxt "@option draw a dashed vertical day line"
 msgid "Dashed"
-msgstr ""
+msgstr "Tratteggiato"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:448
 #, kde-format
 msgctxt "@option draw a dotted vertical day line"
 msgid "Dotted"
-msgstr ""
+msgstr "Puntinato"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:451
 #, kde-format
 msgctxt "@option draw a dash-dotted vertical day line"
 msgid "Dash-dotted"
-msgstr ""
+msgstr "Tratto-punto"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:454
 #, kde-format
 msgctxt "@option do not draw a solid vertical day line"
 msgid "Hidden"
-msgstr ""
+msgstr "Nascosto"
 
 #. i18n: ectx: label, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: settings/korganizer.kcfg:460
-#, fuzzy, kde-format
-#| msgid "Working hours color"
+#, kde-format
 msgid "Working hours line color"
-msgstr "Colore delle ore lavorative"
+msgstr "Colore della linea delle ore lavorative"
 
 #. i18n: ectx: tooltip, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: settings/korganizer.kcfg:461
-#, fuzzy, kde-format
-#| msgid ""
-#| "When not using system colors, set the color for the Agenda View working "
-#| "hours grid"
+#, kde-format
 msgid ""
 "When using custom grid lines, set the color of the hour and half-hour lines "
 "inside working hours"
 msgstr ""
-"Quando non vengono usati i colore di sistema, imposta il colore per la "
-"griglia delle ore lavorative della vista agenda"
+"Quando si usano linee di griglia personalizzate, imposta il colore delle "
+"linee dell'ora e della mezz'ora nelle ore lavorative"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: settings/korganizer.kcfg:462
@@ -5938,6 +5925,9 @@ msgid ""
 "Select the color of the hour and half-hour lines inside the working hours of "
 "the Agenda View. They keep the hour and half-hour line styles."
 msgstr ""
+"Seleziona il colore delle linee dell'ora e della mezz'ora nelle ore "
+"lavorative della vista agenda. Mantengono gli stili delle linee dell'ora e "
+"della mezz'ora."
 
 #. i18n: ectx: label, entry, group (Colors)
 #: settings/korganizer.kcfg:466
