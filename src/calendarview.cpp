@@ -891,7 +891,7 @@ void CalendarView::edit_paste()
     QDateTime endDT;
     QDateTime finalDateTime;
     bool useEndTime = false;
-    PasteHelper::PasteFlags pasteFlags = {};
+    PasteHelper::PasteFlags pasteFlags;
 
     const KOrg::BaseView *curView = mViewManager->currentView();
     KOAgendaView *agendaView = mViewManager->agendaView();
