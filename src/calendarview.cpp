@@ -2697,7 +2697,7 @@ void CalendarView::collectionDeselected(const Akonadi::Collection &collection)
         return;
     }
 
-    const auto &deselectCalendar = *calendarIt;
+    const auto deselectCalendar = *calendarIt; // NOLINT(performance-unnecessary-copy-initialization)
     deselectCalendar->setFilter(nullptr);
     mEnabledCalendars.removeOne(deselectCalendar);
     mDateNavigatorContainer->removeCalendar(deselectCalendar);
