@@ -535,6 +535,7 @@
           <li xml:lang="tr">Ajanda görünümü: Ajanda kılavuz çizgilerinin stilleri artık yapılandırılabilir: Herhangi bir renkte ve düz, noktalı veya kesikli stillerde çizilebilir veya görünümde tamamen gizlenebilirler. Görünümler→Ajanda Görünümü ayarlarına bakın.</li>
           <li xml:lang="uk">Перегляд порядку денного: у новій версії можна налаштовувати стиль ліній сітки — їх можна показувати будь-яким кольором, суцільними, пунктирними або штриховими лініями, а також повністю приховати. Див. налаштування в розділі Перегляди -&gt; параметри порядку денного.</li>
           <li xml:lang="uz">Kun tartibi körinişi: kun tartibi tör çiziqlari uslublarini endi sozlaş mumkin: ularni istalgan rangda yaxlit, nuqtali yoki uzuq-uzuq uslubda çiziş yoki körinişda butunlay yaşiriş mumkin. Körinişlar-&gt;Kun tartibi körinişi sozlamalariga qarang.</li>
+          <li xml:lang="zh-CN">议程视图：议程网格线的样式现在可以配置：它们可以用任意颜色绘制，并且可以是实线、点线或虚线；或者可以在视图中完全隐藏。请参见“视图 -&gt; 议程视图”设置。</li>
         </ul>
       </description>
     </release>
