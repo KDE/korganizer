@@ -28,57 +28,57 @@ msgstr "配置日编号"
 #, kde-format
 msgctxt "@title:group"
 msgid "Show Date Number"
-msgstr ""
+msgstr "显示日期编号"
 
 #: datenums/configdialog.cpp:49
 #, kde-format
 msgctxt "@option:radio"
 msgid "Show day number"
-msgstr ""
+msgstr "显示日序号"
 
 #: datenums/configdialog.cpp:50
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the year's day number"
-msgstr ""
+msgstr "显示当年日序号"
 
 #: datenums/configdialog.cpp:51
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show the day number of the current year."
-msgstr ""
+msgstr "选择此选项可显示当年的日序号。"
 
 #: datenums/configdialog.cpp:54
 #, kde-format
 msgctxt "@option:radio"
 msgid "Show days to end of year"
-msgstr ""
+msgstr "显示距年末天数"
 
 #: datenums/configdialog.cpp:55
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the number of days remaining in the year"
-msgstr ""
+msgstr "显示当年剩余天数"
 
 #: datenums/configdialog.cpp:56
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select this option to show the number of days remaining in the current year."
-msgstr ""
+msgstr "选择此选项可显示当年剩余的天数。"
 
 #: datenums/configdialog.cpp:59
 #, kde-format
 msgctxt "@option:radio"
 msgid "Show both"
-msgstr ""
+msgstr "两者都显示"
 
 #: datenums/configdialog.cpp:60
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Show both the year's day number and the number of days remaining in the year"
-msgstr ""
+msgstr "同时显示当年日序号和当年剩余天数"
 
 #: datenums/configdialog.cpp:62
 #, kde-format
@@ -87,6 +87,8 @@ msgid ""
 "Select this option to show both the year's day number and the number of days "
 "remaining in the current year. The format is dayOfYear / daysTillEndOfYear"
 msgstr ""
+"选择此选项可同时显示当年的日序号和当年剩余的天数。格式为 dayOfYear / "
+"daysTillEndOfYear"
 
 #: datenums/datenums.cpp:36
 #, kde-format
@@ -182,13 +184,13 @@ msgstr "配置假日"
 #, kde-format
 msgctxt "@option:check"
 msgid "Use Israeli holidays"
-msgstr ""
+msgstr "使用以色列节假日"
 
 #: hebrewcalendar/configdialog.cpp:44
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include Israeli holidays"
-msgstr ""
+msgstr "包含以色列节假日"
 
 #: hebrewcalendar/configdialog.cpp:45
 #, kde-format
@@ -196,151 +198,151 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Select this option to show Israeli holidays; including national, non-"
 "religious holidays."
-msgstr ""
+msgstr "选择此选项可显示以色列节假日，包括国家法定节假日和非宗教节日。"
 
 #: hebrewcalendar/configdialog.cpp:49
 #, kde-format
 msgctxt "@option:check"
 msgid "Show weekly parsha"
-msgstr ""
+msgstr "显示每周经文"
 
 #: hebrewcalendar/configdialog.cpp:50
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include weekly parsha days"
-msgstr ""
+msgstr "包含每周经文日"
 
 #: hebrewcalendar/configdialog.cpp:51
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show weekly parsha days."
-msgstr ""
+msgstr "选择此选项可显示每周经文日。"
 
 #: hebrewcalendar/configdialog.cpp:55
 #, kde-format
 msgctxt "@option:check"
 msgid "Show day of Omer"
-msgstr ""
+msgstr "显示俄梅日"
 
 #: hebrewcalendar/configdialog.cpp:56
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include days of the Omer"
-msgstr ""
+msgstr "包含俄梅日"
 
 #: hebrewcalendar/configdialog.cpp:57
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show days of the Omer period."
-msgstr ""
+msgstr "选择此选项可显示俄梅期间的天数。"
 
 #: hebrewcalendar/configdialog.cpp:61
 #, kde-format
 msgctxt "@option:check"
 msgid "Show Chol HaMoed"
-msgstr ""
+msgstr "显示节期中间日"
 
 #: hebrewcalendar/configdialog.cpp:62
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include days of the Chol HaMoed"
-msgstr ""
+msgstr "包含节期中间日"
 
 #: hebrewcalendar/configdialog.cpp:63
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show days of the Chol HaMoed."
-msgstr ""
+msgstr "选择此选项可显示节期中间日。"
 
 #: hebrewcalendar/hebrew.cpp:189
 #, kde-format
 msgctxt "Hebrew month 1 - KLocale::LongName"
 msgid "Tishrey"
-msgstr ""
+msgstr "提斯利月"
 
 #: hebrewcalendar/hebrew.cpp:191
 #, kde-format
 msgctxt "Hebrew month 2 - KLocale::LongName"
 msgid "Heshvan"
-msgstr ""
+msgstr "希斯汪月"
 
 #: hebrewcalendar/hebrew.cpp:193
 #, kde-format
 msgctxt "Hebrew month 3 - KLocale::LongName"
 msgid "Kislev"
-msgstr ""
+msgstr "基斯流月"
 
 #: hebrewcalendar/hebrew.cpp:195
 #, kde-format
 msgctxt "Hebrew month 4 - KLocale::LongName"
 msgid "Tevet"
-msgstr ""
+msgstr "提别月"
 
 #: hebrewcalendar/hebrew.cpp:197
 #, kde-format
 msgctxt "Hebrew month 5 - KLocale::LongName"
 msgid "Shvat"
-msgstr ""
+msgstr "细罢特月"
 
 #: hebrewcalendar/hebrew.cpp:199
 #, kde-format
 msgctxt "Hebrew month 6 - KLocale::LongName"
 msgid "Adar"
-msgstr ""
+msgstr "亚达月"
 
 #: hebrewcalendar/hebrew.cpp:201
 #, kde-format
 msgctxt "Hebrew month 7 - KLocale::LongName"
 msgid "Nisan"
-msgstr ""
+msgstr "尼散月"
 
 #: hebrewcalendar/hebrew.cpp:203
 #, kde-format
 msgctxt "Hebrew month 8 - KLocale::LongName"
 msgid "Iyar"
-msgstr ""
+msgstr "以珥月"
 
 #: hebrewcalendar/hebrew.cpp:205
 #, kde-format
 msgctxt "Hebrew month 9 - KLocale::LongName"
 msgid "Sivan"
-msgstr ""
+msgstr "西弯月"
 
 #: hebrewcalendar/hebrew.cpp:207
 #, kde-format
 msgctxt "Hebrew month 10 - KLocale::LongName"
 msgid "Tamuz"
-msgstr ""
+msgstr "搭模斯月"
 
 #: hebrewcalendar/hebrew.cpp:209
 #, kde-format
 msgctxt "Hebrew month 11 - KLocale::LongName"
 msgid "Av"
-msgstr ""
+msgstr "埃波月"
 
 #: hebrewcalendar/hebrew.cpp:211
 #, kde-format
 msgctxt "Hebrew month 12 - KLocale::LongName"
 msgid "Elul"
-msgstr ""
+msgstr "以禄月"
 
 #: hebrewcalendar/hebrew.cpp:213
 #, kde-format
 msgctxt "Hebrew month 13 - KLocale::LongName"
 msgid "Adar I"
-msgstr ""
+msgstr "亚达月一"
 
 #: hebrewcalendar/hebrew.cpp:215
 #, kde-format
 msgctxt "Hebrew month 14 - KLocale::LongName"
 msgid "Adar II"
-msgstr ""
+msgstr "亚达月二"
 
 #: hebrewcalendar/hebrew.cpp:227
 #, kde-format
 msgctxt "1. day of the month 2. hebrew month"
 msgid "%1 %2"
-msgstr ""
+msgstr "%1%2"
 
 #: hebrewcalendar/hebrew.cpp:233
 #, kde-format
@@ -581,7 +583,7 @@ msgstr "Sh. HaHodesh"
 #: hebrewcalendar/holiday.cpp:497
 #, kde-format
 msgid "%1 Omer"
-msgstr ""
+msgstr "俄梅 %1"
 
 #: hebrewcalendar/parsha.cpp:27
 #, kde-format
@@ -856,25 +858,25 @@ msgstr "Haazinu"
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Lunar Phases"
-msgstr ""
+msgstr "配置月相"
 
 #: lunarphases/configdialog.cpp:42
 #, kde-format
 msgctxt "@title:group"
 msgid "Choose your hemisphere"
-msgstr ""
+msgstr "选择您的半球"
 
 #: lunarphases/configdialog.cpp:47
 #, kde-format
 msgctxt "@option:radio"
 msgid "Northern Hemisphere"
-msgstr ""
+msgstr "北半球"
 
 #: lunarphases/configdialog.cpp:48
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the lunar phases for the northern hemisphere"
-msgstr ""
+msgstr "显示北半球的月相"
 
 #: lunarphases/configdialog.cpp:49
 #, kde-format
@@ -882,19 +884,19 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Select this option to show the moon phases if you live in the northern "
 "hemisphere."
-msgstr ""
+msgstr "如果您居住在北半球，请选择此选项以显示月相。"
 
 #: lunarphases/configdialog.cpp:52
 #, kde-format
 msgctxt "@option:radio"
 msgid "Southern Hemisphere"
-msgstr ""
+msgstr "南半球"
 
 #: lunarphases/configdialog.cpp:53
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the lunar phases for the southern hemisphere"
-msgstr ""
+msgstr "显示南半球的月相"
 
 #: lunarphases/configdialog.cpp:54
 #, kde-format
@@ -902,7 +904,7 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Select this option to show the moon phases if you live in the southern "
 "hemisphere."
-msgstr ""
+msgstr "如果您居住在南半球，请选择此选项以显示月相。"
 
 #: lunarphases/lunarphases.cpp:99
 #, kde-format
@@ -911,6 +913,8 @@ msgid ""
 "phase is computed for noon in the system timezone. Crescent and Gibbous "
 "phases are not displayed."
 msgstr ""
+"此插件显示当天的月相（新月、上弦月、下弦月、满月）。月相基于系统时区的正午时"
+"间计算。不显示娥眉月和盈凸月/亏凸月阶段。"
 
 #: picoftheday/configdialog.cpp:29
 #, kde-format
@@ -922,39 +926,39 @@ msgstr "配置今日图片"
 #, kde-format
 msgctxt "@title:group"
 msgid "Thumbnail Aspect Ratio Mode"
-msgstr ""
+msgstr "缩略图宽高比模式"
 
 #: picoftheday/configdialog.cpp:47
 #, kde-format
 msgctxt "@option:radio"
 msgid "Ignore aspect ratio"
-msgstr ""
+msgstr "忽略宽高比"
 
 #: picoftheday/configdialog.cpp:48
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Scale the thumbnail as needed to fill the space, ignoring the aspect ratio"
-msgstr ""
+msgstr "根据需要缩放缩略图以填满空间，忽略宽高比"
 
 #: picoftheday/configdialog.cpp:50
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "The thumbnail will be scaled freely. The aspect ratio will not be preserved."
-msgstr ""
+msgstr "缩略图将被自由缩放，不会保持宽高比。"
 
 #: picoftheday/configdialog.cpp:54
 #, kde-format
 msgctxt "@option:radio"
 msgid "Keep aspect ratio"
-msgstr ""
+msgstr "保持宽高比"
 
 #: picoftheday/configdialog.cpp:55
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scale the thumbnail as large as possible with the same aspect ratio"
-msgstr ""
+msgstr "在保持相同宽高比的情况下，尽可能大地缩放缩略图"
 
 #: picoftheday/configdialog.cpp:57
 #, kde-format
@@ -962,19 +966,19 @@ msgctxt "@info:whatsthis"
 msgid ""
 "The thumbnail will be scaled to a rectangle as large as possible inside a "
 "given rectangle, preserving the aspect ratio."
-msgstr ""
+msgstr "缩略图将被缩放到给定矩形内部尽可能大的矩形中，同时保持宽高比。"
 
 #: picoftheday/configdialog.cpp:62
 #, kde-format
 msgctxt "@option:radio"
 msgid "Keep aspect ratio by expanding"
-msgstr ""
+msgstr "通过扩展保持宽高比"
 
 #: picoftheday/configdialog.cpp:63
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scale the thumbnail to fill the space, possibly cropping the image"
-msgstr ""
+msgstr "缩放缩略图以填满空间，可能会裁剪图像"
 
 #: picoftheday/configdialog.cpp:65
 #, kde-format
@@ -982,7 +986,7 @@ msgctxt "@info:whatsthis"
 msgid ""
 "The thumbnail will be scaled to a rectangle as small as possible outside a "
 "given rectangle, preserving the aspect ratio."
-msgstr ""
+msgstr "缩略图将被缩放到给定矩形外部尽可能小的矩形中，同时保持宽高比。"
 
 #: picoftheday/element.cpp:210
 #, kde-format
@@ -997,12 +1001,12 @@ msgstr "图片页"
 #: picoftheday/element.cpp:327
 #, kde-format
 msgid "Loading..."
-msgstr ""
+msgstr "正在加载..."
 
 #: picoftheday/element.cpp:333
 #, kde-format
 msgid "<qt>Loading <i>Picture of the Day</i>...</qt>"
-msgstr ""
+msgstr "<qt>正在加载<i>今日图片</i>...</qt>"
 
 #: picoftheday/picoftheday.cpp:48
 #, kde-format

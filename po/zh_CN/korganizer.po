@@ -4107,31 +4107,31 @@ msgstr " 像素"
 #, kde-format
 msgctxt "@title:group"
 msgid "Grid Lines"
-msgstr ""
+msgstr "网格线"
 
 #: prefs/koprefsdialogviews.cpp:152
 #, kde-format
 msgctxt "@label"
 msgid "Hour lines:"
-msgstr ""
+msgstr "整点线："
 
 #: prefs/koprefsdialogviews.cpp:153
 #, kde-format
 msgctxt "@label"
 msgid "Half-hour lines:"
-msgstr ""
+msgstr "半点线："
 
 #: prefs/koprefsdialogviews.cpp:156
 #, kde-format
 msgctxt "@label"
 msgid "Lines between days:"
-msgstr ""
+msgstr "日期分隔线："
 
 #: prefs/koprefsdialogviews.cpp:157
 #, kde-format
 msgctxt "@label"
 msgid "Lines in working hours:"
-msgstr ""
+msgstr "工作时间线："
 
 #: prefs/koprefsdialogviews.cpp:176
 #, kde-format
@@ -5307,13 +5307,13 @@ msgstr "在此选择日程视图的工作时间颜色。"
 #: settings/korganizer.kcfg:367
 #, kde-format
 msgid "Use custom grid lines"
-msgstr ""
+msgstr "使用自定义网格线"
 
 #. i18n: ectx: tooltip, entry (AgendaGridCustomLines), group (Colors)
 #: settings/korganizer.kcfg:368
 #, kde-format
 msgid "Use your own colors and styles for the Agenda View grid lines"
-msgstr ""
+msgstr "为议程视图的网格线使用自定义的颜色和样式"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridCustomLines), group (Colors)
 #: settings/korganizer.kcfg:369
@@ -5323,36 +5323,38 @@ msgid ""
 "separator and working hours lines of the Agenda View. When unchecked, the "
 "grid lines are derived from the system text color."
 msgstr ""
+"勾选此框可选择议程视图中整点线、半点线、日期分隔线和工作时间线的颜色与样式。"
+"未勾选时，网格线颜色将从系统文本颜色派生。"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:373
 #, kde-format
 msgid "Hour line color"
-msgstr ""
+msgstr "整点线颜色"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:374
 #, kde-format
 msgid "When using custom grid lines, set the color of the hour lines"
-msgstr ""
+msgstr "使用自定义网格线时，设置整点线的颜色"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:375
 #, kde-format
 msgid "Select the color of the hour lines in the Agenda View."
-msgstr ""
+msgstr "选择议程视图中整点线的颜色。"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:379
 #, kde-format
 msgid "Hour line style"
-msgstr ""
+msgstr "整点线样式"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:380
 #, kde-format
 msgid "When using custom grid lines, set the style of the hour lines"
-msgstr ""
+msgstr "使用自定义网格线时，设置整点线的样式"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:381
@@ -5360,72 +5362,72 @@ msgstr ""
 msgid ""
 "Select how the hour lines in the Agenda View are drawn: solid, dashed, "
 "dotted, dash-dotted, or not at all."
-msgstr ""
+msgstr "选择议程视图中整点线的绘制方式：实线、虚线、点线、点划线或不绘制。"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:384
 #, kde-format
 msgctxt "@option draw a solid line at the hour"
 msgid "Solid"
-msgstr ""
+msgstr "实线"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:387
 #, kde-format
 msgctxt "@option draw a dashed line at the hour"
 msgid "Dashed"
-msgstr ""
+msgstr "虚线"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:390
 #, kde-format
 msgctxt "@option draw a dotted line at the hour"
 msgid "Dotted"
-msgstr ""
+msgstr "点线"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:393
 #, kde-format
 msgctxt "@option draw a dash-dotted line at the hour"
 msgid "Dash-dotted"
-msgstr ""
+msgstr "点划线"
 
 #. i18n: ectx: label, entry (AgendaGridHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:396
 #, kde-format
 msgctxt "@option do not draw a line at the hour"
 msgid "Hidden"
-msgstr ""
+msgstr "隐藏"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:402
 #, kde-format
 msgid "Half-hour line color"
-msgstr ""
+msgstr "半点线颜色"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:403
 #, kde-format
 msgid "When using custom grid lines, set the color of the half-hour lines"
-msgstr ""
+msgstr "使用自定义网格线时，设置半点线的颜色"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineColor), group (Colors)
 #: settings/korganizer.kcfg:404
 #, kde-format
 msgid "Select the color of the half-hour lines in the Agenda View."
-msgstr ""
+msgstr "选择议程视图中半点线的颜色。"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:408
 #, kde-format
 msgid "Half-hour line style"
-msgstr ""
+msgstr "半点线样式"
 
 #. i18n: ectx: tooltip, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:409
 #, kde-format
 msgid "When using custom grid lines, set the style of the half-hour lines"
-msgstr ""
+msgstr "使用自定义网格线时，设置半点线的样式"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:410
@@ -5433,48 +5435,48 @@ msgstr ""
 msgid ""
 "Select how the half-hour lines in the Agenda View are drawn: solid, dashed, "
 "dotted, dash-dotted, or not at all."
-msgstr ""
+msgstr "选择议程视图中半点线的绘制方式：实线、虚线、点线、点划线或不绘制。"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:413
 #, kde-format
 msgctxt "@option draw a solid line at the half-hour"
 msgid "Solid"
-msgstr ""
+msgstr "实线"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:416
 #, kde-format
 msgctxt "@option draw a dashed line at the half-hour"
 msgid "Dashed"
-msgstr ""
+msgstr "虚线"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:419
 #, kde-format
 msgctxt "@option draw a dotted line at the half-hour"
 msgid "Dotted"
-msgstr ""
+msgstr "点线"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:422
 #, kde-format
 msgctxt "@option draw a dash-dotted line at the half-hour"
 msgid "Dash-dotted"
-msgstr ""
+msgstr "点划线"
 
 #. i18n: ectx: label, entry (AgendaGridHalfHourLineStyle), group (Colors)
 #: settings/korganizer.kcfg:425
 #, kde-format
 msgctxt "@option do not draw a line at the half-hour"
 msgid "Hidden"
-msgstr ""
+msgstr "隐藏"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineColor), group (Colors)
 #: settings/korganizer.kcfg:431
 #, kde-format
 msgid "Day separator line color"
-msgstr ""
+msgstr "日期分隔线颜色"
 
 #. i18n: ectx: tooltip, entry (AgendaGridDayLineColor), group (Colors)
 #: settings/korganizer.kcfg:432
@@ -5482,19 +5484,19 @@ msgstr ""
 msgid ""
 "When using custom grid lines, set the color of the vertical lines between "
 "days"
-msgstr ""
+msgstr "使用自定义网格线时，设置日期之间的竖直线条颜色"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridDayLineColor), group (Colors)
 #: settings/korganizer.kcfg:433
 #, kde-format
 msgid "Select the color of the vertical lines between days in the Agenda View."
-msgstr ""
+msgstr "选择议程视图中日期之间竖直线条的颜色。"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:437
 #, kde-format
 msgid "Day separator line style"
-msgstr ""
+msgstr "日期分隔线样式"
 
 #. i18n: ectx: tooltip, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:438
@@ -5502,7 +5504,7 @@ msgstr ""
 msgid ""
 "When using custom grid lines, set the style of the vertical lines between "
 "days"
-msgstr ""
+msgstr "使用自定义网格线时，设置日期之间竖直线条的样式"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:439
@@ -5511,47 +5513,48 @@ msgid ""
 "Select how the vertical lines between days in the Agenda View are drawn: "
 "solid, dashed, dotted, dash-dotted, or not at all."
 msgstr ""
+"选择议程视图中日期之间竖直线条的绘制方式：实线、虚线、点线、点划线或不绘制。"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:442
 #, kde-format
 msgctxt "@option draw a solid vertical day line"
 msgid "Solid"
-msgstr ""
+msgstr "实线"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:445
 #, kde-format
 msgctxt "@option draw a dashed vertical day line"
 msgid "Dashed"
-msgstr ""
+msgstr "虚线"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:448
 #, kde-format
 msgctxt "@option draw a dotted vertical day line"
 msgid "Dotted"
-msgstr ""
+msgstr "点线"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:451
 #, kde-format
 msgctxt "@option draw a dash-dotted vertical day line"
 msgid "Dash-dotted"
-msgstr ""
+msgstr "点划线"
 
 #. i18n: ectx: label, entry (AgendaGridDayLineStyle), group (Colors)
 #: settings/korganizer.kcfg:454
 #, kde-format
 msgctxt "@option do not draw a solid vertical day line"
 msgid "Hidden"
-msgstr ""
+msgstr "隐藏"
 
 #. i18n: ectx: label, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: settings/korganizer.kcfg:460
 #, kde-format
 msgid "Working hours line color"
-msgstr ""
+msgstr "工作时间线颜色"
 
 #. i18n: ectx: tooltip, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: settings/korganizer.kcfg:461
@@ -5559,7 +5562,7 @@ msgstr ""
 msgid ""
 "When using custom grid lines, set the color of the hour and half-hour lines "
 "inside working hours"
-msgstr ""
+msgstr "使用自定义网格线时，设置工作时间内整点线和半点线的颜色"
 
 #. i18n: ectx: whatsthis, entry (AgendaGridWorkingHoursLineColor), group (Colors)
 #: settings/korganizer.kcfg:462
@@ -5568,6 +5571,7 @@ msgid ""
 "Select the color of the hour and half-hour lines inside the working hours of "
 "the Agenda View. They keep the hour and half-hour line styles."
 msgstr ""
+"选择议程视图工作时间内整点线和半点线的颜色。它们将保持整点线和半点线的样式。"
 
 #. i18n: ectx: label, entry, group (Colors)
 #: settings/korganizer.kcfg:466
