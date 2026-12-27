@@ -46,6 +46,16 @@ file(GLOB ICONS_SRCS "${CMAKE_CURRENT_SOURCE_DIR}/pixmaps/*-apps-korganizer.png"
 ecm_add_app_icon(korganizer_SRCS ICONS ${ICONS_SRCS})
 
 add_executable(korganizer ${korganizer_SRCS})
+if(APPLE)
+    set_target_properties(
+        korganizer
+        PROPERTIES
+            MACOSX_BUNDLE_BUNDLE_NAME
+                "KOrganizer"
+            MACOSX_BUNDLE_GUI_IDENTIFIER
+                "org.kde.korganizer"
+    )
+endif()
 
 # precompiled headers support
 if(ENABLE_PCH)
