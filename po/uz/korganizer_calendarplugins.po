@@ -93,7 +93,7 @@ msgstr ""
 #: datenums/datenums.cpp:36
 #, kde-format
 msgid "This plugin shows information on a day's position in the year."
-msgstr "Uşbu plagin kunning yildagi örni haqida ma’lumot beradi."
+msgstr "Uşbu plagin kunning yildagi örni haqida maʼlumot beradi."
 
 #: datenums/datenums.cpp:54
 #, kde-format
@@ -945,7 +945,7 @@ msgstr "Eskiz tomonlar nisbati rejimi"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Ignore aspect ratio"
-msgstr "Tomonlar nisbatini e’tiborga olmaslik"
+msgstr "Tomonlar nisbatini eʼtiborga olmaslik"
 
 #: picoftheday/configdialog.cpp:48
 #, kde-format
@@ -953,7 +953,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "Scale the thumbnail as needed to fill the space, ignoring the aspect ratio"
 msgstr ""
-"Tomonlar nisbatini e’tiborga olmasdan, böşliqni töldiriş uçun eskizni "
+"Tomonlar nisbatini eʼtiborga olmasdan, böşliqni töldiriş uçun eskizni "
 "kerakliça ölçamlaş"
 
 #: picoftheday/configdialog.cpp:50

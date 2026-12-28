@@ -464,19 +464,19 @@ msgstr "&Öçiriş"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "What's &Next"
-msgstr "&Navbatdağilar"
+msgstr "&Navbatdagilar"
 
 #: actionmanager.cpp:349
 #, kde-format
 msgctxt "@info:status"
 msgid "What's Next View"
-msgstr "Navbatdağilar körinişi"
+msgstr "Navbatdagilar körinişi"
 
 #: actionmanager.cpp:350
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Switch to the What's Next View"
-msgstr "Navbatdağilar körinişiga ötiş"
+msgstr "Navbatdagilar körinişiga ötiş"
 
 #: actionmanager.cpp:352
 #, kde-format
@@ -560,7 +560,7 @@ msgstr "&Tadbirlar röyxati"
 #, kde-format
 msgctxt "@info:status"
 msgid "List View"
-msgstr "Oy körinişi"
+msgstr "Röyxat körinişi"
 
 #: actionmanager.cpp:385
 #, kde-format
@@ -953,7 +953,7 @@ msgstr ""
 ">Mintaqaviy</interface> sahifasidagi <placeholder>Haftalik jadval</"
 "placeholder> moslamasida kunlarni tanlaş orqali jadvalingizni moslang."
 "<para>Odatda bu köriniş dam oliş kunlarisiz haftani körsatiş uçun "
-"möljalangan.</para>"
+"möljallangan.</para>"
 
 #: actionmanager.cpp:553
 #, kde-format
@@ -1012,7 +1012,7 @@ msgid ""
 "Starts a dialog that allows you to create a new Event with reminders, "
 "attendees, recurrences and much more."
 msgstr ""
-"Eslatmalar, isşirokçilar, takrorlanişlar va boşqa köp narsalar bilan yangi "
+"Eslatmalar, iştirakçilar, takrorlanişlar va boşqa köp narsalar bilan yangi "
 "tadbir yaratiş imkonini beruvçi oynani oçadi."
 
 #: actionmanager.cpp:574
@@ -1040,7 +1040,7 @@ msgid ""
 "Starts a dialog that allows you to create a new To-do with reminders, "
 "attendees, recurrences and much more."
 msgstr ""
-"Eslatmalar, isşirokçilar, takrorlanişlar va boşqa köp narsalar bilan yangi "
+"Eslatmalar, iştirakçilar, takrorlanişlar va boşqa köp narsalar bilan yangi "
 "vazifa yaratiş imkonini beruvçi oynani oçadi."
 
 #: actionmanager.cpp:585
@@ -1173,7 +1173,7 @@ msgstr "Band maʼlumotlarini &naşr qiliş…"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send &Invitation to Attendees"
-msgstr "Isşirokçilarga &taklifnoma yuboriş"
+msgstr "Iştirakçilarga &taklifnoma yuboriş"
 
 #: actionmanager.cpp:662
 #, kde-format
@@ -1185,7 +1185,7 @@ msgstr "Yangilaniş &söraş"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send &Cancellation to Attendees"
-msgstr "Isşirokçilarga &bekor qiliş xabarini yuboriş"
+msgstr "Iştirakçilarga &bekor qiliş xabarini yuboriş"
 
 #: actionmanager.cpp:678
 #, kde-format
@@ -1793,7 +1793,7 @@ msgid ""
 "so it will be hidden and not appear in the view."
 msgstr ""
 "<resource>%1</resource> bandi joriy filtr qoidalariga köra filtrlangan, "
-"şuning uçun u yaşirinadi va körinişda paydo bölmaydi."
+"şuning uçun u yaşiriladi va körinişda paydo bölmaydi."
 
 #: calendarview.cpp:851 kontactplugin/korganizer/apptsummarywidget.cpp:230
 #: kontactplugin/korganizer/todosummarywidget.cpp:359
@@ -2341,7 +2341,7 @@ msgstr "&Köriniş"
 #: data/korganizer_part.rc:51 data/korganizerui.rc:44
 #, kde-format
 msgid "&Zoom"
-msgstr "&Maştab"
+msgstr "&Masştab"
 
 #. i18n: ectx: Menu (go)
 #: data/korganizer_part.rc:59 data/korganizerui.rc:53
@@ -3707,7 +3707,7 @@ msgstr "Ertaga"
 #, kde-format
 msgctxt "@label"
 msgid "now"
-msgstr "darhol"
+msgstr "hozir"
 
 #: kontactplugin/specialdates/sdsummarywidget.cpp:515
 #, kde-format
@@ -3920,7 +3920,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Choose the color of the tag selected in the adjacent combo box."
-msgstr "Yonidagi açiladigan röyxatda tanlangan teg rangini tanlang."
+msgstr "Yonidagi oçiladigan röyxatda tanlangan teg rangini tanlang."
 
 #: prefs/koprefsdialogcolorsandfonts.cpp:150
 #, kde-format
@@ -3944,7 +3944,7 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Choose here the color of the calendar selected using the combo box above."
 msgstr ""
-"Yuqoridagi açiladigan röyxat yordamida tanlangan taqvim rangini bu yerda "
+"Yuqoridagi oçiladigan röyxat yordamida tanlangan taqvim rangini bu yerda "
 "tanlang."
 
 #: prefs/koprefsdialogcolorsandfonts.cpp:177
@@ -5132,7 +5132,7 @@ msgstr "Ikkita taqvimni yonma-yon körsatiş"
 #: settings/korganizer.kcfg:221
 #, kde-format
 msgid "Switch between views with tabs"
-msgstr "Körinişlar örtaşida varoqlar bilan almaşiş"
+msgstr "Körinişlar örtasida varoqlar bilan almaşiş"
 
 #. i18n: ectx: whatsthis, entry (AgendaViewCalendarDisplay), group (Agenda View)
 #: settings/korganizer.kcfg:222
@@ -5141,8 +5141,8 @@ msgid ""
 "Select \"Switch between views with tabs\" if you would like to alternate "
 "between calendars using the tab key."
 msgstr ""
-"Taqvimlar örtaşida varoq tugmasi yordamida navbatma-navbat ötişni "
-"istasangiz, \"Körinişlar örtaşida varoqlar bilan almaşiş\" ni tanlang."
+"Taqvimlar örtasida varoq tugmasi yordamida navbatma-navbat ötişni "
+"istasangiz, \"Körinişlar örtasida varoqlar bilan almaşiş\" ni tanlang."
 
 #. i18n: ectx: tooltip, entry (AgendaViewCalendarDisplay), group (Agenda View)
 #: settings/korganizer.kcfg:223
@@ -6155,7 +6155,7 @@ msgid ""
 msgstr ""
 "Körinişlaringizda takrorlanadigan tadbirlar va vazifalarni körsatişni "
 "istamasangiz, uşbu parametrni tanlang. Kunlik va haftalik takrorlanadigan "
-"bandlar köp joy egallasi mumkin, şuning uçun ularni yaşiriş qulay bölişi "
+"bandlar köp joy egallaşi mumkin, şuning uçun ularni yaşiriş qulay bölişi "
 "mumkin."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mRecurringCheck)
@@ -6353,7 +6353,7 @@ msgid ""
 "This configuration is only effective in case you choose to publish your "
 "information automatically."
 msgstr ""
-"Bu yerda har bir yuklaş örtaşidagi minimal vaqt oraliğini daqiqalarda "
+"Bu yerda har bir yuklaş örtasidagi minimal vaqt oraliğini daqiqalarda "
 "moslang. Uşbu moslama faqat maʼlumotlaringizni avtomatik naşr qilişni "
 "tanlaganingizda samarali böladi."
 
@@ -6361,7 +6361,7 @@ msgstr ""
 #: ui/kogroupwareprefspage.ui:102
 #, kde-format
 msgid "Minimum time between uploads (in minutes):"
-msgstr "Yuklaşlar örtaşidagi minimal vaqt (daqiqalarda):"
+msgstr "Yuklaşlar örtasidagi minimal vaqt (daqiqalarda):"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, TextLabel3)
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, publishDays)
@@ -6874,7 +6874,7 @@ msgstr "2008-08-18"
 #: ui/searchdialog_base.ui:260
 #, kde-format
 msgid "&To:"
-msgstr "&Kimga:"
+msgstr "&Gaça:"
 
 #. i18n: ectx: property (toolTip), widget (KDateComboBox, endDate)
 #: ui/searchdialog_base.ui:279
@@ -6998,7 +6998,7 @@ msgstr "Oy"
 #: views/collectionview/quickview.ui:61
 #, kde-format
 msgid "Agenda"
-msgstr "Agenda"
+msgstr "Kun tartibi"
 
 #. i18n: ectx: property (text), widget (QPushButton, mPreviousBtn)
 #: views/collectionview/quickview.ui:84

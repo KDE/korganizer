@@ -6,33 +6,34 @@
 # Viesturs Zariņš <viesturs.zarins@algorego.com>, 2008.
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008, 2010.
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-05 18:52+0000\n"
-"PO-Revision-Date: 2025-05-05 16:06+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.04.0\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: datenums/configdialog.cpp:29
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Day Numbers"
-msgstr "Konfigurēt dienas numurus"
+msgstr "Konfigurēt dienu numurus"
 
 #: datenums/configdialog.cpp:44
 #, kde-format
 msgctxt "@title:group"
 msgid "Show Date Number"
-msgstr "Rādīt dienu numurus"
+msgstr "Rādīt datuma numuru"
 
 #: datenums/configdialog.cpp:49
 #, kde-format
@@ -41,19 +42,16 @@ msgid "Show day number"
 msgstr "Rādīt dienas numuru"
 
 #: datenums/configdialog.cpp:50
-#, fuzzy, kde-format
-#| msgctxt "@option:radio"
-#| msgid "Show day number"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the year's day number"
-msgstr "Rādīt dienas numuru"
+msgstr "Rādīt dienas numuru gadā"
 
 #: datenums/configdialog.cpp:51
-#, fuzzy, kde-format
-#| msgid "Sets options related to the date and time of the event or to-do."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show the day number of the current year."
-msgstr "Uzstāda šī notikuma vai darba datuma un laika opcijas."
+msgstr "Atlasiet šo opciju, lai rādītu dienas numuru pašreizējā gadā."
 
 #: datenums/configdialog.cpp:54
 #, kde-format
@@ -65,16 +63,14 @@ msgstr "Rādīt dienas līdz gada beigām"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the number of days remaining in the year"
-msgstr ""
+msgstr "Rādīt gadā atlikušo dienu skaitu"
 
 #: datenums/configdialog.cpp:56
-#, fuzzy, kde-format
-#| msgid "Check this box if you want to show seconds on the current-time line."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select this option to show the number of days remaining in the current year."
-msgstr ""
-"Atzīmējiet šo, ja vēlaties, lai pie pašreizējā laika līnijas rādītu sekundes."
+msgstr "Atlasiet šo opciju, lai rādītu pašreizējā gadā atlikušo dienu skaitu."
 
 #: datenums/configdialog.cpp:59
 #, kde-format
@@ -87,7 +83,7 @@ msgstr "Rādīt abus"
 msgctxt "@info:tooltip"
 msgid ""
 "Show both the year's day number and the number of days remaining in the year"
-msgstr ""
+msgstr "Rādīt gan dienas numuru gadā, gan gadā atlikušo dienu skaitu"
 
 #: datenums/configdialog.cpp:62
 #, kde-format
@@ -96,6 +92,8 @@ msgid ""
 "Select this option to show both the year's day number and the number of days "
 "remaining in the current year. The format is dayOfYear / daysTillEndOfYear"
 msgstr ""
+"Atlasiet šo opciju, lai rādītu gan dienas numuru gadā, gan pašreizējā gadā "
+"atlikušo dienu skaitu. Formāts: diena gadā / dienas līdz gada beigām"
 
 #: datenums/datenums.cpp:36
 #, kde-format
@@ -136,7 +134,7 @@ msgstr[2] "%1 dienu līdz gada beigām"
 #, kde-format
 msgctxt "Week weekOfYear"
 msgid "Week %1"
-msgstr "%1 nedēļa"
+msgstr "%1. nedēļa"
 
 #: datenums/datenums.cpp:103 datenums/datenums.cpp:113
 #: datenums/datenums.cpp:118
@@ -157,15 +155,15 @@ msgstr "%1 (%2)"
 #, kde-format
 msgctxt "Week weekOfYear (year)"
 msgid "Week %1 (%2)"
-msgstr "%1. nedēļa ( %2)"
+msgstr "%1. nedēļa (%2)"
 
 #: datenums/datenums.cpp:122
 #, kde-format
 msgid "1 week remaining"
 msgid_plural "%1 weeks remaining"
-msgstr[0] "Palikusi %1 diena"
-msgstr[1] "Palikušas %1 dienas"
-msgstr[2] "Palikušas %1 dienu"
+msgstr[0] "Palikusi %1 nedēļa"
+msgstr[1] "Palikušas %1 nedēļas"
+msgstr[2] "Palikušas %1 nedēļu"
 
 #: datenums/datenums.cpp:123
 #, kde-format
@@ -200,18 +198,16 @@ msgid "Configure Holidays"
 msgstr "Konfigurēt svētku dienas"
 
 #: hebrewcalendar/configdialog.cpp:43
-#, fuzzy, kde-format
-#| msgid "Use Israeli holidays"
+#, kde-format
 msgctxt "@option:check"
 msgid "Use Israeli holidays"
-msgstr "Lietot izraēliešu svētku dienas"
+msgstr "Izmantot Izraēlas svētku dienas"
 
 #: hebrewcalendar/configdialog.cpp:44
-#, fuzzy, kde-format
-#| msgid "Use Israeli holidays"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Include Israeli holidays"
-msgstr "Lietot izraēliešu svētku dienas"
+msgstr "Iekļaut Izraēlas svētku dienas"
 
 #: hebrewcalendar/configdialog.cpp:45
 #, kde-format
@@ -220,52 +216,47 @@ msgid ""
 "Select this option to show Israeli holidays; including national, non-"
 "religious holidays."
 msgstr ""
+"Atlasiet šo opciju, lai rādītu Izraēlas svētku dienas, ieskaitot nacionālās, "
+"nereliģiskās svētku dienas."
 
 #: hebrewcalendar/configdialog.cpp:49
-#, fuzzy, kde-format
-#| msgid "Show weekly parsha"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show weekly parsha"
-msgstr "Rādīt iknedēļas paršu"
+msgstr "Rādīt nedēļas paršu"
 
 #: hebrewcalendar/configdialog.cpp:50
-#, fuzzy, kde-format
-#| msgid "Show weekly parsha"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Include weekly parsha days"
-msgstr "Rādīt iknedēļas paršu"
+msgstr "Iekļaut nedēļas paršas dienas"
 
 #: hebrewcalendar/configdialog.cpp:51
-#, fuzzy, kde-format
-#| msgid "Sets options related to the date and time of the event or to-do."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show weekly parsha days."
-msgstr "Uzstāda šī notikuma vai darba datuma un laika opcijas."
+msgstr "Atlasiet šo opciju, lai rādītu nedēļas paršas dienas."
 
 #: hebrewcalendar/configdialog.cpp:55
-#, fuzzy, kde-format
-#| msgid "Show day of Omer"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show day of Omer"
-msgstr "Rādīt Omēra dienu"
+msgstr "Rādīt Omera dienu"
 
 #: hebrewcalendar/configdialog.cpp:56
-#, fuzzy, kde-format
-#| msgid "Show day of Omer"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Include days of the Omer"
-msgstr "Rādīt Omēra dienu"
+msgstr "Iekļaut Omera dienas"
 
 #: hebrewcalendar/configdialog.cpp:57
-#, fuzzy, kde-format
-#| msgid "Sets options related to the date and time of the event or to-do."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show days of the Omer period."
-msgstr "Uzstāda šī notikuma vai darba datuma un laika opcijas."
+msgstr "Atlasiet šo opciju, lai rādītu Omera perioda dienas."
 
 #: hebrewcalendar/configdialog.cpp:61
-#, fuzzy, kde-format
-#| msgid "Show Chol HaMoed"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show Chol HaMoed"
 msgstr "Rādīt Chol HaMoed"
@@ -274,105 +265,100 @@ msgstr "Rādīt Chol HaMoed"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Include days of the Chol HaMoed"
-msgstr ""
+msgstr "Iekļaut Chol HaMoed dienas"
 
 #: hebrewcalendar/configdialog.cpp:63
-#, fuzzy, kde-format
-#| msgid "Sets options related to the date and time of the event or to-do."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Select this option to show days of the Chol HaMoed."
-msgstr "Uzstāda šī notikuma vai darba datuma un laika opcijas."
+msgstr "Atlasiet šo opciju, lai rādītu Chol HaMoed dienas."
 
 #: hebrewcalendar/hebrew.cpp:189
 #, kde-format
 msgctxt "Hebrew month 1 - KLocale::LongName"
 msgid "Tishrey"
-msgstr ""
+msgstr "Tišri"
 
 #: hebrewcalendar/hebrew.cpp:191
 #, kde-format
 msgctxt "Hebrew month 2 - KLocale::LongName"
 msgid "Heshvan"
-msgstr ""
+msgstr "Hešvans"
 
 #: hebrewcalendar/hebrew.cpp:193
 #, kde-format
 msgctxt "Hebrew month 3 - KLocale::LongName"
 msgid "Kislev"
-msgstr ""
+msgstr "Kislevs"
 
 #: hebrewcalendar/hebrew.cpp:195
-#, fuzzy, kde-format
-#| msgid "Tzom Tevet"
+#, kde-format
 msgctxt "Hebrew month 4 - KLocale::LongName"
 msgid "Tevet"
-msgstr "Tzom Tevet"
+msgstr "Tevets"
 
 #: hebrewcalendar/hebrew.cpp:197
-#, fuzzy, kde-format
-#| msgid "Tu B'Shvat"
+#, kde-format
 msgctxt "Hebrew month 5 - KLocale::LongName"
 msgid "Shvat"
-msgstr "Tu Bševat"
+msgstr "Ševats"
 
 #: hebrewcalendar/hebrew.cpp:199
 #, kde-format
 msgctxt "Hebrew month 6 - KLocale::LongName"
 msgid "Adar"
-msgstr ""
+msgstr "Adars"
 
 #: hebrewcalendar/hebrew.cpp:201
 #, kde-format
 msgctxt "Hebrew month 7 - KLocale::LongName"
 msgid "Nisan"
-msgstr ""
+msgstr "Nisans"
 
 #: hebrewcalendar/hebrew.cpp:203
 #, kde-format
 msgctxt "Hebrew month 8 - KLocale::LongName"
 msgid "Iyar"
-msgstr ""
+msgstr "Ijars"
 
 #: hebrewcalendar/hebrew.cpp:205
 #, kde-format
 msgctxt "Hebrew month 9 - KLocale::LongName"
 msgid "Sivan"
-msgstr ""
+msgstr "Sivans"
 
 #: hebrewcalendar/hebrew.cpp:207
 #, kde-format
 msgctxt "Hebrew month 10 - KLocale::LongName"
 msgid "Tamuz"
-msgstr ""
+msgstr "Tamuzs"
 
 #: hebrewcalendar/hebrew.cpp:209
 #, kde-format
 msgctxt "Hebrew month 11 - KLocale::LongName"
 msgid "Av"
-msgstr ""
+msgstr "Avs"
 
 #: hebrewcalendar/hebrew.cpp:211
 #, kde-format
 msgctxt "Hebrew month 12 - KLocale::LongName"
 msgid "Elul"
-msgstr ""
+msgstr "Eluls"
 
 #: hebrewcalendar/hebrew.cpp:213
 #, kde-format
 msgctxt "Hebrew month 13 - KLocale::LongName"
 msgid "Adar I"
-msgstr ""
+msgstr "Adars I"
 
 #: hebrewcalendar/hebrew.cpp:215
 #, kde-format
 msgctxt "Hebrew month 14 - KLocale::LongName"
 msgid "Adar II"
-msgstr ""
+msgstr "Adars II"
 
 #: hebrewcalendar/hebrew.cpp:227
-#, fuzzy, kde-format
-#| msgctxt "monthname year"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "1. day of the month 2. hebrew month"
 msgid "%1 %2"
 msgstr "%1 %2"
@@ -393,7 +379,7 @@ msgstr ""
 #: hebrewcalendar/hebrew.cpp:240
 #, kde-format
 msgid "This plugin provides the date in the Jewish calendar."
-msgstr "Šis spraudnis parāda datumu Ebreju kalendārā."
+msgstr "Šis spraudnis parāda datumu ebreju kalendārā."
 
 #: hebrewcalendar/holiday.cpp:78
 #, kde-format
@@ -459,7 +445,7 @@ msgstr "Erev Shavuot"
 #: hebrewcalendar/holiday.cpp:232
 #, kde-format
 msgid "Shavuot"
-msgstr "Šavut"
+msgstr "Šavuots"
 
 #: hebrewcalendar/holiday.cpp:243
 #, kde-format
@@ -614,10 +600,9 @@ msgid "Sh. HaHodesh"
 msgstr "Sh. HaHodesh"
 
 #: hebrewcalendar/holiday.cpp:497
-#, fuzzy, kde-format
-#| msgid " Omer"
+#, kde-format
 msgid "%1 Omer"
-msgstr " Omer"
+msgstr "%1. Omera diena"
 
 #: hebrewcalendar/parsha.cpp:27
 #, kde-format
@@ -889,79 +874,70 @@ msgid "Haazinu"
 msgstr "Haazinu"
 
 #: lunarphases/configdialog.cpp:27
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Configure Day Numbers"
+#, kde-format
 msgctxt "@title:window"
 msgid "Configure Lunar Phases"
-msgstr "Konfigurēt dienas numurus"
+msgstr "Konfigurēt Mēness fāzes"
 
 #: lunarphases/configdialog.cpp:42
 #, kde-format
 msgctxt "@title:group"
 msgid "Choose your hemisphere"
-msgstr ""
+msgstr "Izvēlieties savu puslodi"
 
 #: lunarphases/configdialog.cpp:47
 #, kde-format
 msgctxt "@option:radio"
 msgid "Northern Hemisphere"
-msgstr ""
+msgstr "Ziemeļu puslode"
 
 #: lunarphases/configdialog.cpp:48
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the lunar phases for the northern hemisphere"
-msgstr ""
+msgstr "Rādīt Mēness fāzes ziemeļu puslodei"
 
 #: lunarphases/configdialog.cpp:49
-#, fuzzy, kde-format
-#| msgid "Check this box if you want to show seconds on the current-time line."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select this option to show the moon phases if you live in the northern "
 "hemisphere."
 msgstr ""
-"Atzīmējiet šo, ja vēlaties, lai pie pašreizējā laika līnijas rādītu sekundes."
+"Atlasiet šo opciju, lai rādītu Mēness fāzes, ja dzīvojat ziemeļu puslodē."
 
 #: lunarphases/configdialog.cpp:52
 #, kde-format
 msgctxt "@option:radio"
 msgid "Southern Hemisphere"
-msgstr ""
+msgstr "Dienvidu puslode"
 
 #: lunarphases/configdialog.cpp:53
-#, fuzzy, kde-format
-#| msgid "Check this box if you want to show seconds on the current-time line."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the lunar phases for the southern hemisphere"
-msgstr ""
-"Atzīmējiet šo, ja vēlaties, lai pie pašreizējā laika līnijas rādītu sekundes."
+msgstr "Rādīt Mēness fāzes dienvidu puslodei"
 
 #: lunarphases/configdialog.cpp:54
-#, fuzzy, kde-format
-#| msgid "Check this box if you want to show seconds on the current-time line."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Select this option to show the moon phases if you live in the southern "
 "hemisphere."
 msgstr ""
-"Atzīmējiet šo, ja vēlaties, lai pie pašreizējā laika līnijas rādītu sekundes."
+"Atlasiet šo opciju, lai rādītu Mēness fāzes, ja dzīvojat dienvidu puslodē."
 
 #: lunarphases/lunarphases.cpp:99
-#, fuzzy, kde-format
-#| msgid ""
-#| "This plugin displays the day's lunar phase (New, First, Last, Full). "
-#| "Currently, the phase is computed for noon at UTC; therefore, you should "
-#| "expect variations by 1 day in either direction."
+#, kde-format
 msgid ""
 "This plugin displays the day's lunar phase (New, First, Last, Full). The "
 "phase is computed for noon in the system timezone. Crescent and Gibbous "
 "phases are not displayed."
 msgstr ""
-"Šis spraudnis rāda mēness fāzi (jauns, augošs, dilstošs, pilns). Šobrīd šo "
-"fāzi aprēķina pusnaktij pēc UTC laika, tāpēc iespējams variācijas pa vienu "
-"dienu abos virzienos."
+"Šis spraudnis rāda dienas Mēness fāzi (jauns mēness, pirmais ceturksnis, "
+"pēdējais ceturksnis, pilnmēness). Fāze tiek aprēķināta pusdienlaikam "
+"sistēmas laika joslā. Sirpja un dilstošā/augošā Mēness starpfāzes netiek "
+"rādītas."
 
 #: picoftheday/configdialog.cpp:29
 #, kde-format
@@ -987,6 +963,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "Scale the thumbnail as needed to fill the space, ignoring the aspect ratio"
 msgstr ""
+"Mērogot sīktēlu tā, lai tas aizpildītu vietu, neievērojot malu attiecību"
 
 #: picoftheday/configdialog.cpp:50
 #, kde-format
@@ -1005,7 +982,7 @@ msgstr "Saglabāt malu attiecību"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scale the thumbnail as large as possible with the same aspect ratio"
-msgstr ""
+msgstr "Mērogot sīktēlu pēc iespējas lielāku, saglabājot malu attiecību"
 
 #: picoftheday/configdialog.cpp:57
 #, kde-format
@@ -1021,13 +998,14 @@ msgstr ""
 #, kde-format
 msgctxt "@option:radio"
 msgid "Keep aspect ratio by expanding"
-msgstr "Saglabāt malu attiecību izvēršot"
+msgstr "Saglabāt malu attiecību, izvēršot"
 
 #: picoftheday/configdialog.cpp:63
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scale the thumbnail to fill the space, possibly cropping the image"
 msgstr ""
+"Mērogot sīktēlu tā, lai tas aizpildītu vietu, iespējams, apgriežot attēlu"
 
 #: picoftheday/configdialog.cpp:65
 #, kde-format
@@ -1041,7 +1019,7 @@ msgstr ""
 #: picoftheday/element.cpp:210
 #, kde-format
 msgid "Wikipedia POTD: %1"
-msgstr "Vikipēdijas dienas bilde: %1"
+msgstr "Vikipēdijas dienas attēls: %1"
 
 #: picoftheday/element.cpp:327
 #, kde-format
@@ -1051,7 +1029,7 @@ msgstr "Attēla lapa"
 #: picoftheday/element.cpp:327
 #, kde-format
 msgid "Loading..."
-msgstr "Ielādē..."
+msgstr "Ielādē…"
 
 #: picoftheday/element.cpp:333
 #, kde-format
@@ -1066,7 +1044,7 @@ msgstr "<qt>Šis spraudnis rāda Vikipēdijas <i>dienas attēlu</i>.</qt>"
 #: thisdayinhistory/thisdayinhistory.cpp:27
 #, kde-format
 msgid "This plugin provides links to Wikipedia's 'This Day in History' pages."
-msgstr "Šis spraudnis rāda saites uz Wikipēdijas 'Šī diena vēsturē' lapu."
+msgstr "Šis spraudnis rāda saites uz Vikipēdijas „Šī diena vēsturē“ lapām."
 
 #: thisdayinhistory/thisdayinhistory.cpp:35
 #, kde-format
@@ -1078,7 +1056,7 @@ msgstr "Šī diena vēsturē"
 #, kde-format
 msgctxt "Localized Wikipedia website"
 msgid "https://en.wikipedia.org/wiki/"
-msgstr "http://lv.wikipedia.org/wiki/"
+msgstr "https://lv.wikipedia.org/wiki/"
 
 #: thisdayinhistory/thisdayinhistory.cpp:38
 #, kde-format
@@ -1112,10 +1090,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Pesonīgais organizators"
 
 #, fuzzy
-#~| msgid ""
-#~| "(c) 1997-1999 Preston Brown\n"
-#~| "(c) 2000-2004,2007 Cornelius Schumacher\n"
-#~| "(c) 2004-2005 Reinhold Kainhofer"
 #~ msgid ""
 #~ "Copyright © 1997–1999 Preston Brown\n"
 #~ "Copyright © 2000–2004, 2007 Cornelius Schumacher\n"
@@ -1249,7 +1223,6 @@ msgstr "MMMM_yyyy"
 #~ "%1.</qt>"
 
 #, fuzzy
-#~| msgid "Time bar"
 #~ msgid "Hide menu bar"
 #~ msgstr "Laika josla"
 
@@ -1286,12 +1259,10 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Eksportēt &tīmekļa lapu..."
 
 #, fuzzy
-#~| msgid "Import &Calendar..."
 #~ msgid "Export as &iCalendar..."
 #~ msgstr "Importēt &kalendāru..."
 
 #, fuzzy
-#~| msgid "Import &Calendar..."
 #~ msgid "Export as &vCalendar..."
 #~ msgstr "Importēt &kalendāru..."
 
@@ -1311,7 +1282,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "&Mēnesis"
 
 #, fuzzy
-#~| msgid "Agenda view"
 #~ msgid "&Agenda"
 #~ msgstr "Dienaskārtības skats"
 
@@ -1417,18 +1387,14 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Izveidot jaunu dienasgrāmatas ierakstu"
 
 #, fuzzy
-#~| msgctxt "@action:button"
-#~| msgid "Configure &Plugin..."
 #~ msgid "Configure View..."
 #~ msgstr "Konfigurēt s&praudni..."
 
 #, fuzzy
-#~| msgid "Configure Holidays"
 #~ msgid "Configure"
 #~ msgstr "Konfigurēt svētku dienas"
 
 #, fuzzy
-#~| msgid "Configure &Date && Time..."
 #~ msgid "Configure the view"
 #~ msgstr "Konfigurēt &datumu un laiku..."
 
@@ -1494,17 +1460,14 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Pārvaldīt k&ategorijas..."
 
 #, fuzzy
-#~| msgid "&Configure Calendar..."
 #~ msgid "&Configure KOrganizer..."
 #~ msgstr "&Konfigurēt kalendāru..."
 
 #, fuzzy
-#~| msgid "The item information was successfully sent."
 #~ msgid "New calendar added successfully"
 #~ msgstr "Ieraksta informācija veiksmīgi nosūtīta."
 
 #, fuzzy
-#~| msgid "Could not load calendar '%1'."
 #~ msgid "Could not add a calendar. Error: %1"
 #~ msgstr "Neizdevās ielādēt kalendāru `%1`."
 
@@ -1539,7 +1502,6 @@ msgstr "MMMM_yyyy"
 #~ "Neizdevās importēt."
 
 #, fuzzy
-#~| msgid "Error Occurred"
 #~ msgid "An error occurred: %1"
 #~ msgstr "Gadījās kļūda"
 
@@ -1563,7 +1525,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Saglabāts kalendārs '%1'."
 
 #, fuzzy
-#~| msgid "Active Calendar"
 #~ msgid "Select path for HTML calendar export"
 #~ msgstr "Aktīvais kalendāts"
 
@@ -1590,7 +1551,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Neizdevās palaist datuma un laika formāta kontroles moduli."
 
 #, fuzzy
-#~| msgid "Could not load calendar '%1'."
 #~ msgid "Could not load calendar %1."
 #~ msgstr "Neizdevās ielādēt kalendāru `%1`."
 
@@ -1641,7 +1601,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Atsaukt"
 
 #, fuzzy
-#~| msgid "Redo (%1)"
 #~ msgid "Redo: %1"
 #~ msgstr "Pārdarīt (%1)"
 
@@ -1652,7 +1611,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Nederīgs URL '%1'."
 
 #, fuzzy
-#~| msgid "Import Calendar"
 #~ msgctxt "@title:window"
 #~ msgid "Import Calendar"
 #~ msgstr "Importēt kalendāru"
@@ -1664,21 +1622,16 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Pievienot kā jaunu kalendāru"
 
 #, fuzzy
-#~| msgctxt "@label in QuickSearchLine"
-#~| msgid "Search"
 #~ msgctxt ""
 #~ "@info/plain Displayed grayed-out inside the textbox, verb to search"
 #~ msgid "Search"
 #~ msgstr "Meklēt"
 
 #, fuzzy
-#~| msgid "Start searching"
 #~ msgid "searching..."
 #~ msgstr "Sākt meklēšanu"
 
 #, fuzzy
-#~| msgctxt "@title"
-#~| msgid "Properties for %1"
 #~ msgctxt "@title:window"
 #~ msgid "Properties of Calendar Folder %1"
 #~ msgstr "%1 īpašības"
@@ -1693,23 +1646,18 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Izmantot par &noklusēto kalendāru"
 
 #, fuzzy
-#~| msgid "Remove Template"
 #~ msgid "Remove from list"
 #~ msgstr "Izņemt sagatavi"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "Add calendar"
 #~ msgid "Add Calendar"
 #~ msgstr "Pievienot kalendāru"
 
 #, fuzzy
-#~| msgid "<qt>Do you really want to remove the calendar <b>%1</b>?</qt>"
 #~ msgid "Do you really want to delete calendar %1?"
 #~ msgstr "<qt>Vai tiešām vēlaties izņemt šo kalendāru <b>%1</b>?</qt>"
 
 #, fuzzy
-#~| msgid "Default Calendar"
 #~ msgid "Delete Calendar"
 #~ msgstr "Noklusētais kalendārs"
 
@@ -1774,12 +1722,10 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Padarīt apakšdarbus neatkarīgus"
 
 #, fuzzy
-#~| msgid "&Toggle Reminder"
 #~ msgid "Toggle Reminder"
 #~ msgstr "&Pārslēgt atgādinājumu"
 
 #, fuzzy
-#~| msgid "Togg&le To-do Completed"
 #~ msgid "Toggle To-do Completed"
 #~ msgstr "Pārs&lēgt pabeigtos darbus"
 
@@ -1825,7 +1771,6 @@ msgstr "MMMM_yyyy"
 #~ "Neizdevās pievienot ierakstu \"%1\" pie %2. Ieraksts nav pārvietots."
 
 #, fuzzy
-#~| msgid "Do you want to dissociate the occurrence at %1 from the recurrence?"
 #~ msgid "Do you want to dissociate the occurrence on %1 from the recurrence?"
 #~ msgstr "Vai vēlaties nošķirt šo reizi %1 no pārējām atkārtošanās reizēm?"
 
@@ -1836,9 +1781,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "&Nošķirt"
 
 #, fuzzy
-#~| msgid ""
-#~| "Do you want to dissociate the occurrence at %1 from the recurrence or "
-#~| "also dissociate future ones?"
 #~ msgid ""
 #~ "Do you want to dissociate the occurrence on %1 from the recurrence or "
 #~ "also dissociate future ones?"
@@ -1868,7 +1810,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Neizdevās nošķirt reizi"
 
 #, fuzzy
-#~| msgid "Calendars"
 #~ msgid "iCalendars (*.ics)"
 #~ msgstr "Kalendāri"
 
@@ -1884,7 +1825,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Neizdevās ierakstīt iCalendar failā %1. %2"
 
 #, fuzzy
-#~| msgid "The journal entries can not be exported to a vCalendar file."
 #~ msgid "The journal entries cannot be exported to a vCalendar file."
 #~ msgstr "Dienasgrāmatas ierakstus nevar eksportēt vCalendar falā."
 
@@ -1892,7 +1832,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Datu zaudēšanas brīdinājums "
 
 #, fuzzy
-#~| msgid "Calendars"
 #~ msgid "vCalendars (*.vcs)"
 #~ msgstr "Kalendāri"
 
@@ -1928,12 +1867,10 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Dzēst visus"
 
 #, fuzzy
-#~| msgid "Delete To-do"
 #~ msgid "Delete parent to-do"
 #~ msgstr "Dzēst darbu"
 
 #, fuzzy
-#~| msgid "Deleting sub-to-dos"
 #~ msgid "Delete parent to-do and sub-to-dos"
 #~ msgstr "Dzēš apakšdarbus"
 
@@ -1979,12 +1916,10 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Dzēst &visas"
 
 #, fuzzy
-#~| msgid "Strike &out completed to-do summaries"
 #~ msgid "There are no completed to-dos to purge."
 #~ msgstr "Pārsvītr&ot pabeigto darbu kopsavilkumus"
 
 #, fuzzy
-#~| msgid "Delete all completed to-dos?"
 #~ msgid "Delete all completed to-dos from checked calendars?"
 #~ msgstr "Dzēst visus pabeigtos darbus?"
 
@@ -2011,12 +1946,10 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Neizdevās pārvietot"
 
 #, fuzzy
-#~| msgid "Hide co&mpleted to-dos"
 #~ msgid "0 completed to-dos were purged."
 #~ msgstr "Slēpt &pabeigtos darbus"
 
 #, fuzzy
-#~| msgid "Hide co&mpleted to-dos"
 #~ msgid "%1 completed to-do was purged."
 #~ msgid_plural "%1 completed to-dos were purged."
 #~ msgstr[0] "Slēpt &pabeigtos darbus"
@@ -2024,55 +1957,40 @@ msgstr "MMMM_yyyy"
 #~ msgstr[2] "Slēpt &pabeigtos darbus"
 
 #, fuzzy
-#~| msgid "Purging completed to-dos"
 #~ msgid "An error occurred while purging completed to-dos: %1"
 #~ msgstr "Aizvāc pabeigtos darbus"
 
 #, fuzzy
-#~| msgctxt "@title:tab general to-do settings"
-#~| msgid "General"
 #~ msgctxt "@title:tab General settings for a folder."
 #~ msgid "General"
 #~ msgstr "Pamata"
 
 #, fuzzy
-#~| msgctxt "filter name"
-#~| msgid "Name:"
 #~ msgctxt "@label:textbox Name of the folder."
 #~ msgid "&Name:"
 #~ msgstr "Nosaukums:"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "Set the end date"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Set the folder name"
 #~ msgstr "Norāda beigu datumu"
 
 #, fuzzy
-#~| msgctxt "@info:whatsthis"
-#~| msgid "Type any string you desire here for the name of the attachment"
 #~ msgctxt "@info:whatsthis"
 #~ msgid "Enter a name here to set the name of this folder."
 #~ msgstr "Šeit ievadiet jebkādu tekstu, kas būs pielikuma nosaukums"
 
 #, fuzzy
-#~| msgid "No reminders"
 #~ msgctxt "@option:check"
 #~ msgid "Block reminders locally"
 #~ msgstr "Nav atgādinājumu"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "The reminder is set for this date/time"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Ignore reminders from this calendar"
 #~ msgstr "Atgādinājums ir iestatīts šajā datumā/laikā"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to search To-do items that match the search "
-#~| "criteria."
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""
 #~ "Check this box if you do not want to receive reminders from items "
@@ -2082,22 +2000,16 @@ msgstr "MMMM_yyyy"
 #~ "kritērijiem."
 
 #, fuzzy
-#~| msgctxt "@title:group"
-#~| msgid "Calendar Decorations"
 #~ msgctxt "@option:check"
 #~ msgid "&Use custom icon:"
 #~ msgstr "Kalendāra dekorācijas"
 
 #, fuzzy
-#~| msgctxt "@title:group"
-#~| msgid "Calendar Decorations"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Set a custom icon"
 #~ msgstr "Kalendāra dekorācijas"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to show seconds on the current-time line."
 #~ msgctxt "@info:whatsthis"
 #~ msgid "Check this box if you want to set a custom icon for this folder."
 #~ msgstr ""
@@ -2154,7 +2066,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Filtru rīkjosla"
 
 #, fuzzy
-#~| msgid "Calendars"
 #~ msgid "Calendar Colors"
 #~ msgstr "Kalendāri"
 
@@ -2243,32 +2154,25 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Rādīt kontekstā"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Create to-do"
 #~ msgctxt "@title:window"
 #~ msgid "Create Note"
 #~ msgstr "Izveidot darbu"
 
 #, fuzzy
-#~| msgid "&Cancel"
 #~ msgctxt "@action:discard creating note"
 #~ msgid "Cancel"
 #~ msgstr "&Atcelt"
 
 #, fuzzy
-#~| msgctxt "@title:tab"
-#~| msgid "Save"
 #~ msgctxt "@action:save note"
 #~ msgid "Save"
 #~ msgstr "Saglabāt"
 
 #, fuzzy
-#~| msgid "&Title:"
 #~ msgid "Title:"
 #~ msgstr "&Virsraksts:"
 
 #, fuzzy
-#~| msgid "Text"
 #~ msgid "Text:"
 #~ msgstr "Tekstu"
 
@@ -2294,13 +2198,10 @@ msgstr "MMMM_yyyy"
 #~ "Netika atrasts neviens ieraksts, kas atbilstu jūsu meklēšanas izteiksmei."
 
 #, fuzzy
-#~| msgid "Search In"
 #~ msgid "Search Results"
 #~ msgstr "Meklēt"
 
 #, fuzzy
-#~| msgid "1 Subitem:"
-#~| msgid_plural "%1 Subitems:"
 #~ msgid "%1 item"
 #~ msgid_plural "%1 items"
 #~ msgstr[0] "%1 apakšvienība:"
@@ -2308,15 +2209,11 @@ msgstr "MMMM_yyyy"
 #~ msgstr[2] "%1 apakšvienība:"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "Decline the invitation"
 #~ msgctxt "A collection of all declined invidations."
 #~ msgid "Declined Invitations"
 #~ msgstr "Noraidīt ielūgumu"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "Decline the invitation"
 #~ msgctxt "A collection of all open invidations."
 #~ msgid "Open Invitations"
 #~ msgstr "Noraidīt ielūgumu"
@@ -2331,7 +2228,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Neizdevās augšupielādēt ekporta failu."
 
 #, fuzzy
-#~| msgid "Web page successfully written to \"%1\""
 #~ msgid "Web page successfully written to \"%1\". Do you want to show it?"
 #~ msgstr "Tīmekļā lapa veiksmīgi ierakstīta \"%1\""
 
@@ -2343,131 +2239,105 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Eksporta statuss"
 
 #, fuzzy
-#~| msgid "Show Date Number"
 #~ msgid "Show page Web"
 #~ msgstr "Rādīt dienas numuru"
 
 #, fuzzy
-#~| msgctxt "@item:inlistbox range is computed automatically"
-#~| msgid "Automatic"
 #~ msgctxt "@info:status"
 #~ msgid "Automatic Export: %1"
 #~ msgstr "Automātisks"
 
 #, fuzzy
-#~| msgid "Start Time"
 #~ msgctxt "@title:column event start time"
 #~ msgid "Start Time"
 #~ msgstr "Sākuma laiks"
 
 #, fuzzy
-#~| msgid "End Time"
 #~ msgctxt "@title:column event end time"
 #~ msgid "End Time"
 #~ msgstr "Beigu laiks"
 
 #, fuzzy
-#~| msgctxt "@action:intoolbar create a new event"
-#~| msgid "Event"
 #~ msgctxt "@title:column event description"
 #~ msgid "Event"
 #~ msgstr "Notikums"
 
 #, fuzzy
-#~| msgid "Locations"
 #~ msgctxt "@title:column event locatin"
 #~ msgid "Location"
 #~ msgstr "Vietas"
 
 #, fuzzy
-#~| msgid "Categories"
 #~ msgctxt "@title:column event categories"
 #~ msgid "Categories"
 #~ msgstr "Kategorijas"
 
 #, fuzzy
-#~| msgid "&Attendees"
 #~ msgctxt "@title:column event attendees"
 #~ msgid "Attendees"
 #~ msgstr "&Dalībnieki"
 
 #, fuzzy
-#~| msgid "To-do"
 #~ msgctxt "@title:column"
 #~ msgid "To-do"
 #~ msgstr "Darbs"
 
 #, fuzzy
-#~| msgid "Priority"
 #~ msgctxt "@title:column to-do priority"
 #~ msgid "Priority"
 #~ msgstr "Prioritāte"
 
 #, fuzzy
-#~| msgctxt "@label to-do percentage complete"
-#~| msgid "Complete"
 #~ msgctxt "@title:column to-do percent completed"
 #~ msgid "Completed"
 #~ msgstr "Pabeigts"
 
 #, fuzzy
-#~| msgid "Due Date"
 #~ msgctxt "@title:column to-do due date"
 #~ msgid "Due Date"
 #~ msgstr "Termiņš"
 
 #, fuzzy
-#~| msgid "Locations"
 #~ msgctxt "@title:column to-do location"
 #~ msgid "Location"
 #~ msgstr "Vietas"
 
 #, fuzzy
-#~| msgid "Categories"
 #~ msgctxt "@title:column to-do categories"
 #~ msgid "Categories"
 #~ msgstr "Kategorijas"
 
 #, fuzzy
-#~| msgid "&Attendees"
 #~ msgctxt "@title:column to-do attendees"
 #~ msgid "Attendees"
 #~ msgstr "&Dalībnieki"
 
 #, fuzzy
-#~| msgid "To-dos to Print"
 #~ msgctxt "@title:column sub-to-dos of the parent to-do"
 #~ msgid "Sub-To-dos of: "
 #~ msgstr "Drukājamie darbi"
 
 #, fuzzy
-#~| msgid "To-dos"
 #~ msgctxt "@title:column sub-to-dos of the parent to-do"
 #~ msgid "Sub-To-dos"
 #~ msgstr "Darbi"
 
 #, fuzzy
-#~| msgctxt "Percent complete"
-#~| msgid "%1 %"
 #~ msgctxt "@info to-do percent complete"
 #~ msgid "%1 %"
 #~ msgstr "%1 %"
 
 #, fuzzy
-#~| msgid "- %1"
 #~ msgctxt "@info page creator name only"
 #~ msgid "by %1 "
 #~ msgstr "- %1"
 
 #, fuzzy
-#~| msgid "Edit %1"
 #~ msgctxt "@info page credit name only"
 #~ msgid "with %1"
 #~ msgstr "Rediģēt %1"
 
 #, fuzzy
-#~| msgctxt "summary, location"
-#~| msgid "%1, %2"
 #~ msgctxt "@info holiday by date and name"
 #~ msgid "%1, %2"
 #~ msgstr "%1, %2"
@@ -2476,65 +2346,50 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Tekstu"
 
 #, fuzzy
-#~| msgid "Select a month"
 #~ msgid "Selection"
 #~ msgstr "Izvēlieties mēnesi"
 
 #, fuzzy
-#~| msgid "Date && Time"
 #~ msgid "Date & Time"
 #~ msgstr "Datums un laiks"
 
 #, fuzzy
-#~| msgid "&Date:"
 #~ msgid "Date"
 #~ msgstr "&Datums:"
 
 #, fuzzy
-#~| msgid "Tobias König"
 #~ msgid "(c) 2004 Tobias Koenig"
 #~ msgstr "Tobias König"
 
 #, fuzzy
-#~| msgid "Tobias König"
 #~ msgid "Tobias Koenig"
 #~ msgstr "Tobias König"
 
 #, fuzzy
-#~| msgid "<qt>Do you really want to remove the calendar <b>%1</b>?</qt>"
 #~ msgid "<qt>Do you really want to delete '<b>%1</b>'?</qt>"
 #~ msgstr "<qt>Vai tiešām vēlaties izņemt šo kalendāru <b>%1</b>?</qt>"
 
 #, fuzzy
-#~| msgid "Import Calendar"
 #~ msgid "Import Page"
 #~ msgstr "Importēt kalendāru"
 
 #, fuzzy
-#~| msgctxt "@label filter for KUrlRequester"
-#~| msgid "*.ics|iCalendar Files"
 #~ msgid "Designer Files (*.ui)"
 #~ msgstr "*.ics|iCalendar faili"
 
 #, fuzzy
-#~| msgid "Delete"
 #~ msgid "Delete Page"
 #~ msgstr "Dzēst"
 
 #, fuzzy
-#~| msgid "Import &Calendar..."
 #~ msgid "Import Page..."
 #~ msgstr "Importēt &kalendāru..."
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Type:"
 #~ msgid "Type:"
 #~ msgstr "Tips:"
 
 #, fuzzy
-#~| msgctxt "login name on the Kolab server"
-#~| msgid "Username:"
 #~ msgid "Classname:"
 #~ msgstr "Lietotājvārds:"
 
@@ -2583,19 +2438,14 @@ msgstr "MMMM_yyyy"
 #~ msgstr "&Dzēst"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Create to-do"
 #~ msgid "Create To-do"
 #~ msgstr "Izveidot darbu"
 
 #, fuzzy
-#~| msgid "Create a new Event"
 #~ msgid "Create Event"
 #~ msgstr "Izveidot jaunu notikumu"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Create to-do"
 #~ msgid "Create Note"
 #~ msgstr "Izveidot darbu"
 
@@ -2615,19 +2465,14 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Neizdevās saglabāt %1 \"%2\"."
 
 #, fuzzy
-#~| msgid "Calendar Configuration"
 #~ msgid "Event Summary Configuration"
 #~ msgstr "Kalendāra konfigurācija"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "The event or to-do title"
 #~ msgid "Show events for today only"
 #~ msgstr "Notikuma vai darba nosaukums"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to show seconds on the current-time line."
 #~ msgid ""
 #~ "Check this box if you want to see events occurring on this date only."
 #~ msgstr ""
@@ -2635,13 +2480,10 @@ msgstr "MMMM_yyyy"
 #~ "sekundes."
 
 #, fuzzy
-#~| msgid "Today"
 #~ msgid "&Today only"
 #~ msgstr "Šodiena"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to show seconds on the current-time line."
 #~ msgid ""
 #~ "Check this box if you want to see events that start sometime during the "
 #~ "next 31 days."
@@ -2650,99 +2492,73 @@ msgstr "MMMM_yyyy"
 #~ "sekundes."
 
 #, fuzzy
-#~| msgctxt "@info:whatsthis"
-#~| msgid "Select the ending date for this event."
 #~ msgid "Select the days for showing upcoming events"
 #~ msgstr "Izvēlieties notikuma beigu laiku."
 
 #, fuzzy
-#~| msgid "1 day"
-#~| msgid_plural "%1 days"
 #~ msgid "1 day"
 #~ msgstr "%1 diena"
 
 #, fuzzy
-#~| msgctxt "@label suffix in the N days spin box"
-#~| msgid " days"
 #~ msgctxt "days to show in summary"
 #~ msgid " days"
 #~ msgstr " dienas"
 
 #, fuzzy
-#~| msgid "Birthdays"
 #~ msgid "Show &birthdays"
 #~ msgstr "Dzimšanas dienas"
 
 #, fuzzy
-#~| msgctxt "@title:group email settings"
-#~| msgid "Email Settings"
 #~ msgid "Groupware Settings"
 #~ msgstr "E-pasta iestatījumi"
 
 #, fuzzy
-#~| msgid "Show two calendars side-by-side"
 #~ msgid "Show events belonging to my calendars only"
 #~ msgstr "Rādīt divus kalendārus blakus"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to match item summaries against your search "
-#~| "pattern."
 #~ msgid ""
 #~ "Check this box if you want the summary to show events belonging to your "
 #~ "calendars only."
 #~ msgstr "Atzīmējiet šo, ja vēlaties meklēt arī ierakstu kopsavilkumus."
 
 #, fuzzy
-#~| msgid "Show sub-day events as:"
 #~ msgid "Show &my events only"
 #~ msgstr "Attēlot par dienu īsākus notikumus kā:"
 
 #, fuzzy
-#~| msgctxt "incidence category: appointment"
-#~| msgid "Appointment"
 #~ msgid "&Edit Appointment..."
 #~ msgstr "Tikšanās"
 
 #, fuzzy
-#~| msgctxt "incidence category: appointment"
-#~| msgid "Appointment"
 #~ msgid "&Delete Appointment"
 #~ msgstr "Tikšanās"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Edit Event : %1"
 #~ msgid "Edit Event: \"%1\""
 #~ msgstr "Redīģē notikumu : %1"
 
 #, fuzzy
-#~| msgid "New &Journal..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "New Journal..."
 #~ msgstr "&Jauns dienasgrāmatas ieraksts..."
 
 #, fuzzy
-#~| msgid "Create a new Journal"
 #~ msgctxt "@info:status"
 #~ msgid "Create a new journal"
 #~ msgstr "Izveidot jaunu dienasgrāmatas ierakstu"
 
 #, fuzzy
-#~| msgid "Journal"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Sync Journal"
 #~ msgstr "Dienasgrāmata"
 
 #, fuzzy
-#~| msgid "Check this option to show note lines."
 #~ msgctxt "@info:whatsthis"
 #~ msgid "Choose this option to synchronize your groupware journal entries."
 #~ msgstr "Atzīmējiet šo, lai rādītu piezīmju līnijas."
 
 #, fuzzy
-#~| msgid "1 day"
-#~| msgid_plural "%1 days"
 #~ msgid " day"
 #~ msgid_plural " days"
 #~ msgstr[0] "%1 diena"
@@ -2750,44 +2566,36 @@ msgstr "MMMM_yyyy"
 #~ msgstr[2] "%1 dienu"
 
 #, fuzzy
-#~| msgid "New E&vent..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "New Event..."
 #~ msgstr "Jauns &notikums..."
 
 #, fuzzy
-#~| msgid "Create a new Event"
 #~ msgctxt "@info:status"
 #~ msgid "Create a new event"
 #~ msgstr "Izveidot jaunu notikumu"
 
 #, fuzzy
-#~| msgid "Search Calendar"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Sync Calendar"
 #~ msgstr "Meklēt kalendārā"
 
 #, fuzzy
-#~| msgid "Check this option to exclude private events"
 #~ msgctxt "@info:whatsthis"
 #~ msgid "Choose this option to synchronize your groupware events."
 #~ msgstr "Atzīmējiet šo, lai nedrukātu privātos notikumus"
 
 #, fuzzy
-#~| msgctxt "incidence category"
-#~| msgid "Meeting"
 #~ msgctxt "@item"
 #~ msgid "Meeting"
 #~ msgstr "Tikšanās"
 
 #, fuzzy
-#~| msgid "Notes:"
 #~ msgctxt "@item"
 #~ msgid "Note: %1"
 #~ msgstr "Piezīmes:"
 
 #, fuzzy
-#~| msgid "From: %1   To: %2   %3"
 #~ msgctxt "@item"
 #~ msgid ""
 #~ "From: %1\n"
@@ -2796,20 +2604,16 @@ msgstr "MMMM_yyyy"
 #~ msgstr "No: %1   Līdz: %2   %3"
 
 #, fuzzy
-#~| msgid "KMail"
 #~ msgctxt "@item"
 #~ msgid "Mail: %1"
 #~ msgstr "KMail"
 
 #, fuzzy
-#~| msgid "Today"
 #~ msgctxt "the appointment is today"
 #~ msgid "Today"
 #~ msgstr "Šodiena"
 
 #, fuzzy
-#~| msgid "1 day"
-#~| msgid_plural "%1 days"
 #~ msgid "in 1 day"
 #~ msgid_plural "in %1 days"
 #~ msgstr[0] "%1 diena"
@@ -2817,8 +2621,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr[2] "%1 dienu"
 
 #, fuzzy
-#~| msgid "1 minute"
-#~| msgid_plural "%1 minutes"
 #~ msgctxt "use abbreviation for minute to keep the text short"
 #~ msgid "1 min"
 #~ msgid_plural "%1 mins"
@@ -2827,86 +2629,67 @@ msgstr "MMMM_yyyy"
 #~ msgstr[2] "%1 minūšu"
 
 #, fuzzy
-#~| msgid "1 day"
-#~| msgid_plural "%1 days"
 #~ msgid "all day"
 #~ msgstr "%1 diena"
 
 #, fuzzy
-#~| msgid "%1 - %2"
 #~ msgctxt "Time from - to"
 #~ msgid "%1 - %2"
 #~ msgstr "%1 - %2"
 
 #, fuzzy
-#~| msgid "Redo (%1)"
 #~ msgctxt "next occurrence"
 #~ msgid "Next: %1"
 #~ msgstr "Pārdarīt (%1)"
 
 #, fuzzy
-#~| msgid "New &To-do..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "New To-do..."
 #~ msgstr "Jauns &darbs..."
 
 #, fuzzy
-#~| msgid "Create a new To-do"
 #~ msgctxt "@info:status"
 #~ msgid "Create a new to-do"
 #~ msgstr "Izveidot jaunu darbu"
 
 #, fuzzy
-#~| msgid "To-do List"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Sync To-do List"
 #~ msgstr "Darbu saraksts"
 
 #, fuzzy
-#~| msgctxt "@item:inlistbox"
-#~| msgid "after the to-do starts"
 #~ msgctxt "@info:status"
 #~ msgid "Synchronize groupware to-do list"
 #~ msgstr "pēc darba sākuma"
 
 #, fuzzy
-#~| msgid "Check this option to show note lines."
 #~ msgctxt "@info:whatsthis"
 #~ msgid "Choose this option to synchronize your groupware to-do list."
 #~ msgstr "Atzīmējiet šo, lai rādītu piezīmju līnijas."
 
 #, fuzzy
-#~| msgid "Calendar Configuration"
 #~ msgid "To-do Summary Configuration"
 #~ msgstr "Kalendāra konfigurācija"
 
 #, fuzzy
-#~| msgid "Show To-do View"
 #~ msgid "Show To-dos Due"
 #~ msgstr "Rādīt darbu skatu"
 
 #, fuzzy
-#~| msgid "To-do due today color"
 #~ msgid "Show To-dos due today only"
 #~ msgstr "Šodien pabeidzama darba krāsa"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to show seconds on the current-time line."
 #~ msgid "Check this box if you want to see To-dos due on this date only."
 #~ msgstr ""
 #~ "Atzīmējiet šo, ja vēlaties, lai pie pašreizējā laika līnijas rādītu "
 #~ "sekundes."
 
 #, fuzzy
-#~| msgid "Scroll forward to the next month"
 #~ msgid "Show To-dos due within the next month"
 #~ msgstr "Ritināt mēnesi uz priekšu"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to search To-do items that match the search "
-#~| "criteria."
 #~ msgid ""
 #~ "Check this box if you want to see To-dos that are due sometime during the "
 #~ "next 31 days."
@@ -2915,8 +2698,6 @@ msgstr "MMMM_yyyy"
 #~ "kritērijiem."
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to show seconds on the current-time line."
 #~ msgid ""
 #~ "Check this box if you want specify the number of days in the future for "
 #~ "pending To-dos."
@@ -2925,14 +2706,10 @@ msgstr "MMMM_yyyy"
 #~ "sekundes."
 
 #, fuzzy
-#~| msgid "Hide co&mpleted to-dos"
 #~ msgid "Hide completed To-dos"
 #~ msgstr "Slēpt &pabeigtos darbus"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to search To-do items that match the search "
-#~| "criteria."
 #~ msgid ""
 #~ "Check this box if you do not want to see To-dos that have already been "
 #~ "completed."
@@ -2941,33 +2718,24 @@ msgstr "MMMM_yyyy"
 #~ "kritērijiem."
 
 #, fuzzy
-#~| msgctxt "@label to-do percentage complete"
-#~| msgid "Complete"
 #~ msgid "&Completed"
 #~ msgstr "Pabeigts"
 
 #, fuzzy
-#~| msgid "Include to-dos &without due date"
 #~ msgid "Hide To-dos without a due date"
 #~ msgstr "Iekļaut darbus &bez termiņa"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to show seconds on the current-time line."
 #~ msgid "Check this box if you do not want to see open-ended To-dos."
 #~ msgstr ""
 #~ "Atzīmējiet šo, ja vēlaties, lai pie pašreizējā laika līnijas rādītu "
 #~ "sekundes."
 
 #, fuzzy
-#~| msgid "Hide &inactive to-dos"
 #~ msgid "Hide unstarted To-dos"
 #~ msgstr "Slēpt &neaktīvos darbus"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to search To-do items that match the search "
-#~| "criteria."
 #~ msgid ""
 #~ "Check this box if you do not want to see To-dos with a start date in the "
 #~ "future."
@@ -2976,14 +2744,10 @@ msgstr "MMMM_yyyy"
 #~ "kritērijiem."
 
 #, fuzzy
-#~| msgid "Hide &inactive to-dos"
 #~ msgid "Hide in-progress To-dos"
 #~ msgstr "Slēpt &neaktīvos darbus"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to search To-do items that match the search "
-#~| "criteria."
 #~ msgid ""
 #~ "Check this box if you do not want to see To-dos that have been started "
 #~ "but are not yet completed."
@@ -2992,14 +2756,10 @@ msgstr "MMMM_yyyy"
 #~ "kritērijiem."
 
 #, fuzzy
-#~| msgid "Hide co&mpleted to-dos"
 #~ msgid "Hide overdue To-dos"
 #~ msgstr "Slēpt &pabeigtos darbus"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to search To-do items that match the search "
-#~| "criteria."
 #~ msgid ""
 #~ "Check this box if you do not want to see To-dos that are past their due "
 #~ "date but have not yet been completed."
@@ -3008,38 +2768,29 @@ msgstr "MMMM_yyyy"
 #~ "kritērijiem."
 
 #, fuzzy
-#~| msgid "Show two calendars side-by-side"
 #~ msgid "Show To-dos belonging to my calendars only"
 #~ msgstr "Rādīt divus kalendārus blakus"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to match item summaries against your search "
-#~| "pattern."
 #~ msgid ""
 #~ "Check this box if you want the summary to show To-dos belonging to your "
 #~ "calendars only."
 #~ msgstr "Atzīmējiet šo, ja vēlaties meklēt arī ierakstu kopsavilkumus."
 
 #, fuzzy
-#~| msgid "&Show To-do"
 #~ msgid "Show &my To-dos only"
 #~ msgstr "&Rādīt darbu"
 
 #, fuzzy
-#~| msgid "Purge To-dos"
 #~ msgid "Pending To-dos"
 #~ msgstr "Tīrīt darbus"
 
 #, fuzzy
-#~| msgid "Today"
 #~ msgctxt "the to-do is due today"
 #~ msgid "Today"
 #~ msgstr "Šodiena"
 
 #, fuzzy
-#~| msgid "1 day"
-#~| msgid_plural "%1 days"
 #~ msgid "1 day ago"
 #~ msgid_plural "%1 days ago"
 #~ msgstr[0] "%1 diena"
@@ -3047,14 +2798,11 @@ msgstr "MMMM_yyyy"
 #~ msgstr[2] "%1 dienu"
 
 #, fuzzy
-#~| msgctxt "@label to-do due date"
-#~| msgid "Due"
 #~ msgctxt "the to-do is due"
 #~ msgid "due"
 #~ msgstr "Termiņš"
 
 #, fuzzy
-#~| msgid "Print only to-dos due in the &range:"
 #~ msgid "No pending to-dos due within the next day"
 #~ msgid_plural "No pending to-dos due within the next %1 days"
 #~ msgstr[0] "Drukāt tikai darbus &diapazonā"
@@ -3062,44 +2810,33 @@ msgstr "MMMM_yyyy"
 #~ msgstr[2] "Drukāt tikai darbus &diapazonā"
 
 #, fuzzy
-#~| msgid "Togg&le To-do Completed"
 #~ msgid "&Mark To-do Completed"
 #~ msgstr "Pārs&lēgt pabeigtos darbus"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Edit To-do: %1"
 #~ msgid "Edit To-do: \"%1\""
 #~ msgstr "Rediģēt darbu: %1"
 
 #, fuzzy
-#~| msgid "No start date"
 #~ msgctxt "the to-do starts today"
 #~ msgid "starts today"
 #~ msgstr "Nav sākuma datuma"
 
 #, fuzzy
-#~| msgctxt "percent completed"
-#~| msgid "co&mpleted"
 #~ msgctxt "the to-do is completed"
 #~ msgid "completed"
 #~ msgstr "pa&beigts"
 
 #, fuzzy
-#~| msgctxt "@item:intext delimiter for joining holiday names"
-#~| msgid ","
 #~ msgctxt "Separator for status like this: overdue, completed"
 #~ msgid ","
 #~ msgstr ","
 
 #, fuzzy
-#~| msgid "Calendar Configuration"
 #~ msgid "Special Dates Summary Configuration"
 #~ msgstr "Kalendāra konfigurācija"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to show seconds on the current-time line."
 #~ msgid ""
 #~ "Check this box if you want to see special occasions occurring on this "
 #~ "date only."
@@ -3108,8 +2845,6 @@ msgstr "MMMM_yyyy"
 #~ "sekundes."
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to show seconds on the current-time line."
 #~ msgid ""
 #~ "Check this box if you want to see special occasions that start sometime "
 #~ "during the next 31 days."
@@ -3118,9 +2853,6 @@ msgstr "MMMM_yyyy"
 #~ "sekundes."
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want all completed to-dos to be always grouped at "
-#~| "the bottom of the to-do list."
 #~ msgid ""
 #~ "Check this box if you want to specify the number of days in the future "
 #~ "for upcoming special occasions."
@@ -3129,52 +2861,39 @@ msgstr "MMMM_yyyy"
 #~ "beigās."
 
 #, fuzzy
-#~| msgid "Show two calendars side-by-side"
 #~ msgid "Show birthdays from your calendar"
 #~ msgstr "Rādīt divus kalendārus blakus"
 
 #, fuzzy
-#~| msgid "Show two calendars side-by-side"
 #~ msgid "Show holidays from your calendar"
 #~ msgstr "Rādīt divus kalendārus blakus"
 
 #, fuzzy
-#~| msgid "Show holidays as:"
 #~ msgid "Show &holidays"
 #~ msgstr "Attēlot svētku dienas kā:"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "incidence category: examples: anniversary of historical or personal "
-#~| "event; big date; remembrance, etc"
-#~| msgid "Special Occasion"
 #~ msgid "Show s&pecial occasions"
 #~ msgstr "Īpašs notikums"
 
 #, fuzzy
-#~| msgid "Select a recipient from your address book"
 #~ msgid "Show birthdays from your address book"
 #~ msgstr "Izvēlēties saņēmēju no adrešu grāmatas"
 
 #, fuzzy
-#~| msgid "Show both"
 #~ msgid "Show birth&days"
 #~ msgstr "Rādīt abus"
 
 #, fuzzy
-#~| msgid "Select a recipient from your address book"
 #~ msgid "Show anniversaries from your address book"
 #~ msgstr "Izvēlēties saņēmēju no adrešu grāmatas"
 
 #, fuzzy
-#~| msgid "Today"
 #~ msgctxt "the special day is today"
 #~ msgid "Today"
 #~ msgstr "Šodiena"
 
 #, fuzzy
-#~| msgctxt "incidence category"
-#~| msgid "Birthday"
 #~ msgid "Birthday"
 #~ msgstr "Dzimšanas diena"
 
@@ -3182,17 +2901,10 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Brīvdiena"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "incidence category: examples: anniversary of historical or personal "
-#~| "event; big date; remembrance, etc"
-#~| msgid "Special Occasion"
 #~ msgid "Special Occasion"
 #~ msgstr "Īpašs notikums"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "@label part after NNN of 'Recur on day #NNN of the year', short version"
-#~| msgid " of the year"
 #~ msgid "one year"
 #~ msgid_plural "%1 years"
 #~ msgstr[0] " dienā"
@@ -3200,17 +2912,14 @@ msgstr "MMMM_yyyy"
 #~ msgstr[2] " dienā"
 
 #, fuzzy
-#~| msgid "Send Email"
 #~ msgid "Send &Mail"
 #~ msgstr "Sūtīt e-pastu"
 
 #, fuzzy
-#~| msgid "View Columns"
 #~ msgid "View &Contact"
 #~ msgstr "Rādīt kolonas"
 
 #, fuzzy
-#~| msgid "Former Maintainer"
 #~ msgid "Current Maintainer"
 #~ msgstr "Iepriekšējais uzturētājs"
 
@@ -3225,24 +2934,16 @@ msgstr "MMMM_yyyy"
 #~ msgstr "tikai-lasāms"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "Store the attachment file inside the calendar"
 #~ msgid "Import the specified files as separate calendars"
 #~ msgstr "Glabāt pielikuma failu kalendārā"
 
 #, fuzzy
-#~| msgid ""
-#~| "Merge the given calendars into the standard calendar (i.e. copy the "
-#~| "events)"
 #~ msgid "Merge the specified files into an existing calendar"
 #~ msgstr ""
 #~ "Pievienot norādītos kalendārus standarta kalendāram (t.i. pāropēt "
 #~ "notikumus)"
 
 #, fuzzy
-#~| msgid ""
-#~| "Calendar files or urls. Unless -i, -o or -m is explicitly specified, the "
-#~| "user will be asked whether to import, merge or open in a separate window."
 #~ msgid ""
 #~ "Calendar files or urls. Unless -i or -m is explicitly specified, the user "
 #~ "will be asked whether to import or merge"
@@ -3257,10 +2958,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Kalendāri blakus cits citam"
 
 #, fuzzy
-#~| msgid ""
-#~| "Unable to display the work week view since there are no work days "
-#~| "configured. Please properly configure at least 1 work day in the Time "
-#~| "and Date preferences."
 #~ msgid ""
 #~ "Unable to display the work week since there are no work days configured. "
 #~ "Please properly configure at least 1 work day in the Time and Date "
@@ -3287,7 +2984,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Saglabāt"
 
 #, fuzzy
-#~| msgid "Import Calendar"
 #~ msgctxt "@title:group"
 #~ msgid "Exporting Calendar"
 #~ msgstr "Importēt kalendāru"
@@ -3316,7 +3012,6 @@ msgstr "MMMM_yyyy"
 #~ "<note>Dēmons turpinās strādāt arī, ja netiek rādīta sistēmas ikona.</note>"
 
 #, fuzzy
-#~| msgid "Calendars"
 #~ msgctxt "@title:tab calendar account settings"
 #~ msgid "Calendars"
 #~ msgstr "Kalendāri"
@@ -3338,15 +3033,11 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Lietot svētku dienu reģionu:"
 
 #, fuzzy
-#~| msgctxt "weekOfYear (year)"
-#~| msgid "%1 (%2)"
 #~ msgctxt "Holday region, region language"
 #~ msgid "%1 (%2)"
 #~ msgstr "%1 (%2)"
 
 #, fuzzy
-#~| msgctxt "@item:inlistbox do not use holidays"
-#~| msgid "(None)"
 #~ msgctxt "No holiday region"
 #~ msgid "None"
 #~ msgstr "(Nav)"
@@ -3518,162 +3209,124 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Neizdevās konfigurēt šo spraudni"
 
 #, fuzzy
-#~| msgid "Please enter a name for the new calendar folder"
 #~ msgid "Full name of the calendar owner"
 #~ msgstr "Lūdzu ievadiet jaunās mapes nosaukumu"
 
 #, fuzzy
-#~| msgid "Please enter a name for the new calendar folder"
 #~ msgid "The full name of the calendar owner for the export"
 #~ msgstr "Lūdzu ievadiet jaunās mapes nosaukumu"
 
 #, fuzzy
-#~| msgid "Please enter a name for the new calendar folder"
 #~ msgid "The email address of the calendar owner for the export"
 #~ msgstr "Lūdzu ievadiet jaunās mapes nosaukumu"
 
 #, fuzzy
-#~| msgid "Unable to create the calendar."
 #~ msgid "Creator application of the calendar"
 #~ msgstr "Neizdevās izveidot kalendāru."
 
 #, fuzzy
-#~| msgid "Unable to create the calendar."
 #~ msgid "Enter a creator application of the calendar, for example KOrganizer."
 #~ msgstr "Neizdevās izveidot kalendāru."
 
 #, fuzzy
-#~| msgid "Server URL:"
 #~ msgid "Creator URL"
 #~ msgstr "Servera URL:"
 
 #, fuzzy
-#~| msgctxt "@title:column reminder title"
-#~| msgid "Title"
 #~ msgid "Page Title"
 #~ msgstr "Virsraksts"
 
 #, fuzzy
-#~| msgid "Unable to create the calendar."
 #~ msgid "The title of the exported page"
 #~ msgstr "Neizdevās izveidot kalendāru."
 
 #, fuzzy
-#~| msgctxt "N days/hours/minutes before/after the start/end"
-#~| msgid "%1 after the start"
 #~ msgid "Date start"
 #~ msgstr "%1 pēc sākuma"
 
 #, fuzzy
-#~| msgid "Date Range"
 #~ msgid "Date end"
 #~ msgstr "Datumu diapazons"
 
 #, fuzzy
-#~| msgid "This field contains the name of the recipient"
 #~ msgid "The file name for the export"
 #~ msgstr "Šis lauks satur saņēmēja vārdu"
 
 #, fuzzy
-#~| msgid "Exclude pri&vate"
 #~ msgid "Exclude private items from the export"
 #~ msgstr "Nedrukāt pri&vātos"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to show seconds on the current-time line."
 #~ msgid "Check this box if you do NOT want to export your private items."
 #~ msgstr ""
 #~ "Atzīmējiet šo, ja vēlaties, lai pie pašreizējā laika līnijas rādītu "
 #~ "sekundes."
 
 #, fuzzy
-#~| msgid "Exclude c&onfidential"
 #~ msgid "Exclude confidential items from the export"
 #~ msgstr "Nedrukāt &konfidenciālos"
 
 #, fuzzy
-#~| msgid "Check this option to exclude confidential events."
 #~ msgid "Check this box if you do NOT want to export your confidential items."
 #~ msgstr "Atzīmējiet šo, lai nedrukātu konfidenciālus notikumus."
 
 #, fuzzy
-#~| msgid "To-do list"
 #~ msgid "Export events as a list"
 #~ msgstr "Darbu saraksts"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to show seconds on the current-time line."
 #~ msgid "Check this box if you want your events shown as a list."
 #~ msgstr ""
 #~ "Atzīmējiet šo, ja vēlaties, lai pie pašreizējā laika līnijas rādītu "
 #~ "sekundes."
 
 #, fuzzy
-#~| msgctxt "@option:check"
-#~| msgid "Show in the month view"
 #~ msgid "Export in month view"
 #~ msgstr "Show in the month viewShow in the month viewRādīt mēneša skatā"
 
 #, fuzzy
-#~| msgctxt "@option:check"
-#~| msgid "Show in the month view"
 #~ msgid "Export events in a month view"
 #~ msgstr "Show in the month viewShow in the month viewRādīt mēneša skatā"
 
 #, fuzzy
-#~| msgid "Check this box to display journals in the month view."
 #~ msgid "Check this box if you want your events shown in a month view."
 #~ msgstr "Atzīmējiet šo, lai mēneša skatā rādītu dienasgrāmatas ierakstus."
 
 #, fuzzy
-#~| msgid "Print as split week view"
 #~ msgid "Export in week view"
 #~ msgstr "Drukāt sadalītas nedēļas skatu"
 
 #, fuzzy
-#~| msgid "Print as split week view"
 #~ msgid "Export events in a week view"
 #~ msgstr "Drukāt sadalītas nedēļas skatu"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to show seconds on the current-time line."
 #~ msgid "Check this box if you want your events shown in a week view."
 #~ msgstr ""
 #~ "Atzīmējiet šo, ja vēlaties, lai pie pašreizējā laika līnijas rādītu "
 #~ "sekundes."
 
 #, fuzzy
-#~| msgid "Unable to create the calendar."
 #~ msgid "Title of the calendar"
 #~ msgstr "Neizdevās izveidot kalendāru."
 
 #, fuzzy
-#~| msgid "Unable to create the calendar."
 #~ msgid "Title for the event calendar"
 #~ msgstr "Neizdevās izveidot kalendāru."
 
 #, fuzzy
-#~| msgctxt "@info:whatsthis"
-#~| msgid "Type any string you desire here for the name of the attachment"
 #~ msgid "Enter a string to use for the title of the event calendar."
 #~ msgstr "Šeit ievadiet jebkādu tekstu, kas būs pielikuma nosaukums"
 
 #, fuzzy
-#~| msgid "Export to HTML with every save"
 #~ msgid "Export location of the events"
 #~ msgstr "Katrreiz saglabājot eksportēt uz HTML"
 
 #, fuzzy
-#~| msgid "Include Information"
 #~ msgid "Include the event locations"
 #~ msgstr "Iekļaut informāciju"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to show seconds on the current-time line."
 #~ msgid ""
 #~ "Check this box if you want the event locations to be exported, only if "
 #~ "the event has a location."
@@ -3682,45 +3335,33 @@ msgstr "MMMM_yyyy"
 #~ "sekundes."
 
 #, fuzzy
-#~| msgid "Include item categories in your search"
 #~ msgid "Include the event categories"
 #~ msgstr "Iekļaut kategorijas meklēšanā"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to match item categories against your search "
-#~| "pattern."
 #~ msgid "Check this box if you want the event categories to be exported."
 #~ msgstr ""
 #~ "Atzīmējiet šo, ja vēlaties meklēt arī ierakstu kategoriju nosaukumos."
 
 #, fuzzy
-#~| msgid "after the event ends"
 #~ msgid "Include the event attendees"
 #~ msgstr "pēc notikuma beigām"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to show seconds on the current-time line."
 #~ msgid "Check this box if you want the event attendees to be exported."
 #~ msgstr ""
 #~ "Atzīmējiet šo, ja vēlaties, lai pie pašreizējā laika līnijas rādītu "
 #~ "sekundes."
 
 #, fuzzy
-#~| msgid "To-do list"
 #~ msgid "Export to-do list"
 #~ msgstr "Darbu saraksts"
 
 #, fuzzy
-#~| msgid "To-do list"
 #~ msgid "Export the to-do list"
 #~ msgstr "Darbu saraksts"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to search To-do items that match the search "
-#~| "criteria."
 #~ msgid ""
 #~ "Check this box if you want your to-do list to also be exported to the "
 #~ "HTML."
@@ -3729,8 +3370,6 @@ msgstr "MMMM_yyyy"
 #~ "kritērijiem."
 
 #, fuzzy
-#~| msgctxt "@item:inlistbox"
-#~| msgid "after the to-do starts"
 #~ msgid "Title of the to-do list"
 #~ msgstr "pēc darba sākuma"
 
@@ -3738,46 +3377,32 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Darbu saraksts"
 
 #, fuzzy
-#~| msgctxt "@item:inlistbox"
-#~| msgid "after the to-do starts"
 #~ msgid "Title for the to-do list"
 #~ msgstr "pēc darba sākuma"
 
 #, fuzzy
-#~| msgctxt "@info:whatsthis"
-#~| msgid "Type any string you desire here for the name of the attachment"
 #~ msgid "Enter a string to use for the title of the to-do list."
 #~ msgstr "Šeit ievadiet jebkādu tekstu, kas būs pielikuma nosaukums"
 
 #, fuzzy
-#~| msgid "Sets the due date for this to-do."
 #~ msgid "Export due dates of the to-dos"
 #~ msgstr "Iestata šī darba pabeigšanas datumu."
 
 #, fuzzy
-#~| msgid "Include to-dos &without due date"
 #~ msgid "Include to-do due dates"
 #~ msgstr "Iekļaut darbus &bez termiņa"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this option if you want to have to-dos on the print, placed by "
-#~| "their due date."
 #~ msgid ""
 #~ "Check this box if you want the to-do list due dates to be exported, if "
 #~ "the to-do does have a due date."
 #~ msgstr "Atzīmējiet šo, ja vēlaties izdrukāt darbus, novietotus pēc termiņa."
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "Set the location"
 #~ msgid "Include the to-do locations"
 #~ msgstr "Norāda atrašanās vietu"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want all completed to-dos to be always grouped at "
-#~| "the bottom of the to-do list."
 #~ msgid ""
 #~ "Check this box if you want the to-do locations to be exported, only if "
 #~ "the to-do has a location."
@@ -3786,99 +3411,71 @@ msgstr "MMMM_yyyy"
 #~ "beigās."
 
 #, fuzzy
-#~| msgid "Include item categories in your search"
 #~ msgid "Include the to-do categories"
 #~ msgstr "Iekļaut kategorijas meklēšanā"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to match item categories against your search "
-#~| "pattern."
 #~ msgid "Check this box if you want the to-do categories to be exported."
 #~ msgstr ""
 #~ "Atzīmējiet šo, ja vēlaties meklēt arī ierakstu kategoriju nosaukumos."
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "One attendee"
-#~| msgid_plural "%1 attendees"
 #~ msgid "Include the to-do attendees"
 #~ msgstr "%1 dalībnieks"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to show seconds on the current-time line."
 #~ msgid "Check this box if you want the to-do attendees to be exported."
 #~ msgstr ""
 #~ "Atzīmējiet šo, ja vēlaties, lai pie pašreizējā laika līnijas rādītu "
 #~ "sekundes."
 
 #, fuzzy
-#~| msgid "Show journals"
 #~ msgid "Export journals"
 #~ msgstr "Rādīt dienasgrāmatas"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to search for Journal items that match the "
-#~| "search criteria."
 #~ msgid "Check this box if you want to export journals as well."
 #~ msgstr ""
 #~ "Atzīmējiet šo, ja vēlaties, lai meklētu Dienasgrāmatas, kas atbilst "
 #~ "meklēšanas kritērijiem."
 
 #, fuzzy
-#~| msgid "Sets the title of this journal."
 #~ msgid "Title of the journal list"
 #~ msgstr "Uzstāda šī ieraksta virsrakstu."
 
 #, fuzzy
-#~| msgid "&Journals"
 #~ msgid "Journals"
 #~ msgstr "&Dienasgrāmatas"
 
 #, fuzzy
-#~| msgid "Sets the title of this journal."
 #~ msgid "Title for the journal list"
 #~ msgstr "Uzstāda šī ieraksta virsrakstu."
 
 #, fuzzy
-#~| msgid "Unable to publish the free/busy data."
 #~ msgid "Export free/busy list"
 #~ msgstr "Neizdevās publicēt brīvs/aizņemts datus."
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to match item descriptions against your "
-#~| "search pattern."
 #~ msgid "Check this box if you want to export free/busy information as well."
 #~ msgstr "Atzīmējiet šo, ja vēlaties meklēt arī ierakstu aprakstos."
 
 #, fuzzy
-#~| msgid "Unable to publish the free/busy data."
 #~ msgid "Title of the free/busy list"
 #~ msgstr "Neizdevās publicēt brīvs/aizņemts datus."
 
 #, fuzzy
-#~| msgid " time(s)"
 #~ msgid "Busy times"
 #~ msgstr " reize(s)"
 
 #, fuzzy
-#~| msgid "Unable to publish the free/busy data."
 #~ msgid "Title for the free/busy list"
 #~ msgstr "Neizdevās publicēt brīvs/aizņemts datus."
 
 #, fuzzy
-#~| msgid "Export to HTML with every save"
 #~ msgid "Export to HTML periodically"
 #~ msgstr "Katrreiz saglabājot eksportēt uz HTML"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box to export the calendar to a HTML-file every time you save "
-#~| "it. By default, this file will be called calendar.html and placed in the "
-#~| "user home folder."
 #~ msgid ""
 #~ "Check this box to export the calendar to a HTML-file periodically. By "
 #~ "default, this file will be called calendar.html and placed in the user "
@@ -3890,7 +3487,6 @@ msgstr "MMMM_yyyy"
 #~ "saglabāts lietotāja mājas mapē."
 
 #, fuzzy
-#~| msgid "Save &interval in minutes"
 #~ msgid "Export &interval in minutes"
 #~ msgstr "Saglabāšanas &intervāls, minūtēs"
 
@@ -3898,8 +3494,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Apstiprināt dzēšanas"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box to display a confirmation dialog when deleting items."
 #~ msgid "Always confirm when deleting items"
 #~ msgstr ""
 #~ "Atzīmējiet šo, ja vēlaties, lai dzēšot ierakstus parādītu apstiprināšanas "
@@ -3914,14 +3508,10 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Veidojot jauni notikumu, darbu vai dienasgrāmatas ierakstu, tiek"
 
 #, fuzzy
-#~| msgid "Be added to the standard resource"
 #~ msgid "Be added to the standard calendar"
 #~ msgstr "pievienots standarta resursam"
 
 #, fuzzy
-#~| msgid ""
-#~| "Select this option to always record new events, to-dos and journal "
-#~| "entries using the standard resource."
 #~ msgid ""
 #~ "Select this option to always record new events, to-dos and journal "
 #~ "entries using the standard calendar."
@@ -3930,17 +3520,10 @@ msgstr "MMMM_yyyy"
 #~ "pievienoti standarta resursam."
 
 #, fuzzy
-#~| msgid "Be asked which resource to use"
 #~ msgid "Be asked which calendar to use"
 #~ msgstr "vaicāts, kuru resursu izmantot"
 
 #, fuzzy
-#~| msgid ""
-#~| "Select this option to choose the resource to be used to record the item "
-#~| "each time you create a new event, to-do or journal entry. This choice is "
-#~| "recommended if you intend to use the shared folders functionality of the "
-#~| "Kolab server or have to manage multiple accounts using Kontact as a KDE "
-#~| "Kolab client. "
 #~ msgid ""
 #~ "Select this option to choose the calendar to be used to record the item "
 #~ "each time you create a new event, to-do or journal entry. This choice is "
@@ -4020,7 +3603,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Atzīmējiet šo, lai KOrganizer svētku dienās neizceltu darba laiku."
 
 #, fuzzy
-#~| msgid "Month view background color"
 #~ msgid "Color busy days with a different background color"
 #~ msgstr "Mēneša skata fona krāsa"
 
@@ -4048,10 +3630,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Nākamās N dienas"
 
 #, fuzzy
-#~| msgid ""
-#~| "Select the number of \"x\" days to be displayed in the next days view. "
-#~| "To access the  the next \"x\" days view, choose the \"Next X Days\" menu "
-#~| "item from the \"View\" menu."
 #~ msgid ""
 #~ "Select the number of \"x\" days to be displayed in the next days view. To "
 #~ "access the next \"x\" days view, choose the \"Next X Days\" menu item "
@@ -4192,11 +3770,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Kategorija iekšā, kalendārs ārā"
 
 #, fuzzy
-#~| msgid ""
-#~| "Select the \"Category inside, calendar outside\" option if you would "
-#~| "like to draw calendar items in their associated category color, with the "
-#~| "item's border drawn in the color of its calendar.  Please use the Colors "
-#~| "and Fonts configuration page for setting these colors."
 #~ msgid ""
 #~ "Select the \"Category inside, calendar outside\" option if you would like "
 #~ "to draw calendar items in their associated category color, with the "
@@ -4218,11 +3791,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Kalendārs iekšā, kategorija ārā"
 
 #, fuzzy
-#~| msgid ""
-#~| "Select the \"Calendar inside, category outside\" option if you would "
-#~| "like to draw calendar items in their associated calendar color, with the "
-#~| "item's border drawn in the color of its category.  Please use the Colors "
-#~| "and Fonts configuration page for setting these colors."
 #~ msgid ""
 #~ "Select the \"Calendar inside, category outside\" option if you would like "
 #~ "to draw calendar items in their associated calendar color, with the "
@@ -4244,11 +3812,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Tikai kategorija"
 
 #, fuzzy
-#~| msgid ""
-#~| "Select the \"Only category\" option if you would like to draw calendar "
-#~| "items (both inside and border) in the color of their associated "
-#~| "category.  Please use the Colors and Fonts configuration page for "
-#~| "setting these colors."
 #~ msgid ""
 #~ "Select the \"Only category\" option if you would like to draw calendar "
 #~ "items (both inside and border) in the color of their associated category. "
@@ -4269,10 +3832,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Tikai kalendārs"
 
 #, fuzzy
-#~| msgid ""
-#~| "Select the \"Only calendar\" option if you would like to draw calendar "
-#~| "items (both inside and border) in the color of their calendar.  Please "
-#~| "use the Colors and Fonts configuration page for setting these colors."
 #~ msgid ""
 #~ "Select the \"Only calendar\" option if you would like to draw calendar "
 #~ "items (both inside and border) in the color of their calendar. Please use "
@@ -4344,17 +3903,14 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Rādīt ikonas pie ierakstiem mēneša skatā"
 
 #, fuzzy
-#~| msgid "Show icons in month view items"
 #~ msgid "Show time in month view items"
 #~ msgstr "Rādīt ikonas mēneša skatā"
 
 #, fuzzy
-#~| msgid "Check this box to display to-dos in the month view."
 #~ msgid "Check this box to display the time in month view items."
 #~ msgstr "Atzīmējiet šo, lai mēneša skatā rādītu darbus."
 
 #, fuzzy
-#~| msgid "Display icons in month view items"
 #~ msgid "Display time in month view items"
 #~ msgstr "Rādīt ikonas pie ierakstiem mēneša skatā"
 
@@ -4463,7 +4019,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Darbu skats izmanto pilnu logu"
 
 #, fuzzy
-#~| msgid "To-do list view uses full window"
 #~ msgid "Display to-do list in a full KOrganizer window"
 #~ msgstr "Darbu skats izmanto pilnu logu"
 
@@ -4478,21 +4033,14 @@ msgstr "MMMM_yyyy"
 #~ "paslēpts datuma navigators, ierakstu detaļas un kalendāru saraksts."
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "Display to-dos in flat list instead of a tree"
 #~ msgid "Display to-dos in a flat list"
 #~ msgstr "Rādīt darbus plakanā sarakstā, nevis kokā"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "Display to-dos in flat list instead of a tree"
 #~ msgid "Display to-dos as a flat list instead of a hierarchical tree"
 #~ msgstr "Rādīt darbus plakanā sarakstā, nevis kokā"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to search To-do items that match the search "
-#~| "criteria."
 #~ msgid ""
 #~ "Check this box if you want to see all your to-dos in a flat list instead "
 #~ "of being arranged in a hierarchical tree."
@@ -4540,7 +4088,6 @@ msgstr "MMMM_yyyy"
 #~ "Bains)"
 
 #, fuzzy
-#~| msgid "Agenda view background color"
 #~ msgid "Busy days background color"
 #~ msgstr "Dienaskārtības skata fona krāsa"
 
@@ -4667,8 +4214,6 @@ msgstr "MMMM_yyyy"
 #~ "piešķirt arī pielāgotas krāsas."
 
 #, fuzzy
-#~| msgctxt "@label in QuickSearchLine"
-#~| msgid "Search"
 #~ msgid "Search"
 #~ msgstr "Meklēt"
 
@@ -4716,7 +4261,6 @@ msgstr "MMMM_yyyy"
 #~ "rūtī, varat norādīt cik dienas paturēt redzamus pabeigtos darbus."
 
 #, fuzzy
-#~| msgid "Days after completion:"
 #~ msgid "Da&ys after completion:"
 #~ msgstr "Dienas pēc pabeigšanas:"
 
@@ -4896,10 +4440,6 @@ msgstr "MMMM_yyyy"
 #~ "tikšanos, varat ņemt vērtā citu kalendārus."
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box to retrieve other peoples' Free/Busy information "
-#~| "automatically. Note that you have to fill the correct server information "
-#~| "to make this possible."
 #~ msgid ""
 #~ "Check this box to retrieve other people's Free/Busy information "
 #~ "automatically. Note that you have to fill the correct server information "
@@ -4910,7 +4450,6 @@ msgstr "MMMM_yyyy"
 #~ "iestatījumi."
 
 #, fuzzy
-#~| msgid "Retrieve other peoples' free/&busy information automatically"
 #~ msgid "Retrieve other people's free/&busy information automatically"
 #~ msgstr "Automātiski ielādēt citu cilvēku &brīvs/aizņemts informāciju"
 
@@ -4936,12 +4475,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Ielādei izmantot pilnu e-pasta &adresi"
 
 #, fuzzy
-#~| msgid ""
-#~| "Enter the URL for the server on which the Free/Busy information is "
-#~| "published here.\n"
-#~| "Ask the server administrator for this information.\n"
-#~| "Here is a Kolab2 Server URL example: \"https://kolab2.example.com/"
-#~| "freebusy/\""
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""
 #~ "Enter the URL for the server on which the Free/Busy information is "
@@ -5080,7 +4613,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "&Kopsavilkumos"
 
 #, fuzzy
-#~| msgid "&Attendees"
 #~ msgid "Attendees"
 #~ msgstr "&Dalībnieki"
 
@@ -5110,24 +4642,19 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Iekļaut tikai ierakstus, kas beidzas ne vēlāk kā norādītais datums."
 
 #, fuzzy
-#~| msgid "Include to-dos &without due date"
 #~ msgid "Include To-dos in the search that do not have a due date"
 #~ msgstr "Iekļaut darbus &bez termiņa"
 
 #, fuzzy
-#~| msgid "Check this box to display to-dos in the agenda view."
 #~ msgid ""
 #~ "Check this box to include To-dos without a due date in the search results."
 #~ msgstr "Atzīmējiet šo, lai rādītu darbus dienaskārtības skatā."
 
 #, fuzzy
-#~| msgid "Include to-dos &without due date"
 #~ msgid "Include To-dos &without a due date"
 #~ msgstr "Iekļaut darbus &bez termiņa"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "Location: %1"
 #~ msgctxt "Collection: name collectionId"
 #~ msgid "Collection: %1(%2)"
 #~ msgstr "Vieta: %1"
@@ -5136,68 +4663,50 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Persona: %1"
 
 #, fuzzy
-#~| msgid "KMail"
 #~ msgid "Mail: %1"
 #~ msgstr "KMail"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Organizer: %1"
 #~ msgid "Organization Unit: %1"
 #~ msgstr "Organizators: %1"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Delegated from %1"
 #~ msgid "Free/Busy calendar from %1"
 #~ msgstr "Uzticējis %1"
 
 #, fuzzy
-#~| msgctxt "@item:inlistbox range in days"
-#~| msgid "Day"
 #~ msgid "Day"
 #~ msgstr "Diena"
 
 #, fuzzy
-#~| msgctxt "@item:inlistbox range in weeks"
-#~| msgid "Week"
 #~ msgid "Week"
 #~ msgstr "Nedēļa"
 
 #, fuzzy
-#~| msgctxt "@item:inlistbox range in months"
-#~| msgid "Month"
 #~ msgid "Month"
 #~ msgstr "Mēnesis"
 
 #, fuzzy
-#~| msgid "Agenda view"
 #~ msgid "Agenda"
 #~ msgstr "Dienaskārtības skats"
 
 #, fuzzy
-#~| msgid "Agenda view"
 #~ msgid "Agenda %1"
 #~ msgstr "Dienaskārtības skats"
 
 #, fuzzy
-#~| msgid "Show all calendars merged together"
 #~ msgid "Show one calendar per agenda column"
 #~ msgstr "Rādīt visus kalendārus kopā"
 
 #, fuzzy
-#~| msgid "Number of &pages:"
 #~ msgid "Number of columns"
 #~ msgstr "La&pu skaits:"
 
 #, fuzzy
-#~| msgctxt "@title:column reminder title"
-#~| msgid "Title"
 #~ msgid "Title"
 #~ msgstr "Virsraksts"
 
 #, fuzzy
-#~| msgid "Active Calendar"
 #~ msgid "Selected Calendars"
 #~ msgstr "Aktīvais kalendāts"
 
@@ -5220,13 +4729,10 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Kolonas galvene mēneša %1 datumiem."
 
 #, fuzzy
-#~| msgctxt "@title:group"
-#~| msgid "Calendar Decorations"
 #~ msgid "Calendar's custom icon"
 #~ msgstr "Kalendāra dekorācijas"
 
 #, fuzzy
-#~| msgid "To-do"
 #~ msgid "To-do"
 #~ msgstr "Darbs"
 
@@ -5234,30 +4740,22 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Dienasgrāmata"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Recurrence"
 #~ msgid "Recurring"
 #~ msgstr "Atkārtošanās"
 
 #, fuzzy
-#~| msgid "Alarms"
 #~ msgid "Alarm"
 #~ msgstr "Trauksmes"
 
 #, fuzzy
-#~| msgctxt "the calendar is read-only"
-#~| msgid "read-only"
 #~ msgid "Read Only"
 #~ msgstr "tikai-lasāms"
 
 #, fuzzy
-#~| msgctxt "@option sort in increasing order"
-#~| msgid "Ascending"
 #~ msgid "Attending"
 #~ msgstr "Augoši"
 
 #, fuzzy
-#~| msgid "KOrganizer"
 #~ msgid "Organizer"
 #~ msgstr "KOrganizer"
 
@@ -5332,14 +4830,6 @@ msgstr "MMMM_yyyy"
 #~ "rādītas ritjoslas. Tās tiks rādītas tikai kad nepieciešams."
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>...that you can select whether the week starts on Monday or on Sunday "
-#~| "in the System Settings? KOrganizer uses this setting. Look at \n"
-#~| "Regional & Language->Country/Region & Languages in the System Settings, "
-#~| "or select <b>Settings</b>,\n"
-#~| "<b>Configure Date & Time...</b> from the menu bar. Select the Time & "
-#~| "Dates tab.\n"
-#~| "</p>\n"
 #~ msgid ""
 #~ "<p>...that you can select whether the week starts on Monday or on Sunday "
 #~ "in the System Settings? KOrganizer uses this setting. Look at \n"
@@ -5452,9 +4942,6 @@ msgstr "MMMM_yyyy"
 #~ "</p>\n"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>...that you can purge completed to-dos in one step? Go to the "
-#~| "<b>File</b> menu and choose <b>Purge Completed</b>.\n"
 #~ msgid ""
 #~ "<p>...that you can purge completed to-dos in one step? Go to the <b>File</"
 #~ "b> menu and choose <b>Purge Completed To-dos</b>.\n"
@@ -5476,17 +4963,14 @@ msgstr "MMMM_yyyy"
 #~ msgstr "KOrgPlugins"
 
 #, fuzzy
-#~| msgid "Import Calendar"
 #~ msgid "Import Calendar/Event"
 #~ msgstr "Importēt kalendāru"
 
 #, fuzzy
-#~| msgid "Add as new calendar"
 #~ msgid "&Add as new calendar..."
 #~ msgstr "Pievienot kā jaunu kalendāru"
 
 #, fuzzy
-#~| msgid "Add as new calendar"
 #~ msgid "&Add as new calendar"
 #~ msgstr "Pievienot kā jaunu kalendāru"
 
@@ -5494,7 +4978,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "*vcs *.ics|Kalendāra faili"
 
 #, fuzzy
-#~| msgid "Active Calendar"
 #~ msgid "Select path for new calendar"
 #~ msgstr "Aktīvais kalendāts"
 
@@ -5505,28 +4988,22 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Uzstādiet jūsu statusu"
 
 #, fuzzy
-#~| msgid "&Add..."
 #~ msgid "A&dd..."
 #~ msgstr "&Pievienot..."
 
 #, fuzzy
-#~| msgid "&Edit..."
 #~ msgid "&Modify..."
 #~ msgstr "R&ediģēt..."
 
 #, fuzzy
-#~| msgid "Remove"
 #~ msgid "R&emove"
 #~ msgstr "Izņemt"
 
 #, fuzzy
-#~| msgid "Do you want to overwrite %1?"
 #~ msgid "Do you want to remove account '%1'?"
 #~ msgstr "Vai vālaties pārrakstīt %1?"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Remove Attachment?"
 #~ msgid "Remove account?"
 #~ msgstr "Izņemt pielikumu?"
 
@@ -5573,7 +5050,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Šis ir saraksts ar visām adresēm, kuras saņems iCalendar ielūgumu."
 
 #, fuzzy
-#~| msgid "Create a new recipient"
 #~ msgid "Add a new recipient"
 #~ msgstr "Izveidot jaunu saņēmēju"
 
@@ -5628,10 +5104,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Arī &nākotnes reizes"
 
 #, fuzzy
-#~| msgid ""
-#~| "The item you try to change is a recurring item. Shall the changes be "
-#~| "applied only to this single occurrence, also to future items, or to all "
-#~| "items in the recurrence?"
 #~ msgid ""
 #~ "The item you are trying to change is a recurring item. Should the changes "
 #~ "be applied only to this single occurrence, also to future items, or to "
@@ -5642,9 +5114,6 @@ msgstr "MMMM_yyyy"
 #~ "atkārtošanās reizēm?"
 
 #, fuzzy
-#~| msgid ""
-#~| "The item you try to change is a recurring item. Shall the changes be "
-#~| "applied only to this single occurrence or to all items in the recurrence?"
 #~ msgid ""
 #~ "The item you are trying to change is a recurring item. Should the changes "
 #~ "be applied only to this single occurrence or to all items in the "
@@ -5697,7 +5166,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "&Darbus"
 
 #, fuzzy
-#~| msgid "Print list"
 #~ msgid "Print Item list"
 #~ msgstr "Izdrukāt sarakstu"
 
@@ -5884,14 +5352,12 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Drukāt laika &tabulas skatu, viena lapa katrai dienai"
 
 #, fuzzy
-#~| msgid "The timetable print view has the times to the left of the page"
 #~ msgid ""
 #~ "The timetable print view has the times to the left of the page, all days "
 #~ "are printed as columns in one big timetable."
 #~ msgstr "Laika tabulas drukāšanas skatā laiks ir lapas kreisajā pusē"
 
 #, fuzzy
-#~| msgid "Print as &timetable view, one page per day"
 #~ msgid "Print as timetable view, all days on a single page"
 #~ msgstr "Drukāt laika &tabulas skatu, viena lapa katrai dienai"
 
@@ -5930,31 +5396,23 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Iekļaut &aprakstus"
 
 #, fuzzy
-#~| msgid "Include &descriptions"
 #~ msgid "Print item descriptions"
 #~ msgstr "Iekļaut &aprakstus"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to match item descriptions against your "
-#~| "search pattern."
 #~ msgid "Check this option if you want to see the item descriptions printed."
 #~ msgstr "Atzīmējiet šo, ja vēlaties meklēt arī ierakstu aprakstos."
 
 #, fuzzy
-#~| msgctxt "general settings for html export"
-#~| msgid "General"
 #~ msgctxt "@title general print settings"
 #~ msgid "General"
 #~ msgstr "Pamata"
 
 #, fuzzy
-#~| msgid "Prints an incidence on one page"
 #~ msgid "Print items on one line"
 #~ msgstr "Izdrukā ierakstu vienā lapā"
 
 #, fuzzy
-#~| msgid "Check this option to limit events to a single line."
 #~ msgid ""
 #~ "Check this option to limit events to a single line, truncating as "
 #~ "necessary to save space."
@@ -5970,19 +5428,14 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Rādīt piezīmju &līnijas"
 
 #, fuzzy
-#~| msgid "Print &year"
 #~ msgid "Print &Footer"
 #~ msgstr "Drukāt &gadu"
 
 #, fuzzy
-#~| msgid "Prints an incidence on one page"
 #~ msgid "Print a datetime footer on each page"
 #~ msgstr "Izdrukā ierakstu vienā lapā"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to search for Journal items that match the "
-#~| "search criteria."
 #~ msgid ""
 #~ "Check this box if you want to print a small footer on each page that "
 #~ "contains the date of the print."
@@ -5991,7 +5444,6 @@ msgstr "MMMM_yyyy"
 #~ "meklēšanas kritērijiem."
 
 #, fuzzy
-#~| msgid "Printing error"
 #~ msgid "Print in color"
 #~ msgstr "Drukāšanas kļūda"
 
@@ -6193,7 +5645,6 @@ msgstr "MMMM_yyyy"
 #~ "%2"
 
 #, fuzzy
-#~| msgid "Find Events"
 #~ msgid "Today's Events"
 #~ msgstr "Meklēt notikumus"
 
@@ -6220,32 +5671,26 @@ msgstr "MMMM_yyyy"
 #~ msgstr "<numid>%2</numid>. g. %1"
 
 #, fuzzy
-#~| msgctxt "@title:column reminder title"
-#~| msgid "Title"
 #~ msgctxt "@option sort by title"
 #~ msgid "Title"
 #~ msgstr "Virsraksts"
 
 #, fuzzy
-#~| msgid "Start Date"
 #~ msgctxt "@option sort by start date/time"
 #~ msgid "Start Date"
 #~ msgstr "Sākuma datums"
 
 #, fuzzy
-#~| msgid "Due Date"
 #~ msgctxt "@option sort by due date/time"
 #~ msgid "Due Date"
 #~ msgstr "Termiņš"
 
 #, fuzzy
-#~| msgid "Priority"
 #~ msgctxt "@option sort by priority"
 #~ msgid "Priority"
 #~ msgstr "Prioritāte"
 
 #, fuzzy
-#~| msgid "Percent Complete"
 #~ msgctxt "@option sort by percent completed"
 #~ msgid "Percent Complete"
 #~ msgstr "Procentu paveikts"
@@ -6265,8 +5710,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Prioritāte"
 
 #, fuzzy
-#~| msgctxt "@title:column reminder title"
-#~| msgid "Title"
 #~ msgctxt "@label to-do summary"
 #~ msgid "Title"
 #~ msgstr "Virsraksts"
@@ -6306,75 +5749,61 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Drukāt (kokveida) sarakstu ar visiem darbiem"
 
 #, fuzzy
-#~| msgid "Unable to print, no valid print style was returned."
 #~ msgctxt "@info"
 #~ msgid "Unable to print, an invalid print style was specified."
 #~ msgstr "Neizdevās drukāt, netika atgriezts derīgs drukāšanas stils."
 
 #, fuzzy
-#~| msgid "Printing error"
 #~ msgctxt "@title:window"
 #~ msgid "Printing error"
 #~ msgstr "Drukāšanas kļūda"
 
 #, fuzzy
-#~| msgid "Print"
 #~ msgctxt "@title:window"
 #~ msgid "Print"
 #~ msgstr "Drukāt"
 
 #, fuzzy
-#~| msgid "Print Style"
 #~ msgctxt "@title:group"
 #~ msgid "Print Style"
 #~ msgstr "Drukāšanas stils"
 
 #, fuzzy
-#~| msgid "Page &orientation:"
 #~ msgctxt "@label"
 #~ msgid "Page &orientation:"
 #~ msgstr "Lapas &orientācija:"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "Accept the invitation"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Set the print orientation"
 #~ msgstr "Pieņemt ielūgumu"
 
 #, fuzzy
-#~| msgid "Use Default Orientation of Selected Style"
 #~ msgctxt "@item:inlistbox"
 #~ msgid "Use Default Orientation of Selected Style"
 #~ msgstr "Lietot izvēlētā stila noklusēto orientāciju"
 
 #, fuzzy
-#~| msgid "Use Printer Default"
 #~ msgctxt "@item:inlistbox"
 #~ msgid "Use Printer Default"
 #~ msgstr "Lietot noklusēto drukas ierīci"
 
 #, fuzzy
-#~| msgid "Portrait"
 #~ msgctxt "@item:inlistbox"
 #~ msgid "Portrait"
 #~ msgstr "Portrets"
 
 #, fuzzy
-#~| msgid "Landscape"
 #~ msgctxt "@item:inlistbox"
 #~ msgid "Landscape"
 #~ msgstr "Ainava"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "Select the organizer"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Select the type of print"
 #~ msgstr "Izvēlēties organizatoru"
 
 #, fuzzy
-#~| msgid "&Preview"
 #~ msgctxt "@action:button"
 #~ msgid "&Preview"
 #~ msgstr "&Priekšapskate"
@@ -6402,7 +5831,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "De&taļas (rezdamība, slepenība, utt.)"
 
 #, fuzzy
-#~| msgid "Print &incidence"
 #~ msgid "Print incidence details"
 #~ msgstr "Drukāt &ierakstu"
 
@@ -6410,15 +5838,10 @@ msgstr "MMMM_yyyy"
 #~ msgstr "&Dalībnieki"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "One attendee"
-#~| msgid_plural "%1 attendees"
 #~ msgid "Print the attendees"
 #~ msgstr "%1 dalībnieks"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to show seconds on the current-time line."
 #~ msgid ""
 #~ "Check this box if you want the attendees list included on the print-out."
 #~ msgstr ""
@@ -6429,7 +5852,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "&Piezīmes, apakšieraksti"
 
 #, fuzzy
-#~| msgid "Print week &numbers"
 #~ msgid "Print the notes"
 #~ msgstr "Drukāt nedēļu &numurus"
 
@@ -6437,15 +5859,10 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Pieliku&mi"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "New attachment"
 #~ msgid "Print the attachments"
 #~ msgstr "Jauns pielikums"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want to search for Event items that match the "
-#~| "search criteria."
 #~ msgid ""
 #~ "Check this box if you want the attachment information included on the "
 #~ "print-out. The attachments themselves are not printed."
@@ -6488,10 +5905,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "&Sākuma mēnesis:"
 
 #, fuzzy
-#~| msgid ""
-#~| "When you want to print more months at once, you can define a month "
-#~| "range. This option defines the first month to be printed. Use the option "
-#~| "<i>End month</i> to define the last month in this range."
 #~ msgid ""
 #~ "When you want to print more years at once, you can define a year range. "
 #~ "This option defines the first year to be printed. Use the option <i>End "
@@ -6514,10 +5927,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "&Beigu mēnesis"
 
 #, fuzzy
-#~| msgid ""
-#~| "When you want to print more months at once, you can define a month "
-#~| "range. This option defines the last month to be printed. Use the option "
-#~| "<i>Start month</i> to define the first month in this range."
 #~ msgid ""
 #~ "When you want to print more years at once, you can define a year range. "
 #~ "This option defines the last year to be printed. Use the option <i>Start "
@@ -6528,12 +5937,10 @@ msgstr "MMMM_yyyy"
 #~ "<i>Sākuma mēnesis</i> norāda pirmo izdrukāto mēnesi."
 
 #, fuzzy
-#~| msgid "Exclude c&onfidential"
 #~ msgid "Exclude confidential items"
 #~ msgstr "Nedrukāt &konfidenciālos"
 
 #, fuzzy
-#~| msgid "Exclude pri&vate"
 #~ msgid "Exclude private items"
 #~ msgstr "Nedrukāt pri&vātos"
 
@@ -6543,7 +5950,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Atzīmējiet šo, ja vēlaties izdrukāt darbus, novietotus pēc termiņa."
 
 #, fuzzy
-#~| msgid "Print daily re&curring to-dos and events"
 #~ msgid "Print daily recurring items"
 #~ msgstr "Drukāt ikdien&u atkārtojošos darbus un notikumus"
 
@@ -6556,12 +5962,10 @@ msgstr "MMMM_yyyy"
 #~ "Tie aizņem daudz vietas un padara mēneša skatu nevajadzīgi piebāztu."
 
 #, fuzzy
-#~| msgid "Print daily re&curring to-dos and events"
 #~ msgid "Include daily re&curring to-dos and events"
 #~ msgstr "Drukāt ikdien&u atkārtojošos darbus un notikumus"
 
 #, fuzzy
-#~| msgid "Print weekl&y recurring to-dos and events"
 #~ msgid "Print weekly recurring items"
 #~ msgstr "Drukāt ik&nedēļu atkārtojošos darbus un notikumus"
 
@@ -6573,12 +5977,10 @@ msgstr "MMMM_yyyy"
 #~ "mēnesi, tiks izlaisti iknedēļas darbi un notikumi."
 
 #, fuzzy
-#~| msgid "Print weekl&y recurring to-dos and events"
 #~ msgid "Include weekl&y recurring to-dos and events"
 #~ msgstr "Drukāt ik&nedēļu atkārtojošos darbus un notikumus"
 
 #, fuzzy
-#~| msgid "Print week &numbers"
 #~ msgid "Print week numbers"
 #~ msgstr "Drukāt nedēļu &numurus"
 
@@ -6589,9 +5991,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Drukāt nedēļu &numurus"
 
 #, fuzzy
-#~| msgid ""
-#~| "The timetable view supports colors. If you want to make use of colors "
-#~| "you should check this option. The category colors will be used."
 #~ msgid ""
 #~ "If you want to make use of colors you should check this option. The "
 #~ "category colors will be used."
@@ -6619,15 +6018,11 @@ msgstr "MMMM_yyyy"
 #~ msgstr "%1, <numid>%3</numid>. %2"
 
 #, fuzzy
-#~| msgctxt "to-do due date"
-#~| msgid "  (Due: %1)"
 #~ msgctxt "to-do summary (Due: datetime)"
 #~ msgid "%1 (Due: %2)"
 #~ msgstr " (Termiņš: %1)"
 
 #, fuzzy
-#~| msgctxt "to-do due date"
-#~| msgid "  (Due: %1)"
 #~ msgctxt "to-do summary (Due: date)"
 #~ msgid "%1 (Due: %2)"
 #~ msgstr " (Termiņš: %1)"
@@ -6670,8 +6065,6 @@ msgstr "MMMM_yyyy"
 #~ "weight:600;\">Darbu drukāšanas:</span></p></body></html>"
 
 #, fuzzy
-#~| msgctxt "@item:inlistbox"
-#~| msgid "after the to-do starts"
 #~ msgid "Name for this to-do list"
 #~ msgstr "pēc darba sākuma"
 
@@ -6731,8 +6124,6 @@ msgstr "MMMM_yyyy"
 #~ "weight:600;\">Nedēļas drukāšanas opcijas:</span></p></body></html>"
 
 #, fuzzy
-#~| msgctxt "@info:whatsthis"
-#~| msgid "Select the starting date for this event."
 #~ msgid "Starting date for the print"
 #~ msgstr "Norāda šī notikuma sākšanās datumu."
 
@@ -6859,8 +6250,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Virsraksts"
 
 #, fuzzy
-#~| msgctxt "@title:column happens at date/time"
-#~| msgid "Date, Time"
 #~ msgctxt "@title:column happens at date/time"
 #~ msgid "Date Time"
 #~ msgstr "Datums, laiks"
@@ -6929,7 +6318,6 @@ msgstr "MMMM_yyyy"
 #~ "vienību. Laika vienību skaitu var norādīt blakus laukā."
 
 #, fuzzy
-#~| msgid "Edit..."
 #~ msgctxt "@label an elipsis"
 #~ msgid "..."
 #~ msgstr "Rediģēt..."
@@ -7027,7 +6415,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Janitorial Staff"
 
 #, fuzzy
-#~| msgid "Free/Busy Publish Username"
 #~ msgid "Free Busy Message"
 #~ msgstr "Brīvs/aizņemts publicēšanas lietotājvārds"
 
@@ -7055,7 +6442,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Neizdevās ielādēt kalendāru `%1`."
 
 #, fuzzy
-#~| msgid "Open the given calendars in a new window"
 #~ msgid "Open the specified files as calendars in a new window"
 #~ msgstr "Atvērt norādītos kalendārus jaunā logā"
 
@@ -7063,10 +6449,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Filtrs pielietots"
 
 #, fuzzy
-#~| msgid ""
-#~| "The item \"%1\" has sub-to-dos. Do you want to delete just this item and "
-#~| "make all its sub-to-dos independent, or delete the to-do with all its "
-#~| "sub-to-dos?"
 #~ msgid ""
 #~ "The item \"%1\" has sub-to-dos. Do you want to cut just this item and "
 #~ "make all its sub-to-dos independent, or cut the to-do with all its sub-to-"
@@ -7077,15 +6459,10 @@ msgstr "MMMM_yyyy"
 #~ "apakšdarbus?"
 
 #, fuzzy
-#~| msgid "Delete Only This"
 #~ msgid "Cut Only This"
 #~ msgstr "Dzēst tikai šo"
 
 #, fuzzy
-#~| msgid ""
-#~| "The item \"%1\" has sub-to-dos. Do you want to delete just this item and "
-#~| "make all its sub-to-dos independent, or delete the to-do with all its "
-#~| "sub-to-dos?"
 #~ msgid ""
 #~ "The item \"%1\" has sub-to-dos. Do you want to copy just this item or "
 #~ "copy the to-do with all its sub-to-dos?"
@@ -7095,12 +6472,10 @@ msgstr "MMMM_yyyy"
 #~ "apakšdarbus?"
 
 #, fuzzy
-#~| msgid "Delete Only This"
 #~ msgid "Copy Only This"
 #~ msgstr "Dzēst tikai šo"
 
 #, fuzzy
-#~| msgid "&Copy To"
 #~ msgid "Copy All"
 #~ msgstr "&Kopēt uz"
 
@@ -7278,7 +6653,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Nomest darbu"
 
 #, fuzzy
-#~| msgid "To-do list view uses full window"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Display to-do list in a full window"
 #~ msgstr "Darbu skats izmanto pilnu logu"
@@ -7297,117 +6671,96 @@ msgstr "MMMM_yyyy"
 #~ "kokā. Vecāku attiecības netiks rādītas."
 
 #, fuzzy
-#~| msgid "&Show"
 #~ msgctxt "@action:inmenu show the to-do"
 #~ msgid "&Show"
 #~ msgstr "&Rādīt"
 
 #, fuzzy
-#~| msgid "&Edit..."
 #~ msgctxt "@action:inmenu edit the to-do"
 #~ msgid "&Edit..."
 #~ msgstr "R&ediģēt..."
 
 #, fuzzy
-#~| msgid "&Print..."
 #~ msgctxt "@action:inmenu print the to-do"
 #~ msgid "&Print..."
 #~ msgstr "&Drukāt..."
 
 #, fuzzy
-#~| msgid "Print Previe&w..."
 #~ msgctxt "@action:inmenu print preview the to-do"
 #~ msgid "Print Previe&w..."
 #~ msgstr "Drukas priekšapska&te..."
 
 #, fuzzy
-#~| msgid "&Delete"
 #~ msgctxt "@action:inmenu delete the to-do"
 #~ msgid "&Delete"
 #~ msgstr "&Dzēst"
 
 #, fuzzy
-#~| msgid "New &To-do..."
 #~ msgctxt "@action:inmenu create a new to-do"
 #~ msgid "New &To-do..."
 #~ msgstr "Jauns &darbs..."
 
 #, fuzzy
-#~| msgid "New Su&b-to-do..."
 #~ msgctxt "@action:inmenu create a new sub-to-do"
 #~ msgid "New Su&b-to-do..."
 #~ msgstr "Jauns a&pakšdarbs..."
 
 #, fuzzy
-#~| msgid "&Make this To-do Independent"
 #~ msgctxt "@action:inmenu"
 #~ msgid "&Make this To-do Independent"
 #~ msgstr "&Paradīt šo darbu neatkarīgu"
 
 #, fuzzy
-#~| msgid "Make all Sub-to-dos &Independent"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Make all Sub-to-dos &Independent"
 #~ msgstr "Padarīt visus apakšdarbus &neatkarīgus"
 
 #, fuzzy
-#~| msgid "&Copy To"
 #~ msgctxt "@title:menu"
 #~ msgid "&Copy To"
 #~ msgstr "&Kopēt uz"
 
 #, fuzzy
-#~| msgid "&Move To"
 #~ msgctxt "@title:menu"
 #~ msgid "&Move To"
 #~ msgstr "&Pārvietot uz"
 
 #, fuzzy
-#~| msgctxt "delete completed to-dos"
-#~| msgid "Pur&ge Completed"
 #~ msgctxt "@action:inmenu delete completed to-dos"
 #~ msgid "Pur&ge Completed"
 #~ msgstr "Izmest pabei&gtos"
 
 #, fuzzy
-#~| msgctxt "@action:inmenu Unspecified priority"
-#~| msgid "unspecified"
 #~ msgctxt "@action:inmenu unspecified priority"
 #~ msgid "unspecified"
 #~ msgstr "nenorādīts"
 
 #, fuzzy
-#~| msgid "2"
 #~ msgctxt "@action:inmenu priority value=2"
 #~ msgid "2"
 #~ msgstr "2"
 
 #, fuzzy
-#~| msgid "3"
 #~ msgctxt "@action:inmenu priority value=3"
 #~ msgid "3"
 #~ msgstr "3"
 
 #, fuzzy
-#~| msgid "4"
 #~ msgctxt "@action:inmenu priority value=4"
 #~ msgid "4"
 #~ msgstr "4"
 
 #, fuzzy
-#~| msgid "6"
 #~ msgctxt "@action:inmenu priority value=6"
 #~ msgid "6"
 #~ msgstr "6"
 
 #, fuzzy
-#~| msgid "7"
 #~ msgctxt "@action:inmenu priority value=7"
 #~ msgid "7"
 #~ msgstr "7"
 
 #, fuzzy
-#~| msgid "8"
 #~ msgctxt "@action:inmenu priority value=8"
 #~ msgid "8"
 #~ msgstr "8"
@@ -7416,14 +6769,11 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Nospiediet, lai pievienotu jaunu darbu"
 
 #, fuzzy
-#~| msgid "Su&mmaries"
 #~ msgctxt "@label in QuickSearchLine"
 #~ msgid "Search Summaries"
 #~ msgstr "&Kopsavilkumos"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "Set the categories"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Filter on these categories"
 #~ msgstr "Pielikt kategorijas"
@@ -7437,69 +6787,51 @@ msgstr "MMMM_yyyy"
 #~ msgstr ","
 
 #, fuzzy
-#~| msgid "Priority"
 #~ msgctxt "@item:inlistbox"
 #~ msgid "Select Priority"
 #~ msgstr "Prioritāte"
 
 #, fuzzy
-#~| msgctxt "@action:inmenu Unspecified priority"
-#~| msgid "unspecified"
 #~ msgctxt "@action:inmenu priority is unspecified"
 #~ msgid "unspecified"
 #~ msgstr "nenorādīts"
 
 #, fuzzy
-#~| msgctxt "@action:inmenu highest priority"
-#~| msgid "1 (highest)"
 #~ msgctxt "@action:inmenu highest priority"
 #~ msgid "%1 (highest)"
 #~ msgstr "1 (augstākā)"
 
 #, fuzzy
-#~| msgctxt "@action:inmenu medium priority"
-#~| msgid "5 (medium)"
 #~ msgctxt "@action:inmenu medium priority"
 #~ msgid "%1 (medium)"
 #~ msgstr "5 (vidēja)"
 
 #, fuzzy
-#~| msgctxt "@action:inmenu lowest priority"
-#~| msgid "9 (lowest)"
 #~ msgctxt "@action:inmenu lowest priority"
 #~ msgid "%1 (lowest)"
 #~ msgstr "9 (zemākā)"
 
 #, fuzzy
-#~| msgid "%1"
 #~ msgctxt "@action:inmenu"
 #~ msgid "%1"
 #~ msgstr "%1"
 
 #, fuzzy
-#~| msgctxt "@action:inmenu Unspecified priority"
-#~| msgid "unspecified"
 #~ msgctxt "priority is unspecified"
 #~ msgid "unspecified"
 #~ msgstr "nenorādīts"
 
 #, fuzzy
-#~| msgctxt "highest priority"
-#~| msgid "1 (highest)"
 #~ msgctxt "highest priority"
 #~ msgid "%1 (highest)"
 #~ msgstr "1 (augstākā)"
 
 #, fuzzy
-#~| msgctxt "medium priority"
-#~| msgid "5 (medium)"
 #~ msgctxt "medium priority"
 #~ msgid "%1 (medium)"
 #~ msgstr "5 (vidēja)"
 
 #, fuzzy
-#~| msgctxt "lowest priority"
-#~| msgid "9 (lowest)"
 #~ msgctxt "lowest priority"
 #~ msgid "%1 (lowest)"
 #~ msgstr "9 (zemākā)"
@@ -7525,8 +6857,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr " (Termiņš: %1)"
 
 #, fuzzy
-#~| msgctxt "Checkbox to display todos not hirarchical"
-#~| msgid "Flat View"
 #~ msgctxt "@option:check Checkbox to display todos not hierarchical"
 #~ msgid "Flat View"
 #~ msgstr "Plakans skats"
@@ -7535,16 +6865,11 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Meklēt notikumus - KOrganizer"
 
 #, fuzzy
-#~| msgctxt "@info:whatsthis"
-#~| msgid "Click this button to decline the invitation."
 #~ msgctxt "@info:whatsthis"
 #~ msgid "Clicking this button will fully expand the to-do list tree."
 #~ msgstr "Nospiediet šo pogu, lai noraidītu ielūgumu."
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "One attendee"
-#~| msgid_plural "%1 attendees"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Fully collapse the to-do tree"
 #~ msgstr "%1 dalībnieks"
@@ -7598,71 +6923,53 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Citas opcijas"
 
 #, fuzzy
-#~| msgctxt "@title:tab"
-#~| msgid "Month View"
 #~ msgid "&Month View"
 #~ msgstr "Mēneša skats"
 
 #, fuzzy
-#~| msgid "Categories"
 #~ msgid "Edit Categories"
 #~ msgstr "Kategorijas"
 
 #, fuzzy
-#~| msgid "No category"
 #~ msgid "New category entry"
 #~ msgstr "Bez kategorijas"
 
 #, fuzzy
-#~| msgid "&Add"
 #~ msgid "A&dd"
 #~ msgstr "&Pievienot"
 
 #, fuzzy
-#~| msgid ""
-#~| "Click this button to remove the recipient currently selected from the "
-#~| "list"
 #~ msgid ""
 #~ "Click this button to insert the entry as a subcategory of the currently "
 #~ "selected category."
 #~ msgstr "Nospiediet šo pogu, lai izņemntu izvēlēto no saraksta"
 
 #, fuzzy
-#~| msgid "No category"
 #~ msgid "Add &Subcategory"
 #~ msgstr "Bez kategorijas"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "Remove the selected attendee"
 #~ msgid "Remove the selected category"
 #~ msgstr "Izņem izvēlēto dalībnieku"
 
 #, fuzzy
-#~| msgid ""
-#~| "Click this button to remove the recipient currently selected from the "
-#~| "list"
 #~ msgid ""
 #~ "Click this button to remove the selected category from the category list."
 #~ msgstr "Nospiediet šo pogu, lai izņemntu izvēlēto no saraksta"
 
 #, fuzzy
-#~| msgid "Categories"
 #~ msgid "Category list"
 #~ msgstr "Kategorijas"
 
 #, fuzzy
-#~| msgid "Default Calendar"
 #~ msgid "Default Category"
 #~ msgstr "Noklusētais kalendārs"
 
 #, fuzzy
-#~| msgid "No category"
 #~ msgid "New category"
 #~ msgstr "Bez kategorijas"
 
 #, fuzzy
-#~| msgid "No category"
 #~ msgid "New subcategory"
 #~ msgstr "Bez kategorijas"
 
@@ -8004,7 +7311,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Neizdevās pārsūtīt ierakstu '%1'"
 
 #, fuzzy
-#~| msgid "Forwarding"
 #~ msgid "Forwarding Error"
 #~ msgstr "Pārsūta"
 
@@ -8038,24 +7344,18 @@ msgstr "MMMM_yyyy"
 #~ "Metode: %2"
 
 #, fuzzy
-#~| msgid "&iCalendar..."
 #~ msgid "Add Calendar..."
 #~ msgstr "&iCalendar..."
 
 #, fuzzy
-#~| msgctxt "@action:button reload freebusy data"
-#~| msgid "Reload"
 #~ msgid "Reload"
 #~ msgstr "Pārielādēt"
 
 #, fuzzy
-#~| msgctxt "@action:inmenu show a dialog used to edit the attachment"
-#~| msgid "&Properties..."
 #~ msgid "Properties..."
 #~ msgstr "I&pašības..."
 
 #, fuzzy
-#~| msgid "New Calendar"
 #~ msgid "New Calendar..."
 #~ msgstr "Jauns kalendārs"
 
@@ -8689,9 +7989,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Jauns notikums"
 
 #, fuzzy
-#~| msgid ""
-#~| "You didn't change the event, thus no counter proposal has been sent to "
-#~| "the organizer."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "You did not modify the event so no counter proposal has been sent to the "
@@ -8701,13 +7998,11 @@ msgstr "MMMM_yyyy"
 #~ "pretpiedāvājums."
 
 #, fuzzy
-#~| msgid "No changes"
 #~ msgctxt "@title:window"
 #~ msgid "No Changes"
 #~ msgstr "Nav izmaiņu"
 
 #, fuzzy
-#~| msgid "My counter proposal for: %1"
 #~ msgctxt "@item"
 #~ msgid "My counter proposal for: %1"
 #~ msgstr "Mans pretpiedāvājums šim: %1"
@@ -8888,7 +8183,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Atcelt saglabāšanu"
 
 #, fuzzy
-#~| msgid "Date && Time"
 #~ msgctxt "@title:group"
 #~ msgid "Date && Time"
 #~ msgstr "Datums un laiks"
@@ -8922,7 +8216,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Norāda beigu laika/datuma laika joslu"
 
 #, fuzzy
-#~| msgid "&End:"
 #~ msgctxt "@label"
 #~ msgid "&End:"
 #~ msgstr "&Beigas:"
@@ -8932,19 +8225,16 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Norāda beigu laiku"
 
 #, fuzzy
-#~| msgid "T&ime associated"
 #~ msgctxt "@option:check"
 #~ msgid "T&ime associated"
 #~ msgstr "Piekārtots la&iks"
 
 #, fuzzy
-#~| msgid "Reminder:"
 #~ msgctxt "@label"
 #~ msgid "Reminder:"
 #~ msgstr "Atgādinājums:"
 
 #, fuzzy
-#~| msgid "S&how time as:"
 #~ msgctxt "@label"
 #~ msgid "S&how time as:"
 #~ msgstr "Rā&dīt šo laiku kā:"
@@ -8958,15 +8248,11 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Atzīmēt šo notikumu kā Aizņemtu vai Brīvu laiku"
 
 #, fuzzy
-#~| msgctxt "show event as busy time"
-#~| msgid "Busy"
 #~ msgctxt "@item:inlistbox show event as busy time"
 #~ msgid "Busy"
 #~ msgstr "Aizņemtu"
 
 #, fuzzy
-#~| msgctxt "show event as free time"
-#~| msgid "Free"
 #~ msgctxt "@item:inlistbox show event as free time"
 #~ msgid "Free"
 #~ msgstr "Brīvu"
@@ -8976,7 +8262,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Jūs vēl neesat nosūtījis savu galīgo lēmumu par šo ielūgumu."
 
 #, fuzzy
-#~| msgid "Accept"
 #~ msgctxt "@action:button"
 #~ msgid "Accept"
 #~ msgstr "Pieņemt"
@@ -8986,20 +8271,16 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Nospiediet šo pogu, lai pieņemtu ielūgumu."
 
 #, fuzzy
-#~| msgid "Decline"
 #~ msgctxt "@action:button"
 #~ msgid "Decline"
 #~ msgstr "Noraidīt"
 
 #, fuzzy
-#~| msgid "Duration: "
 #~ msgctxt "@label"
 #~ msgid "Duration: "
 #~ msgstr "Ilgums:"
 
 #, fuzzy
-#~| msgid "1 Day"
-#~| msgid_plural "%1 Days"
 #~ msgctxt "@label"
 #~ msgid "1 Day"
 #~ msgid_plural "%1 Days"
@@ -9008,8 +8289,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr[2] "%1 dienu"
 
 #, fuzzy
-#~| msgid "1 hour"
-#~| msgid_plural "%1 hours"
 #~ msgctxt "@label"
 #~ msgid "1 hour"
 #~ msgid_plural "%1 hours"
@@ -9018,14 +8297,11 @@ msgstr "MMMM_yyyy"
 #~ msgstr[2] "%1 stundu"
 
 #, fuzzy
-#~| msgid ", "
 #~ msgctxt "@label"
 #~ msgid ", "
 #~ msgstr ", "
 
 #, fuzzy
-#~| msgid "1 minute"
-#~| msgid_plural "%1 minutes"
 #~ msgctxt "@label"
 #~ msgid "1 minute"
 #~ msgid_plural "%1 minutes"
@@ -9034,9 +8310,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr[2] "%1 minūšu"
 
 #, fuzzy
-#~| msgid ""
-#~| "Shows the duration of the event or to-do with the current start and end "
-#~| "dates and times."
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""
 #~ "Shows the duration of the event or to-do with the current start and end "
@@ -9046,25 +8319,21 @@ msgstr "MMMM_yyyy"
 #~ "un laikus."
 
 #, fuzzy
-#~| msgid "Please specify a valid start time, for example '%1'."
 #~ msgctxt "@info"
 #~ msgid "Please specify a valid start time, for example '%1'."
 #~ msgstr "Lūdzu norādiet derīgu sākuma laiku, piemēram '%1'."
 
 #, fuzzy
-#~| msgid "Please specify a valid end time, for example '%1'."
 #~ msgctxt "@info"
 #~ msgid "Please specify a valid end time, for example '%1'."
 #~ msgstr "Lūdzu norādiet derīgu beigu laiku, piemēram '%1'."
 
 #, fuzzy
-#~| msgid "Please specify a valid start date, for example '%1'."
 #~ msgctxt "@info"
 #~ msgid "Please specify a valid start date, for example '%1'."
 #~ msgstr "Lūdzu norādiet derīgu sākuma datumu, piemēram '%1'."
 
 #, fuzzy
-#~| msgid "Please specify a valid end date, for example '%1'."
 #~ msgctxt "@info"
 #~ msgid "Please specify a valid end date, for example '%1'."
 #~ msgstr "Lūdzu norādiet derīgu beigu datumu, piemēram '%1'."
@@ -9932,15 +9201,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Pretpiedāvājums"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt><p>Select on this list the active KOrganizer resources. Check the "
-#~| "resource box to make it active. Use the context menu to add, remove or "
-#~| "edit resources in the list.</p><p>Events, journal entries and to-dos are "
-#~| "retrieved and stored on resources. Available resources include groupware "
-#~| "servers, local files, journal entries as blogs on a server, etc...</"
-#~| "p><p>If you have more than one active resource, when creating incidents "
-#~| "you will either automatically use the default resource or be prompted to "
-#~| "select the resource to use.</p></qt>"
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""
 #~ "This list shows all the calendars currently known to KOrganizer. Use the "
@@ -9963,14 +9223,6 @@ msgstr "MMMM_yyyy"
 #~ "</p></qt>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt><p>Press this button to add a resource to KOrganizer.</p><p>Events, "
-#~| "journal entries and to-dos are retrieved and stored on resources. "
-#~| "Available resources include groupware servers, local files, journal "
-#~| "entries as blogs on a server, etc... </p><p>If you have more than one "
-#~| "active resource, when creating incidents you will either automatically "
-#~| "use the default resource or be prompted to select the resource to use.</"
-#~| "p></qt>"
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""
 #~ "Press this button to add a new calendar to KOrganizer. <p>Events, journal "
@@ -10030,10 +9282,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Nevar izņemt jūsu standarta kalendāru."
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>Failed to remove the subresource <b>%1</b>. The reason could be that "
-#~| "it is a built-in one which cannot be removed, or that the removal of the "
-#~| "underlying storage folder failed.</qt>"
 #~ msgid ""
 #~ "<qt>Failed to remove the calendar folder <b>%1</b>. Perhaps it is a built-"
 #~ "in folder which cannot be removed, or maybe the removal of the underlying "
@@ -10044,17 +9292,14 @@ msgstr "MMMM_yyyy"
 #~ "glabāšanas mapi.</qt>"
 
 #, fuzzy
-#~| msgid "Edit Calendar Filters"
 #~ msgid "Rename Calendar Folder"
 #~ msgstr "Rediģēt kalendāra filtrus"
 
 #, fuzzy
-#~| msgid "Please enter a new name for the subresource"
 #~ msgid "Please enter a new name for the calendar folder"
 #~ msgstr "Lūdzu ievadiet apakšresursa jauno nosaukumu"
 
 #, fuzzy
-#~| msgid "<qt>Cannot edit the subresource <b>%1</b>.</qt>"
 #~ msgid "<qt>Cannot edit the calendar folder <b>%1</b>.</qt>"
 #~ msgstr "<qt>Nevar rediģēt apakšresursu <b>%1</b>.</qt>"
 
@@ -10070,7 +9315,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Parādīt &informāciju"
 
 #, fuzzy
-#~| msgid "Edit Calendar Filters"
 #~ msgid "&Add Calendar Folder..."
 #~ msgstr "Rediģēt kalendāra filtrus"
 
@@ -10517,10 +9761,6 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Atgādinājumu saraksts šim notikumam vai darbam"
 
 #, fuzzy
-#~| msgctxt "@info:whatsthis"
-#~| msgid ""
-#~| "Add this date as an exception to the recurrence rules for this event or "
-#~| "to-do."
 #~ msgid ""
 #~ "This area displays a list of all the reminders you have specified for "
 #~ "this event or to-do."
@@ -10588,21 +9828,14 @@ msgstr "MMMM_yyyy"
 #~ "beigu laiku."
 
 #, fuzzy
-#~| msgctxt "@action:inmenu"
-#~| msgid "Enable Reminders"
 #~ msgid "Enable reminders for new Events"
 #~ msgstr "Ieslēgt atgādinājumus"
 
 #, fuzzy
-#~| msgctxt "@action:inmenu"
-#~| msgid "Enable Reminders"
 #~ msgid "Enable reminders for new To-dos"
 #~ msgstr "Ieslēgt atgādinājumus"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this box if you want all completed to-dos to be always grouped at "
-#~| "the bottom of the to-do list."
 #~ msgid ""
 #~ "Check this box if you want to enable reminders for all newly created To-"
 #~ "dos. You can always turn-off the reminders in the To-do editor dialog."
@@ -11206,14 +10439,11 @@ msgstr "MMMM_yyyy"
 #~ msgstr ","
 
 #, fuzzy
-#~| msgid "Zoom Out"
 #~ msgctxt "@action:button"
 #~ msgid "Zoom to Fit"
 #~ msgstr "Attālināt"
 
 #, fuzzy
-#~| msgctxt "@info:whatsthis"
-#~| msgid "Centers the Gantt chart on the start time and day of this event."
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""
 #~ "Zooms the Gantt chart so that you can see the entire duration of the "
@@ -11221,17 +10451,11 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Centrē Gantt tabulu uz šī notikuma sākšanās dienu un laiku."
 
 #, fuzzy
-#~| msgctxt "@info:whatsthis"
-#~| msgid "The weekday on which this event or to-do should recur."
 #~ msgctxt "@info:whatsthis"
 #~ msgid "Day of the week on which this event or to-do should recur."
 #~ msgstr "Nedēļas diena, kurā šim notikumam vai darbam atkārtoties."
 
 #, fuzzy
-#~| msgid ""
-#~| "You are not the organizer of this event. Editing it will bring your "
-#~| "calendar out of sync with the organizers calendar. Do you really want to "
-#~| "edit it?"
 #~ msgid ""
 #~ "You are not the organizer of this event. Deleting it will bring your "
 #~ "calendar out of sync with the organizers calendar. Do you really want to "
@@ -11242,7 +10466,6 @@ msgstr "MMMM_yyyy"
 #~ "rediģēt?"
 
 #, fuzzy
-#~| msgid "Holiday"
 #~ msgctxt "incidence category"
 #~ msgid "Holiday"
 #~ msgstr "Brīvdiena"
@@ -11251,18 +10474,14 @@ msgstr "MMMM_yyyy"
 #~ msgstr "Filtrs:"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Attachments:"
 #~ msgid "Attachments:"
 #~ msgstr "Pielikumi:"
 
 #, fuzzy
-#~| msgid "Atte&ndees"
 #~ msgid "Attendees:"
 #~ msgstr "Dalīb&nieki"
 
 #, fuzzy
-#~| msgid "&Edit To-do..."
 #~ msgctxt "@title:window"
 #~ msgid "Edit To-do"
 #~ msgstr "R&ediģēt darbu..."
