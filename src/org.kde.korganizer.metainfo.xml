@@ -76,7 +76,7 @@
   <summary xml:lang="it">KOrganizer è un'applicazione per il calendario e la pianificazione</summary>
   <summary xml:lang="ka">KOrganizer-ი კალენდრის და განრიგის აპლიკაციაა</summary>
   <summary xml:lang="ko">KOrganizer는 캘린더와 일정 관리 앱입니다</summary>
-  <summary xml:lang="lv">„KOrganizer“ ir kalendāra un plānošanas programma</summary>
+  <summary xml:lang="lv">„KOrganizer“ ir kalendāra un plānošanas lietotne</summary>
   <summary xml:lang="nl">KOrganizer is een agenda- en planningstoepassing</summary>
   <summary xml:lang="pl">KOrganizer jest aplikacją kalendarza i planowania</summary>
   <summary xml:lang="pt">O KOrganizer é uma aplicação com componentes de calendários e agendas</summary>
@@ -118,7 +118,7 @@
     <p xml:lang="it">KOrganizer è il componente calendario e di pianificazione di Kontact. Fornisce la gestione di eventi e attività, notifiche di avvisi, esportazione sul web, trasparenza della rete nella gestione dei dati, pianificazione di gruppo, importazione ed esportazione di file di calendario ed altro ancora. Può funzionare con vari servizi di calendario, inclusi NextCloud, Kolab, Google Calendar e altri. KOrganizer è totalmente personalizzabile in base alle tue necessità ed è parte integrante della suite Kontact, che mira ad essere una soluzione completa per l'organizzazione dei dati personali. KOrganizer supporta i due standard principali per salvare e scambiare dati di calendario, vCalendar ed iCalendar.</p>
     <p xml:lang="ka">KOrganizer არის Kontact-ის კალენდრისა და განრიგის კომპონენტი. ის უზრუნველყოფს ღონისძიებებისა და დავალებების მართვას, სიგნალიზაციის შეტყობინებას, ვებექსპორტს, მონაცემთა ქსელურ გამჭვირვალე მართვას, ჯგუფურ დაგეგმვას, კალენდრის ფაილების იმპორტსა და ექსპორტს და სხვა. ის თანამშრომლობს მრავალფეროვან კალენდრის სერვისებთან, მათ შორის NextCloud, Kolab, Google Calendar და სხვებთან. KOrganizer სრულად მორგებადია თქვენს საჭიროებებზე და წარმოადგენს Kontact-ის პაკეტის განუყოფელ ნაწილს, რომელიც მიზნად ისახავს იყოს სრულყოფილი გადაწყვეტილება თქვენი პირადი მონაცემების ორგანიზებისთვის. KOrganizer მხარს უჭერს კალენდრის მონაცემების შენახვისა და გაცვლის ორ დომინანტურ სტანდარტს, vCalendar-ს და iCalendar-ს.</p>
     <p xml:lang="ko">KOrganizer는 Kontact의 달력 및 일정관리 구성 요소입니다. 이벤트 및 태스크 관리, 경보 알림, 웹 내보내기, 데이터의 네트워크 투명 처리, 그룹 예약, 일정 파일 가져오기 및 내보내기 등을 제공합니다. NextCloud, Kolab, Google 캘린더 등 다양한 캘린더 서비스와 협력할 수 있습니다. KOrganizer는 사용자의 필요에 맞게 완벽하게 사용자 정의할 수 있으며, 사용자의 개인 데이터를 정리하는 완벽한 솔루션을 목표로 하는 Kontact 제품군의 필수 요소입니다. KOrganizer는 vCalendar 및 iCalendar의 달력 데이터를 저장하고 교환하는 두 가지 주요 표준을 지원합니다.</p>
-    <p xml:lang="lv">„KOrganizer“ ir „Kontact“ kalendāra un plānošanas komponente. Šī programma ļauj pārvaldīt notikumus un uzdevumus, sniedz paziņojumus, nodrošina tīmekļa eksportu, tīklā caurskatāmu datu apstrādi, grupu plānošanu, kalendāra datņu importēšanu un eksportēšanu un citas iespējas. Tā spēj sadarboties ar daudziem kalendāru pakalpojumiem, piemēram, „NextCloud“, „Kolab“, „Google Calendar“ un citiem. „KOrganizer“ ir pilnībā pielāgojams jūsu vajadzībām un ir integrāla „Kontact“ svītas daļa. Programmas izstrādātāji „KOrganizer“ veido par pilnīgu risinājumu visu jūsu personas datu organizēšanai. „KOrganizer“ atbalsta divus plašā lietotos kalendāra datu saglabāšanas un apmaiņas standartus — „vCalendar“ un „iCalendar“.</p>
+    <p xml:lang="lv">„KOrganizer“ ir „Kontact“ kalendāra un plānošanas komponente. Šī lietotne ļauj pārvaldīt notikumus un uzdevumus, sniedz paziņojumus, nodrošina tīmekļa eksportu, tīklā caurskatāmu datu apstrādi, grupu plānošanu, kalendāra datņu importēšanu un eksportēšanu un citas iespējas. Tā spēj sadarboties ar daudziem kalendāru pakalpojumiem, piemēram, „NextCloud“, „Kolab“, „Google Calendar“ un citiem. „KOrganizer“ ir pilnībā pielāgojams jūsu vajadzībām un ir neatņemama „Kontact“ komplekta daļa. Lietotnes izstrādātāji „KOrganizer“ veido par pilnīgu risinājumu visu jūsu personas datu organizēšanai. „KOrganizer“ atbalsta divus plaši lietotos kalendāra datu saglabāšanas un apmaiņas standartus — „vCalendar“ un „iCalendar“.</p>
     <p xml:lang="nl">KOrganizer is de agenda- en planningcomponent van Kontact. Het biedt beheer van afspraken en taken, melding van herinneringen, naar het web exporteren, netwerktransparant behandelen van gegevens, planning van groepen, im- en exporteren van agendabestanden en meer. Het is in staat om samen te werken met een brede variëteit van agnederingsservices, inclusief NextCloud, Kolab, Google Calendar en anderen. KOrganizer is volledig aan uw behoeften aan te passen en is een integraal onderdeel van de Kontact-suite, die zich richt op een volledige oplossing voor het organiseren van uw persoonlijke gegevens. KOrganizer ondersteunt de twee dominante standaarden voor opslaan en uitwisselen van agendagegevens, vCalendar en iCalendar.</p>
     <p xml:lang="pl">KOrganizer jest składnikiem kalendarza i harmonogramu dla Kontact. Umożliwia zarządzanie wydarzeniami, zadaniami, powiadomieniami, eksportem do sieci, przejrzystą obsługą danych sieciowych, harmonogramem grup, importem i eksportem plików kalendarza i więcej. Współpracuje z wieloma usługami kalendarza, takimi jak NextCloud, Kolab, Kalendarz Google i inne. KOrganizera można w pełni dostosować do własnych potrzeb i jest częścią pakietu Kontact, którego celem jest stworzenie pełnego rozwiązania do zarządzania danymi osobistymi. KOrganizer obsługuje dwa dominujące standardy do przechowywania i wymieniania się się danymi kalendarza, vCalendar oraz iCalendar.</p>
     <p xml:lang="pt">O KOrganizer é o componente de calendários e agendas do Kontact. Oferece a gestão de eventos e tarefas, a notificação dos alarmes, exportação para a Web, tratamento dos dados de forma transparente na rede, agendamentos em grupo, importação e exportação de ficheiros de calendários, entre outros. É capaz de funcionar em conjunto com uma grande variedade de serviços de calendários, incluindo o NextCloud, o Kolab, o Google Calendar, entre outros. O KOrganizer é completamente personalizado de acordo com as suas necessidades e faz parte integral do pacote Kontact, pretendendo ser uma solução completa para organizar os seus dados pessoais. O KOrganizer suporta as duas normas dominantes para guardar e trocar os dados do calendário em vCalendar e iCalendar.</p>
@@ -283,7 +283,7 @@
       <li xml:lang="it">Annulla/ripeti</li>
       <li xml:lang="ka">გაუქმება/გამეორება</li>
       <li xml:lang="ko">실행 취소 및 재실행</li>
-      <li xml:lang="lv">Atsaukšana un atatsaukšana</li>
+      <li xml:lang="lv">Atsaukšana un atkārtošana</li>
       <li xml:lang="nl">Ongedaan maken en opnieuw</li>
       <li xml:lang="pl">Cofanie i ponawianie</li>
       <li xml:lang="pt">Desfazer e Refazer operações</li>
@@ -323,7 +323,7 @@
       <li xml:lang="it">Integrazione delle cose da fare con la vista agenda</li>
       <li xml:lang="ka">განრიგის ინტეგრაცია დღის წესრიგის ხედთან</li>
       <li xml:lang="ko">일정 보기와 통합된 할 일 목록</li>
-      <li xml:lang="lv">Darāmo darbu integrācijas dienaskārtības skatā</li>
+      <li xml:lang="lv">Darāmo darbu integrācija ar dienaskārtības skatu</li>
       <li xml:lang="nl">Taken integreren in agendaoverzicht</li>
       <li xml:lang="pl">Integracja zadań z widokiem rozkładu zajęć</li>
       <li xml:lang="pt">Integração de itens por-fazer com a agenda</li>
@@ -508,6 +508,7 @@
         <p xml:lang="ia">Characteristicas</p>
         <p xml:lang="it">Funzionalità</p>
         <p xml:lang="ka">თვისებები</p>
+        <p xml:lang="lv">Iespējas</p>
         <p xml:lang="nl">Mogelijkheden</p>
         <p xml:lang="pt-BR">Recursos</p>
         <p xml:lang="ru">Возможности</p>
@@ -528,6 +529,7 @@
           <li xml:lang="es">Vista de agenda: Las líneas de la cuadrícula de la agenda se pueden configurar; se pueden dibujar en cualquier color y pueden ser sólidas, con puntos o con rayas (también se pueden ocultar completamente en la vista). Consulte las preferencias de «Vistas-&gt;Vista de agenda».</li>
           <li xml:lang="it">Vista agenda: gli stili delle linee della griglia dell'agenda ora sono configurabili. Possono essere disegnati in ogni colore e negli stili solido, puntinato, tratteggiato, o possono essere nascosti completamente nella vista. Si vedano le impostazioni in Visualizza-&gt;Vista agenda.</li>
           <li xml:lang="ka">დღის წესრიგის ხედვა: დღის წესრიგის გრადის ხაზების სტილები ახლა კონფიგურირებადია: ისინი შეიძლება დახატოთ ნებისმიერ ფერში და მყარ, წერტილოვან ან წერტილოვან სტილებში; ან შეიძლება მთლიანად დამალული იყოს ხედში. იხილეთ Views-&gt;Agenda View პარამეტრები.</li>
+          <li xml:lang="lv">Dienaskārtības skats: dienaskārtības režģa līniju stilus tagad var konfigurēt — tās var zīmēt jebkurā krāsā un nepārtrauktā, punktētā vai svītrotā stilā vai arī skatā pilnībā paslēpt. Skatiet iestatījumus „Skati-&gt;Dienaskārtības skats“.</li>
           <li xml:lang="nl">Agendaweergave: de lijnen in het agendarooster zijn nu naar wens in te stellen: ze kunnen in elke gewenste kleur worden weergegeven en in verschillende stijlen (doorgetrokken, gestippeld of gestreept) of ze kunnen volledig uit het beeld worden verborgen. Zie de instellingen onder Beeld-&gt;Agendaweergave.</li>
           <li xml:lang="pt-BR">Visão de Agenda: Os estilos das linhas da grade da agenda agora são configuráveis: elas podem ser exibidas em qualquer cor e com traços contínuos, pontilhados ou tracejados; ou podem ser totalmente ocultadas na visualização. Consulte as configurações em Visões -&gt; Visão de Agenda.</li>
           <li xml:lang="ru">Режим просмотра «Расписание»: теперь можно настраивать линии сетки расписания — задавать им любой цвет и вид (сплошная, пунктирная или штриховая) либо полностью скрывать их. Это делается в параметрах «Режимы просмотра → Расписание».</li>
@@ -554,6 +556,7 @@
         <p xml:lang="ia">Characteristicas</p>
         <p xml:lang="it">Funzionalità</p>
         <p xml:lang="ka">თვისებები</p>
+        <p xml:lang="lv">Iespējas</p>
         <p xml:lang="nl">Mogelijkheden</p>
         <p xml:lang="pt-BR">Recursos</p>
         <p xml:lang="ru">Возможности</p>
@@ -579,6 +582,7 @@
           <li xml:lang="ia">Navigator: le color de evidentiar per le grillia del navigator pote nunc esser cambiate. Per configurar le color, assigna le "Colore de evidentia de grillia de navigator" in le preferentias de Colores e Fonts</li>
           <li xml:lang="it">Navigatore: il colore di evidenziazione per la griglia del navigatore adesso può essere cambiato. Per configurare il colore, seleziona «Colore di evidenziazione della griglia del navigatore» nella impostazioni di «Colori e caratteri»</li>
           <li xml:lang="ka">ნავიგატორი: ნავიგატორის გრადის გამოკვეთის ფერი ახლა შეიძლება შეიცვალოს. ფერის კონფიგურაციისთვის, დააყენეთ "ნავიგატორის გრადის ჰაილაითის ფერი" ფერებისა და ფონტების პარამეტრებში</li>
+          <li xml:lang="lv">Navigators: tagad var mainīt navigatora režģa izcelšanas krāsu. Lai konfigurētu krāsu, iestatījumos „Krāsas un fonti“ iestatiet „Navigatora režģa izcelšanas krāsa“</li>
           <li xml:lang="nl">Navigator: de accentueringskleur voor het navigatorraster kan nu worden gewijzigd. Om de kleur te configureren, stelt u de "Accentueringskleur van het navigatorraster" in bij de instellingen voor kleuren en lettertypen.</li>
           <li xml:lang="pt-BR">Navegador: agora a cor de realce da grade de navegação pode ser mudada. Para configurar a cor, defina "Cor de realce da grade de navegação" nas configurações de Cores e Fontes.</li>
           <li xml:lang="ru">Панель навигации: теперь можно изменить цвет подсветки сетки навигатора. Чтобы настроить цвет, задайте параметр «Цвет подсветки сетки навигатора» в разделе «Цвета и шрифты»</li>
@@ -602,6 +606,7 @@
           <li xml:lang="ia">Summario de Kontact: demanda ante de deler incidentias</li>
           <li xml:lang="it">Sommario di Kontact: chiede prima di eliminare delle incidenze</li>
           <li xml:lang="ka">Kontact-ის შეჯამება: კითხვა შემთხვევების წაშლამდე</li>
+          <li xml:lang="lv">„Kontact“ kopsavilkums: vaicāt pirms ierakstu dzēšanas</li>
           <li xml:lang="nl">Kontact overzicht: vraag alvorens incidenten te verwijderen</li>
           <li xml:lang="pt-BR">Resumo do Kontact: perguntar antes de excluir ocorrências</li>
           <li xml:lang="ru">Сводка Kontact: запрос подтверждения перед удалением событий</li>
@@ -625,6 +630,7 @@
           <li xml:lang="ia">Summario de Kontact: Eventos proxime monstra si un evento ha finite plus tosto hodie o es actualmente in curso.</li>
           <li xml:lang="it">Sommario di Kontact: le informazioni sui prossimi eventi mostrano se un evento è terminato prima oggi o è attualmente in corso</li>
           <li xml:lang="ka">Kontact-ის შეჯამება: მომავალი მოვლენები აჩვენებს, დასრულდა, თუ არა მოვლენა უფრო ადრე დღეს, თუ ჯერ კიდევ მიმდინარეობს</li>
+          <li xml:lang="lv">„Kontact“ kopsavilkums: „Gaidāmie notikumi“ rāda, vai notikums ir beidzies agrāk šodien vai pašlaik notiek</li>
           <li xml:lang="nl">Kontact-overzicht: Aankomende evenementen geeft aan of een evenement eerder vandaag is afgelopen of momenteel aan de gang is.</li>
           <li xml:lang="pt-BR">Resumo do Kontact: "Próximos eventos" indica se um evento terminou mais cedo hoje ou se está em andamento</li>
           <li xml:lang="ru">Сводка Kontact: «Предстоящие события» показывает, завершилось ли событие ранее сегодня или продолжается в данный момент</li>
@@ -648,6 +654,7 @@
           <li xml:lang="ia">Summario de Kontact: Tareas (cosas de facer) pendente ha meliorate le alineamento  del grillia e le catenas de data.</li>
           <li xml:lang="it">Sommario di Kontact: sono migliorati l'allineamento alla griglia e le stringhe della data per le cose da fare in scadenza</li>
           <li xml:lang="ka">Kontact-ის შეჯამება: დარჩენილი გეგმებისთვის გაუმჯობესდა ბადის სწორება და თარიღის სტრიქონები</li>
+          <li xml:lang="lv">„Kontact“ kopsavilkums: „Gaidāmie uzdevumi“ ir uzlabota režģa līdzināšana un datumu virknes</li>
           <li xml:lang="nl">Kontact-overzicht: de weergave van openstaande taken is verbeterd wat betreft rasteruitlijning en datumreeksen.</li>
           <li xml:lang="pt-BR">Resumo do Kontact: a seção de tarefas pendentes teve o alinhamento da grade e as strings de data aprimorados</li>
           <li xml:lang="ru">Сводка Kontact: в «Незавершённых задачах» улучшено выравнивание по сетке и формат дат</li>
@@ -671,6 +678,7 @@
           <li xml:lang="ia">Summario de Kontact: formatos de catena data consistente</li>
           <li xml:lang="it">Sommario di Kontact: formati di stringe della data consistenti</li>
           <li xml:lang="ka">Kontact-ის შეჯამება: თანმიმდევრული თარიღის სტრიქონების ფორმატები</li>
+          <li xml:lang="lv">„Kontact“ kopsavilkums: vienoti datumu virkņu formāti</li>
           <li xml:lang="nl">Kontactoverzicht: consistente tekenreeksformaten voor datums</li>
           <li xml:lang="pt-BR">Resumo do Kontact: Formatos consistentes de strings de data</li>
           <li xml:lang="ru">Сводка Kontact: единообразные форматы строк даты</li>
@@ -695,6 +703,7 @@
         <p xml:lang="ia">Plugins</p>
         <p xml:lang="it">Estensioni</p>
         <p xml:lang="ka">დამატებები</p>
+        <p xml:lang="lv">Spraudņi</p>
         <p xml:lang="nl">Plug-ins</p>
         <p xml:lang="pt-BR">Plugins</p>
         <p xml:lang="ru">Модули</p>
@@ -720,6 +729,7 @@
           <li xml:lang="ia">Le plugin de calendario judee es restaurate (absente depost KDE4). Iste plugin monstra datas e festas judee in le systema de calendario hebreo.</li>
           <li xml:lang="it">Il calendario ebraico è stato ripristinato (rimosso dai tempi di KDE4). Questa estensione mostra date e festività ebraiche nel sistema di calendario ebraico</li>
           <li xml:lang="ka">ებრაული კალენდრის პლაგინი აღდგენილია (KDE4-დან აღარ არის). ეს პლაგინი აჩვენებს თარიღებსა და ებრაულ დღესასწაულებს ებრაული კალენდრის სისტემაში</li>
+          <li xml:lang="lv">Atjaunots ebreju kalendāra spraudnis (kopš KDE4 tā nebija). Šis spraudnis rāda datumus un ebreju svētkus ebreju kalendāra sistēmā</li>
           <li xml:lang="nl">De Joodse kalender-plug-in is hersteld (verdween sinds KDE4). Deze plug-in toont datums en Joodse feestdagen in het Hebreeuwse kalendersysteem</li>
           <li xml:lang="pt-BR">O plugin do calendário judaico foi restaurado (estava ausente desde o KDE4). Este plugin exibe datas e feriados judaicos no sistema do calendário hebraico</li>
           <li xml:lang="ru">Восстановлен модуль «Еврейский календарь» (отсутствовал с KDE4). Модуль показывает даты и еврейские праздники в системе еврейского календаря.</li>
@@ -743,6 +753,7 @@
           <li xml:lang="ia">Le plugin del calendario de phases lunar ora permitte un configuration  pro le hemispherios septentrional versus merdional.</li>
           <li xml:lang="it">L'estensione del calendario delle fasi lunari ora permette di configurare l'emisfero, australe o boreale</li>
           <li xml:lang="ka">მთვარის ფაზის კალენდრის პლაგინი ახლა საშუალებას იძლევა კონფიგურაცია ჩრდილოეთ და სამხრეთ ნახევარსფეროებისთვის</li>
+          <li xml:lang="lv">Mēness fāžu kalendāra spraudnis tagad ļauj konfigurēt ziemeļu vai dienvidu puslodi</li>
           <li xml:lang="nl">De plug-in voor de maanfasenkalender maakt het nu mogelijk om te kiezen tussen het noordelijk en het zuidelijk halfrond</li>
           <li xml:lang="pt-BR">O plugin de calendário de fases da lua agora permite uma configuração para os hemisférios norte e sul</li>
           <li xml:lang="ru">Модуль календаря лунных фаз: добавлена настройка для Северного и Южного полушарий</li>
@@ -766,6 +777,7 @@
           <li xml:lang="ia">Le plugin del calendario  monstra images pro omne possibile phases lunar</li>
           <li xml:lang="it">L'estensione del calendario delle fasi lunari mostra immagini per tutte le possibili fasi lunari</li>
           <li xml:lang="ka">მთვარის ფაზის კალენდრის პლაგინი აჩვენებს სურათებს ყველა შესაძლო მთვარის ფაზისთვის</li>
+          <li xml:lang="lv">Mēness fāžu kalendāra spraudnis rāda attēlus visām iespējamajām Mēness fāzēm</li>
           <li xml:lang="nl">De plug-in voor de maanfasenkalender toont alle afbeeldingen voor alle mogelijke maanfasen</li>
           <li xml:lang="pt-BR">O plugin de calendário de fases da Lua exibe imagens de todas as fases lunares possíveis.</li>
           <li xml:lang="ru">Модуль календаря лунных фаз показывает изображения всех возможных фаз Луны</li>
@@ -796,6 +808,7 @@
         <p xml:lang="ia">Correctiones de  CalDAV</p>
         <p xml:lang="it">Correzioni CalDAV</p>
         <p xml:lang="ka">გასწორდა CalDAV-ის შეცდომები</p>
+        <p xml:lang="lv">CalDAV labojumi</p>
         <p xml:lang="nl">Reparaties aan CalDAV</p>
         <p xml:lang="pt-BR">Correções no CalDAV</p>
         <p xml:lang="ru">Исправления для CalDAV</p>
@@ -820,6 +833,7 @@
           <li xml:lang="ia">Calendarios create in KOrganizer es create sur le servitor DAV</li>
           <li xml:lang="it">I calendari creati in KOrganizer sono creati sul server DAV</li>
           <li xml:lang="ka">KOrganizer-ში შექმნილი კალენდრები DAV სერვერზე იქმნება</li>
+          <li xml:lang="lv">„KOrganizer“ izveidotie kalendāri tiek izveidoti DAV serverī</li>
           <li xml:lang="nl">In KOrganizer aangemaakte agenda's worden op de DAV-server aangemaakt</li>
           <li xml:lang="pt-BR">Calendários criados no KOrganizer são criados no servidor DAV</li>
           <li xml:lang="ru">Календари, созданные в KOrganizer, создаются на сервере DAV</li>
@@ -843,6 +857,7 @@
           <li xml:lang="ia">Cambios de nomine/color de calendario in KOrganizer es replicate sur le servitor DAV.</li>
           <li xml:lang="it">Le modifiche al nome/colore del calendario in KOrganizer sono replicate sul server DAV</li>
           <li xml:lang="ka">კალენდრის ფერის/სახელის ცვლილებები KOrganizer-ში ახლა DAV-ის სერვერზეც აისახება</li>
+          <li xml:lang="lv">„KOrganizer“ veiktās kalendāra nosaukuma/krāsas izmaiņas tiek replicētas DAV serverī</li>
           <li xml:lang="nl">Wijzigingen in de naam of kleur van een agenda in KOrganizer worden gesynchroniseerd met de DAV-server.</li>
           <li xml:lang="pt-BR">Alterações no nome ou na cor do calendário no KOrganizer são replicadas no servidor DAV</li>
           <li xml:lang="ru">Изменения названия и цвета календаря в KOrganizer передаются на сервер DAV</li>
@@ -866,6 +881,7 @@
           <li xml:lang="ia">Gere correctemente le creation, modification e deletion de exceptiones  de eventos recurrente.</li>
           <li xml:lang="it">Sono gestite correttamente le eccezioni in creazione/modifica/eliminazione di eventi ricorrenti</li>
           <li xml:lang="ka">სწორად მუშავდება გამეორებადი მოვლენის გამონაკლისების დამატება/ჩასწორება/წაშლა</li>
+          <li xml:lang="lv">Pareizi apstrādā atkārtotu notikumu izņēmumu izveidošanu/rediģēšanu/dzēšanu</li>
           <li xml:lang="nl">Correcte afhandeling van het aanmaken, bewerken en verwijderen van uitzonderingen op terugkerende afspraken</li>
           <li xml:lang="pt-BR">Gerenciar corretamente a criação, edição e exclusão de exceções de eventos recorrentes</li>
           <li xml:lang="ru">Корректная обработка создания, редактирования и удаления исключений повторяющихся событий</li>
@@ -890,6 +906,7 @@
         <p xml:lang="ia">Correctiones de bug</p>
         <p xml:lang="it">Correzione di bug</p>
         <p xml:lang="ka">შეცდომების გასწორება</p>
+        <p xml:lang="lv">Kļūdu labojumi</p>
         <p xml:lang="nl">Reparaties van bugs</p>
         <p xml:lang="pt-BR">Correções de bugs</p>
         <p xml:lang="ru">Исправления ошибок</p>
@@ -914,6 +931,7 @@
           <li xml:lang="ia">Corrigite le commutation de mementos ab menus</li>
           <li xml:lang="it">Corretta l'attivazione/disattivazione dei promemoria dai menu</li>
           <li xml:lang="ka">გასწორდა შეხსენების გადართვა მენიუებიდან</li>
+          <li xml:lang="lv">Salabota atgādinājumu pārslēgšana no izvēlnēm</li>
           <li xml:lang="nl">Het in- en uitschakelen van herinneringen via menu's is nu correct</li>
           <li xml:lang="pt-BR">Correção na alternância de lembretes a partir dos menus</li>
           <li xml:lang="ru">Исправлено переключение напоминаний из меню;</li>
@@ -937,6 +955,7 @@
           <li xml:lang="ia">Vista de agenda: meliorate alineamento vertical del etiquetta  de tempore con le grillia.</li>
           <li xml:lang="it">Vista agenda: migliorato l'allineamento verticale delle etichette dell'orario alla griglia</li>
           <li xml:lang="ka">გეგმის ხედი: გაუმჯობესდა დროის ჭდის ვერტიკალური სწორება ბადესთან</li>
+          <li xml:lang="lv">Dienaskārtības skats: uzlabota laika etiķešu vertikālā līdzināšana ar režģi</li>
           <li xml:lang="nl">Agendaweergave: verbeterde verticale uitlijning van tijdlabels met raster</li>
           <li xml:lang="pt-BR">Visão da agenda: alinhamento vertical dos rótulos de tempo aprimorado com a grade</li>
           <li xml:lang="ru">Режим просмотра «Расписание»: улучшено вертикальное выравнивание меток времени по сетке</li>
@@ -961,6 +980,7 @@
         <p xml:lang="ia">Characteristicas</p>
         <p xml:lang="it">Funzionalità</p>
         <p xml:lang="ka">თვისებები</p>
+        <p xml:lang="lv">Iespējas</p>
         <p xml:lang="nl">Mogelijkheden</p>
         <p xml:lang="pt-BR">Recursos</p>
         <p xml:lang="ru">Возможности</p>
@@ -985,6 +1005,7 @@
           <li xml:lang="he">אפשר להגדיר לוח שנה כברירת מחדל למטלות כדי להקל על יצירת מטלות חדשות ולצמצם את האפשרות למילוי שלהן בתיקייה הלא נכונה. הגדרת לוח שנה כברירת מחדל לאירועים כבר נתמך זמן רב. אפשר לגשת אל תפריט ההקשר במנהל לוחות השנה „הגדרה כלוח שנה כברירת מחדל למשימות”</li>
           <li xml:lang="ia">Un calendario de agenda (cosas de facer) predefinite pote esser specificate per facer que crear nove activitates de facer es plus facile e rapide con minus probabilitate de poner los in le dossier erronee. Assignar un evento de calendario ha essite supportate per un longe tempore. Vide le menu de contexto de Gerente de Calendario "Assigna como Calendario de Agenda Predefinite"</li>
           <li xml:lang="ka">შეგიძლიათ, შექმნათ ნაგულისხმევი გეგმების კალენდარი, რომ გეგმების შექმნა უფრო იოლი იყოს და შემცირდეს შანსი, ისინი არასწორ საქაღალდეში მოხვდნენ. ნაგულისხმევი მოვლენის კალენდრის დაყენება დიდი ხანია, მხარდაჭერილია. იხილეთ კალენდრის მმართველის კონტექსტური მენიუ "ნაგულისხმევ გეგმის კალენდრად დაყენება"</li>
+          <li xml:lang="lv">Var norādīt noklusējuma uzdevumu kalendāru, lai jaunu uzdevumu izveidošana būtu ātrāka un vieglāka un mazāka iespēja tos ievietot nepareizajā mapē. Noklusējuma notikumu kalendāra iestatīšana ir atbalstīta jau sen. Skatiet kalendāru pārvaldnieka konteksta izvēlni „Iestatīt kā noklusējuma uzdevumu kalendāru“</li>
           <li xml:lang="nl">Een standaard takenkalender kan worden ingesteld om het aanmaken van nieuwe taken sneller en gemakkelijker te maken en de kans te verkleinen dat ze in de verkeerde map terechtkomen. Het instellen van een standaard evenementenagenda wordt al lange tijd ondersteund. Zie het contextmenu "Instellen als standaard takenagenda" in Agendabeheer.</li>
           <li xml:lang="pt-BR">É possível especificar um calendário de tarefas padrão para tornar a criação de novas tarefas mais rápida e fácil, com menos chances de arquivá-las na pasta errada. A configuração de um calendário de eventos padrão já é suportada há bastante tempo. Consulte o menu de contexto do Gerenciador de Calendários, na opção "Definir como calendário de tarefas padrão"</li>
           <li xml:lang="ru">Для ускорения и упрощения создания новых задач, а также для снижения вероятности их сохранения в неправильной папке можно указать календарь задач по умолчанию. Возможность задания календаря событий по умолчанию поддерживалась и ранее. Используйте пункт контекстного меню списка календарей «Использовать как календарь задач по умолчанию».</li>
@@ -1008,6 +1029,7 @@
           <li xml:lang="ia">Vista de Agenda: designa optionalmente lineas de grillia horizontal plus grasse cata duo horas. Per habilitar iste comportamento, marca le option "Designa Lineas grasse de grillia horizontal per horas par" in le scheda Vista-&gt;Vista de Agenda </li>
           <li xml:lang="it">Vista agenda: opzionalmente disegna linee della griglia orizzontali più spesse/grosse ogni due ore. Per abilitare questo comportamento, selezionare l'opzione "Disegna linee della griglia orizzontali spesse per le ore pari" nella scheda Visualizza-&gt;Vista agenda</li>
           <li xml:lang="ka">დღის წესრიგის ხედი: უფრო სქელი ჰორიზონტალური ბადის ხაზების არასავალდებულო დახატვა ყოველ ორ საათში. ამ ქცევის ჩასართავად დასვით თოლია "სქელი ჰორიზონტალური ბადის ხაზების დახატვა ლუწი საათებისთვის" მენიუში ხედი-&gt;დღის წესრიგის ხედის ჩანართში</li>
+          <li xml:lang="lv">Dienaskārtības skats: pēc izvēles ik pēc divām stundām zīmēt treknākas horizontālās režģa līnijas. Lai to ieslēgtu, cilnē „Skats-&gt;Dienaskārtības skats“ atzīmējiet opciju „Zīmēt treknas horizontālās režģa līnijas pāra stundām“</li>
           <li xml:lang="nl">Agendaweergave: optioneel dikkere horizontale rasterlijnen tekenen om de twee uur. Om dit in te schakelen, activeert u de optie "Dikke horizontale rasterlijnen tekenen voor de even uren" aan in het tabblad Beeld-&gt;Agendaweergave.</li>
           <li xml:lang="pt-BR">Visão de Agenda: opcionalmente, desenhe linhas de grade horizontais mais grossas a cada duas horas. Para ativar esse comportamento, marque a opção "Desenhar linhas de grade horizontais grossas para as horas pares" na aba Exibir -&gt; Visão de Agenda</li>
           <li xml:lang="ru">Режим просмотра «Расписание»: возможность рисовать более жирные горизонтальные линии сетки каждые два часа. Для включения этой возможности отметьте параметр «Рисовать жирные горизонтальные линии сетки для чётных часов» во вкладке «Вид» → «Расписание».</li>
@@ -1031,6 +1053,7 @@
           <li xml:lang="ia">Il es ora possibile celar dies feriate que pertine a categorias specific, per exemplo  pro celar dies feriate religiose. Vide le lista combinate Categorias in le section Dies feriate del scheda Tempore-&gt;Regional.</li>
           <li xml:lang="it">È ora possibile nascondere le festività che appartengono a determinate categorie, ad esempio nascondere le festività religiose. Si veda la casella combinata Categorie nella sezione delle festività nella scheda Data e ora-&gt;Regionale</li>
           <li xml:lang="ka">ახლა შესაძლებელია იმ დასვენების დღეების დამალვა, რომლებიც მიეკუთვნება კონკრეტულ კატეგორიებს, მაგალითად, რელიგიური დღესასწაულების დამალვა. იხილეთ კატეგორიების სია დრო&gt;რეგიონალური ჩანართის დასვენების დღეების განყოფილებაში</li>
+          <li xml:lang="lv">Tagad var paslēpt svētku dienas, kas pieder noteiktām kategorijām, piemēram, reliģiskās svētku dienas. Skatiet kombinēto lodziņu „Kategorijas“ cilnes „Laiks-&gt;Reģions“ sadaļā „Brīvdienas“</li>
           <li xml:lang="nl">Het is nu mogelijk om vakantiedagen die tot specifieke categorieën behoren te verbergen, bijvoorbeeld religieuze feestdagen. Zie het keuzemenu Categorieën in het gedeelte Feestdagen van het tabblad Tijd-&gt;Regionaal.</li>
           <li xml:lang="pt-BR">Agora é possível ocultar feriados que pertencem a categorias específicas, por exemplo, feriados religiosos. Consulte a caixa de combinação Categorias na seção Feriados da aba Hora-&gt; Regional</li>
           <li xml:lang="ru">Реализована возможность скрытия праздников, относящихся к определённым категориям, например, религиозных праздников. См. раскрывающийся список «Категории» в разделе «Праздники» на вкладке «Время&gt;Региональные».</li>
@@ -1054,6 +1077,7 @@
           <li xml:lang="ia">Vista mensual: pro le causa de consistentia, le dies feriate que cade in  un die de labor non es plus celate.</li>
           <li xml:lang="it">Vista mensile: per consistenza, le ferie che cadono in un giorno lavorativo non sono più nascoste.</li>
           <li xml:lang="ka">თვის ხედი: იმისათვის რომ ყველაფერი ერთნაირი იყოს, დღესასწაულები, რომლებიც სამუშაო დღეს ემთხვევა, დამალული აღარ იქნება</li>
+          <li xml:lang="lv">Mēneša skats: konsekvences labad brīvdienas, kas iekrīt darba dienā, vairs netiek slēptas</li>
           <li xml:lang="nl">Maandweergave: omwille van de consistentie worden feestdagen die op een werkdag vallen niet langer verborgen.</li>
           <li xml:lang="pt-BR">Visão mensal: para manter a consistência, os feriados que caem em dias úteis não são mais ocultados</li>
           <li xml:lang="ru">Режим просмотра «Месяц»: для единообразия праздники, выпадающие на рабочие дни, больше не скрываются</li>
@@ -1077,6 +1101,7 @@
           <li xml:lang="ia">Vista mensual: Un option esseva addite pro permitter celar le dies feriate.  Pro activar iste comportamento, de-marca le option "Monstrar dies feriate  in le vista de mense" in le scheda Vistas-&gt;Vista mensual.</li>
           <li xml:lang="it">Vista mensile: è stata aggiunta un'opzione per nascondere delle festività. Per abilitare questo comportamento, disabilitare l'opzione "Mostra le festività nella vista mensile" nella scheda Visualizza-&gt;Vista mensile</li>
           <li xml:lang="ka">თვის ხედი: დაემატა დღესასწაულების დამალვის პარამეტრი. ამ ქცევის ჩასართავად მოხსენით თოლია "დღესასწაულების ჩვენება თვის ხედში" ჩანართში ხედები-&gt;თვის ხედი</li>
+          <li xml:lang="lv">Mēneša skats: pievienota opcija, kas ļauj paslēpt brīvdienas. Lai to ieslēgtu, cilnē „Skati-&gt;Mēneša skats“ noņemiet atzīmi opcijai „Rādīt brīvdienas mēneša skatā“</li>
           <li xml:lang="nl">Maandweergave: er is een optie toegevoegd om vakantiedagen te verbergen. Om dit in te schakelen, schakelt u de optie "Vakantiedagen weergeven in de maandweergave" uit in het tabblad Beeld-&gt;Maandweergave</li>
           <li xml:lang="pt-BR">Visão mensal: Foi adicionada uma opção para ocultar feriados. Para ativar esse recurso, desmarque a opção "Exibir feriados na visão mensal" na aba Exibir -&gt; Visão mensal</li>
           <li xml:lang="ru">Режим просмотра «Месяц»: добавлен параметр, позволяющий скрывать праздники. Чтобы включить такое поведение, снимите флажок «Показывать праздники в представлении месяца» на вкладке «Вид → Месяц».</li>
@@ -1100,6 +1125,7 @@
           <li xml:lang="ia">Vista de mense: Un option esseva addite pro permitter le uso del color de die feriate personalisate como le color de fundo del quadrato de data si  al minus un die feriate cade sur ille data. Pro activar iste comportamento,  marca le option "Usar le color de fundo de die feriate quando un  die feriate cade sur le data" in le scheda Vistas-&gt;Vista de mense.</li>
           <li xml:lang="it">Vista mensile: è stata aggiunta un'opzione per permette l'uso dei colori personalizzati delle festività come colore di sfondo della casella della data se almeno una festività cade in quella data. Per abilitare questo comportamento, selezionare l'opzione "Usa il colore di sfondo delle festività quando una festività cade nella data in quella data" nella scheda Visualizza-&gt;Vista mensile</li>
           <li xml:lang="ka">თვის ხედი: დაემატა არჩევანი, რომ შეძლოთ მორგებული დღესასწაულის ფერის გამოყენება თარიღის ველის ფერად, თუ ამ თარიღზე, სულ ცოტა, ერთი დღესასწაულია. ამ ქცევის ჩასართავად დასვით თოლია "დღესასწაულის ფონის ფერის გამოყენება, როცა თარიღზე, სულ ცოტა, ერთი დღესასწაულია" ჩანართში ხედები-&gt;თვის ხედი</li>
+          <li xml:lang="lv">Mēneša skats: pievienota opcija, kas ļauj pielāgoto brīvdienu krāsu izmantot kā datuma lodziņa fona krāsu, ja tajā datumā ir vismaz viena brīvdiena. Lai to ieslēgtu, cilnē „Skati-&gt;Mēneša skats“ atzīmējiet opciju „Izmantot brīvdienu fona krāsu, ja datums ir brīvdiena“</li>
           <li xml:lang="nl">Maandweergave: Er is een optie toegevoegd waarmee de aangepaste vakantiedagkleur als achtergrondkleur voor het datumvak kan worden gebruikt als er ten minste één feestdag op die datum valt. Om dit in te schakelen, activeert u de optie "Gebruik de vakantiedagachtergrondkleur wanneer er één feestdag op een datum valt" aan in het tabblad Beeld-&gt;Maandweergave.</li>
           <li xml:lang="pt-BR">Visão mensal: Foi adicionada uma opção que permite usar a cor personalizada do feriado como cor de fundo da caixa de data se pelo menos um feriado ocorrer nessa data. Para ativar esse comportamento, marque a opção "Usar a cor de fundo do feriado quando um feriado ocorrer na data" na aba Exibir -&gt; Visão mensal</li>
           <li xml:lang="ru">Режим просмотра «Месяц»: добавлен параметр, позволяющий использовать пользовательский цвет фона праздника в качестве цвета фона ячейки даты, если на эту дату выпадает хотя бы один праздник. Чтобы включить это поведение, установите флажок «Использовать цвет фона праздника для дат, на которые выпадает праздник» на вкладке «Вид → Месяц».</li>
@@ -1123,6 +1149,7 @@
           <li xml:lang="ia">Vista mensual: Un option esseva addite pro monstrar tempores de initio e de fin. Previemente solmente le monstrar del tempore de initio esseva supportate. Pro activar iste option, marca le option "Monstrar tempores de initio e tempore de fin in le elementos de vista del mense" in le scheda  Vistas-&gt;Vista mensual.</li>
           <li xml:lang="it">Vista mensile: è stata aggiunta un'opzione per mostrare gli orari di inizio e di fine. Prima si poteva solo mostrare l'orario di inizio. Per abilitare questa opzione, selezionare l'opzione "Mostra gli orari di inizi e di fine nelle voci della vista mensile" nella scheda Visualizza-&gt;Vista mensile</li>
           <li xml:lang="ka">თვის ხედი: დაემატა დაწყებისა და დასრულების ჩვენების პარამეტრი. ადრე, მხოლოდ, დაწყების დროის ჩვენება იყო მხარდაჭერილი. ამ პარამეტრის ჩასართავად, ჩართეთ თოლია "დაწყებისა და დამთავრების დროების ჩვენება თვის ხედის ელემენტებში" მენიუდან ხედი-&gt;თვის ხედის ჩანართი</li>
+          <li xml:lang="lv">Mēneša skats: pievienota opcija, kas ļauj rādīt sākuma un beigu laiku. Iepriekš varēja rādīt tikai sākuma laiku. Lai to ieslēgtu, cilnē „Skats-&gt;Mēneša skats“ atzīmējiet opciju „Mēneša skata vienumos rādīt sākuma un beigu laiku“</li>
           <li xml:lang="nl">Maandweergave: Er is een optie toegevoegd om de begin- en eindtijd weer te geven. Voorheen werd alleen de begintijd weergegeven. Om deze optie in te schakelen, activeert u de optie "Begin- en eindtijd weergeven in items in de maandweergave" aan in het tabblad Weergave-&gt;Maandweergave.</li>
           <li xml:lang="pt-BR">Visão mensal: Foi adicionada uma opção para exibir os horários de início e término. Anteriormente, apenas o horário de início era exibido. Para habilitar essa opção, marque a opção "Exibir os horários de início e término nos itens da visão mensal" na guia Exibir -&gt; Visão mensal.</li>
           <li xml:lang="ru">Режим просмотра «Месяц»: добавлен параметр показа времени начала и окончания. Ранее поддерживалось только показ времени начала. Чтобы включить этот параметр, установите флажок «Показывать время начала и окончания в элементах вида месяца» на вкладке «Вид» -&gt; «Вид месяца».</li>
@@ -1146,6 +1173,7 @@
           <li xml:lang="ia">Vista de agenda: sublinea le data del capite del columna de hodie</li>
           <li xml:lang="it">Vista agenda: sottolinea la data dell'intestazione della colonna di oggi</li>
           <li xml:lang="ka">გეგმის ხედი: დღევანდელი სვეტის თავსართის თარიღის ხაზგასმა</li>
+          <li xml:lang="lv">Dienaskārtības skats: šodienas kolonnas galvenes datums ir pasvītrots</li>
           <li xml:lang="nl">Agendaweergave: onderstreep de datum in de kolomkop van vandaag</li>
           <li xml:lang="pt-BR">Visão da agenda: sublinhar a data do cabeçalho da coluna de hoje</li>
           <li xml:lang="ru">Режим просмотра «Расписание»: подчёркивание даты в заголовке столбца «Сегодня»</li>
@@ -1169,6 +1197,7 @@
           <li xml:lang="ia">Vista de Agenda: monstra optionalmente le locationes de incidentia intra le elementos del agenda. Per habilitar iste comportamento,marca le option  "Monstra locationes de incidentia in elementos de vista de agenda" in le scheda Vista-&gt;Vista de Agenda </li>
           <li xml:lang="it">Vista agenda: opzionalmente mostra le posizioni delle occorrenze nelle voci dell'agenda. Per abilitare questo comportamento, selezionare l'opzione "Mostra posizioni delle occorrenze nelle voci della vista agenda" nella scheda Visualizza-&gt;Vista agenda</li>
           <li xml:lang="ka">დღის წესრიგის ხედი: მოვლენის მდებარეობების არასავალდებულო ჩვენება დღის წესრიგის ელემენტებში. ამ ქცევის ჩასართავად დასვით თოლია "მოვლენის მდებარეობის ჩვენება დღის წესრიგის ხედის ელემენტებში" მენიუდან ხედი-&gt;დღის წესრიგის ხედის ჩანართი</li>
+          <li xml:lang="lv">Dienaskārtības skats: pēc izvēles dienaskārtības vienumos rādīt ierakstu norises vietas. Lai to ieslēgtu, cilnē „Skats-&gt;Dienaskārtības skats“ atzīmējiet opciju „Rādīt ierakstu norises vietas dienaskārtības skata vienumos“</li>
           <li xml:lang="nl">Agendaweergave: toon optioneel de incidentlocaties in de agenda-items. Om dit gedrag in te schakelen, activeer de optie "Incidentlocaties tonen in de items in de agenda" in het weergavetabblad Beeld-&gt;Agenda</li>
           <li xml:lang="pt-BR">Visão de Agenda: opcionalmente, mostre as localizações das incidências dentro dos itens da agenda. Para ativar esse comportamento, marque a opção "Mostrar localizações de incidência nos itens da visão de agenda" na aba Exibir -&gt; Visão da Agenda.</li>
           <li xml:lang="ru">Режим просмотра «Расписание»: возможность показывать места событий в элементах расписания. Чтобы включить её, установите флажок «Показывать места событий в элементах расписания» на вкладке «Вид → Расписание».</li>
@@ -1192,6 +1221,7 @@
           <li xml:lang="ia">Optiones pro configurar classificationes de accesso predefinite  (Public, Confidential o Private) quando on crea nove Eventos,  Deberes (cosas a facer) e Jornales ha essite addite. Selige tu  preferentias in le campos de selection  "General-&gt;Classification de Accesso Predefinite Personal".</li>
           <li xml:lang="it">Sono state aggiunte le opzioni per impostare le categorie di accesso predefinite (pubblica, confidenziale o privata) alla creazione di nuovi eventi, cose da fare e diari. Selezionare le proprie preferenze nelle caselle combinate "Generale-&gt;Categoria di accesso predefinito personale".</li>
           <li xml:lang="ka">დაემატა პარამეტრები ნაგულისხმევი წვდომის კლასიფიკაციის (საჯარო, კონფიდენციალური, ან პირადი) დასაყენებლად ახალი მოვლენების, გეგმებისა და ჟურნალების შექმნისას. აირჩიეთ სასურველი კლასიფიკაცია მენიუში "ზოგადი-&gt;პირადი ნაგულისხმევი წვდომის კლასიფიკაცია".</li>
+          <li xml:lang="lv">Pievienotas opcijas noklusējuma piekļuves klasifikācijas (publisks, konfidenciāls vai privāts) iestatīšanai, veidojot jaunus notikumus, uzdevumus un dienasgrāmatas ierakstus. Izvēlieties savas preferences kombinētajos lodziņos „Vispārīgi-&gt;Personīgi-&gt;Noklusējuma piekļuves klasifikācija“.</li>
           <li xml:lang="nl">Er zijn opties toegevoegd voor het instellen van standaardtoegangsclassificaties (Openbaar, Vertrouwelijk of Privé) bij het aanmaken van nieuwe evenementen, taken en dagboeken. Selecteer uw voorkeuren in de keuzelijsten "Algemeen-&gt;Persoonlijke standaardtoegangsclassificatie".</li>
           <li xml:lang="pt-BR">Foram adicionadas opções para definir classificações de acesso padrão (Público, Confidencial ou Privado) ao criar novos Eventos, Tarefas e Diários. Selecione suas preferências nas caixas de combinação "Geral -&gt; Classificação de acesso padrão pessoal".</li>
           <li xml:lang="ru">Добавлена возможность задавать классификацию доступа по умолчанию (общедоступный, конфиденциальный или личный) при создании событий, задач и записей дневника. Выберите нужные параметры в выпадающих списках «Общие -&gt; Персональная классификация доступа по умолчанию».</li>
@@ -1215,6 +1245,7 @@
           <li xml:lang="ia">Vista de facer (Todo): le mini todolist (lista de facer) non es plus monstrate in le barra lateral; le mini todolist pote ancora esser monstrate in tote le altere vistas si le option Preferentias-&gt;BarraLateral-&gt;Monstra Lista de Actiones de facer es  habilitate</li>
           <li xml:lang="it">Vista delle cose da fare: il mini-elenco delle cose da fare non è più mostrato nella barra laterale; può essere ancora mostrato in tutte le altre viste se l'opzione Impostazioni-&gt;Barra laterale-&gt;Mostra elenco delle cose da fare è abilitata</li>
           <li xml:lang="ka">გეგმის ხედი: მინი გეგმის ხედი გვერდით პანელზე ნაჩვენები აღარ იქნება. მინი გეგმის ხედის ჩვენება ჯერ კიდევ შეგიძლიათ ყველა ხედში, თუ ჩართულია პარამეტრი მენიუში მორგება -&gt; გვერდითი პანელი -&gt; გეგმის სიის ჩვენება</li>
+          <li xml:lang="lv">Uzdevumu skats: mazais uzdevumu saraksts vairs netiek rādīts sānjoslā; to joprojām var rādīt visos citos skatos, ja ir ieslēgta opcija „Iestatījumi-&gt;Sānjosla-&gt;Rādīt uzdevumu sarakstu“</li>
           <li xml:lang="nl">Takenweergave: de mini-takenlijst wordt niet langer in de zijbalk getoond; de mini-takenlijst kan nog steeds in alle andere weergaven worden weergegeven als de optie  Instellingen -&gt; Zijbalk -&gt; Takenlijst tonen is ingeschakeld.</li>
           <li xml:lang="pt-BR">Visualização de tarefas: a mini lista de tarefas não é mais exibida na barra lateral; ela ainda pode ser exibida em todas as outras visualizações se a opção Configurações -&gt; Barra lateral -&gt; Mostrar lista de tarefas estiver ativada.</li>
           <li xml:lang="ru">Режим просмотра «Задачи»: мини-список с задачами больше не показывается на боковой панели, но его можно просматривать во всех других представлениях, если параметр «Настройка-&gt;Боковая панель-&gt;Задачи» включён.</li>
@@ -1238,6 +1269,7 @@
           <li xml:lang="ia">Patronos: etiquettas (categorias) pote esser addite a patronos de incidentias</li>
           <li xml:lang="it">Modelli: etichette (categorie) possono essere aggiunte ai modelli di occorrenza</li>
           <li xml:lang="ka">ნიმუშები: ახლა შეგიძლიათ ჭდეების (კატეგორიების) დამატება</li>
+          <li xml:lang="lv">Veidnes: ierakstu veidnēm var pievienot birkas (kategorijas)</li>
           <li xml:lang="nl">Sjablonen: er kunnen tags (categorieën) aan incident-sjablonen worden toegevoegd</li>
           <li xml:lang="pt-BR">Modelos: etiquetas (categorias) podem ser adicionadas a modelos de incidência</li>
           <li xml:lang="ru">Шаблоны: добавление меток (категорий) в шаблоны событий</li>
@@ -1269,6 +1301,7 @@
         <p xml:lang="ia">Characteristicas</p>
         <p xml:lang="it">Funzionalità</p>
         <p xml:lang="ka">თვისებები</p>
+        <p xml:lang="lv">Iespējas</p>
         <p xml:lang="nl">Mogelijkheden</p>
         <p xml:lang="pt-BR">Recursos</p>
         <p xml:lang="ru">Возможности</p>
@@ -1294,6 +1327,7 @@
           <li xml:lang="ia">Rememorationes es habilitate per definition per omne nove eventos e cosas de facer. Per dishabilitar iste comportamento, leva le marca a option de Habilita Remorationes in le scheda de preferentias de Tempore-&gt;Valores Predefinite</li>
           <li xml:lang="it">I promemoria sono abilitati come impostazione predefinita per tutti i nuovi eventi e cose da fare. Per disabilitare questo comportamento, deselezionare le opzioni "Abilita i promemoria" nella scheda delle impostazioni Data e ora-&gt;Valori predefiniti</li>
           <li xml:lang="ka">შეხსენებები ნაგულისხმევად ყველა მოვლენისა და გეგმისთვის ჩართულია. ამ ქცევის გასათიშად მოხსენით შეხსენებების ჩართვის თოლია მენიუში მორგება დრო-&gt;ნაგულისხმევი მნიშვნელობების ჩანართი</li>
+          <li xml:lang="lv">Atgādinājumi pēc noklusējuma ir ieslēgti visiem jauniem notikumiem un uzdevumiem. Lai to izslēgtu, iestatījumu cilnē „Laiks-&gt;Noklusējuma vērtības“ noņemiet atzīmi opcijām „Ieslēgt atgādinājumus“</li>
           <li xml:lang="nl">Herinneringen zijn standaard ingeschakeld voor alle nieuwe evenementen en taken. Om dit uit te schakelen, deactiveert u de optie Herinneringen inschakelen in de instellingen onder tabblad Tijd-&gt;Standaardwaarden.</li>
           <li xml:lang="pt-BR">Os lembretes estão ativados por padrão para todos os novos eventos e tarefas. Para desativar esse comportamento, desmarque a opção para ativar lembretes na aba Hora -&gt; Valores Padrão das configurações</li>
           <li xml:lang="ru">Напоминания по умолчанию включены для всех новых событий и задач. Чтобы отключить это поведение, снимите флажок «Включить напоминания» на вкладке «Время-&gt;Значения по умолчанию» в параметрах.</li>
@@ -1317,6 +1351,7 @@
           <li xml:lang="ia">Vista de mense: non plus monstra le capite de anno de mense per salveguardar spatio vertical e remover redundantia</li>
           <li xml:lang="it">Vista mensile: non mostra più l'intestazione mese/anno per risparmiare spazio verticale e rimuovere ridondanza.</li>
           <li xml:lang="ka">თვის ხედი: თვის წელი სათაური ნაჩვენები აღარ იქნება ვერტიკალური სივრცის შესანახად და სიჭარბის მოსაცილებლად</li>
+          <li xml:lang="lv">Mēneša skats: vairs netiek rādīta mēneša un gada galvene, lai ietaupītu vertikālo vietu un novērstu dublēšanos</li>
           <li xml:lang="nl">Maandweergave: niet langer de maand-jaarkop tonen om verticale ruimte te besparen en dubbelen weergave te verwijderen</li>
           <li xml:lang="pt-BR">Visão mensal: o cabeçalho de mês e ano não é mais exibido para economizar espaço vertical e eliminar redundância</li>
           <li xml:lang="ru">Режим просмотра «Месяц»: заголовок с месяцем и годом больше не показывается для экономии вертикального пространства и устранения избыточности</li>
@@ -1340,6 +1375,7 @@
           <li xml:lang="ia">Vista de mense: usa un color legiermente differente per designar le capites del die  per dies fora del mense seligite currentemente</li>
           <li xml:lang="it">Vista mensile: usa un colore lievemente diverso per disegnare le intestazioni del giorno per i giorni che non fanno parte del mese attualmente selezionato</li>
           <li xml:lang="ka">თვის ხედი: ამჟამად მონიშნული თვის დღეების გარეთ მყოფი დღეების სათაურის დახატვისას ოდნავ განსხვავებული ფერის გამოყენება</li>
+          <li xml:lang="lv">Mēneša skats: dienu galvenēm ārpus pašreiz atlasītā mēneša tiek izmantota nedaudz atšķirīga krāsa</li>
           <li xml:lang="nl">Maandweergave: gebruik een iets andere kleur voor de dagkoppen voor dagen buiten de nu geselecteerde maand.</li>
           <li xml:lang="pt-BR">Visão mensal: use uma cor ligeiramente diferente para desenhar os cabeçalhos dos dias para dias fora do mês atualmente selecionado</li>
           <li xml:lang="ru">Режим просмотра «Месяц»: слегка изменён цвет заголовков дней вне текущего месяца</li>
@@ -1363,6 +1399,7 @@
           <li xml:lang="ia">Vista de mense: le controlos de navigation sur le latere dextere a basso es removite in favor del barra de navigator de application meliorate</li>
           <li xml:lang="it">Vista mensile: i controlli di navigazione nel lato inferiore destro sono stati rimossi a favore di una barra di navigazione dell'applicazione migliorata</li>
           <li xml:lang="ka">თვის ხედი: ნავიგაციის კონტროლის ელემენტები ქვედა მარჯვენა მხარეს მოშორდა. დაემატა გაუმჯობესებული აპლიკაციის ნავიგაციის ზოლი</li>
+          <li xml:lang="lv">Mēneša skats: navigācijas vadīklas apakšējā labajā pusē ir noņemtas par labu uzlabotajai lietotnes navigatora joslai</li>
           <li xml:lang="nl">Maandweergave: de navigatieknoppen rechtsonder zijn verwijderd en vervangen door de verbeterde toepassingsnavigatiebalk.</li>
           <li xml:lang="pt-BR">Visão do mês: os controles de navegação na parte inferior direita foram removidos em favor de uma barra de navegação melhorada</li>
           <li xml:lang="ru">Режим просмотра «Месяц»: элементы навигации в правом нижнем углу удалены в пользу улучшенной панели навигации приложения</li>
@@ -1386,6 +1423,7 @@
           <li xml:lang="ia">Vista de mense: le color de fundo per le cella del data de hodie pote esser cambiate.  Per configurar le color,  assigna "Color de Fundo de Hodie de Vista de Mense" in le preferentias de Colores e Fonts</li>
           <li xml:lang="it">Vista mensile: il colore di sfondo per la cella della data odierna può essere cambiato. Per configurare il colore, impostare il "Colore di sfondo di oggi nella vista mensile" nelle impostazioni di Colori e caratteri</li>
           <li xml:lang="ka">თვის ხედი: დღევანდელი თარიღის უჯრედში ფონის ფერი, შეიძლება, შეიცვალოს. ფერის კონფიგურაციისთვის, დააყენეთ "თვის ხედი დღეს ფონის ფერი" ფერებისა და ფონტების პარამეტრებში</li>
+          <li xml:lang="lv">Mēneša skats: šodienas datuma šūnas fona krāsu var mainīt. Lai konfigurētu krāsu, iestatījumos „Krāsas un fonti“ iestatiet „Mēneša skata šodienas fona krāsa“</li>
           <li xml:lang="nl">Maandweergave: de achtergrondkleur voor de cel met de datum van vandaag kan gewijzigd worden. Om de kleur te wijzigen, zet de "Achtergrondkleur van vandaag voor maandweergave" in instellen kleuren en lettertypen</li>
           <li xml:lang="pt-BR">Visão mensal: a cor de fundo da célula correspondente à data de hoje pode ser alterada. Para configurar a cor, defina a opção "Cor de fundo da data de hoje na visão mensal" nas configurações de Cores e Fontes</li>
           <li xml:lang="ru">Режим просмотра «Месяц»: можно изменить цвет фона ячейки сегодняшней даты. Для настройки цвета задайте параметр «Цвет фона сегодняшнего дня в режиме месяца» в разделе «Цвета и шрифты»</li>
@@ -1409,6 +1447,7 @@
           <li xml:lang="ia">Barra de Navigator: meliorate per adder rolar de septimana e monstrar/celar le barra lateral sur un base de visualisation </li>
           <li xml:lang="it">Barra di navigazione: migliorata aggiungendo lo scorrimento per settimane e la possibilità di mostrare/nascondere la barra laterale per ogni vista</li>
           <li xml:lang="ka">ნავიგაციის ზოლი: გაუმჯობესდა კვირის გადახვევისა და გვერდითი პანელის თითოეული ხედისთვის ჩვენება/დამალვის დამატებით</li>
+          <li xml:lang="lv">Navigatora josla: uzlabota, pievienojot ritināšanu pa nedēļām un sānjoslas rādīšanu/slēpšanu katram skatam atsevišķi</li>
           <li xml:lang="nl">Navigatiebalk: verbeterd door het toevoegen van schuiven per week en het tonen/verbergen van de zijbalk per weergave.</li>
           <li xml:lang="pt-BR">Barra de navegação: melhorada adicionando a rolagem por semanas e mostrando/ocultando a barra lateral para cada vista</li>
           <li xml:lang="ru">Панель навигации: улучшена добавлением прокрутки по неделям и возможностью показа/скрытия боковой панели для каждого представления</li>
@@ -1432,6 +1471,7 @@
           <li xml:lang="ia">Barra de Navigator: addite un button per rolar le vista al data currente</li>
           <li xml:lang="it">Barra di navigazione: aggiunto un pulsante per scorrere la vista fino alla data attuale</li>
           <li xml:lang="ka">ნავიგაციის ზოლი: დაემატა ღილაკი ხედის მიმდინარე თარიღამდე გადასახვევად</li>
+          <li xml:lang="lv">Navigatora josla: pievienota poga skata ritināšanai uz pašreizējo datumu</li>
           <li xml:lang="nl">Navigatiebalk: een knop toegevoegd om de weergave naar de vandaag te verschuiven</li>
           <li xml:lang="pt-BR">Barra de navegação: adicionado um botão para rolar a visualização até a data atual</li>
           <li xml:lang="ru">Панель навигации: добавлена кнопка для перехода к текущей дате</li>
@@ -1455,6 +1495,7 @@
           <li xml:lang="ia">Vista de Agenda: eventos con duration breve es monstrate con lor tempore de initio in addition a lor summario</li>
           <li xml:lang="it">Vista agenda: gli eventi con una durata breve sono mostrati con il rispettivo orario di inizio in aggiunta al sommario.</li>
           <li xml:lang="ka">დღის წესრიგის ხედი: მოკლე ხანგრძლივობის მქონე მოვლენები მათ შეჯამებასთან ერთად მათი დაწყების დროითაა ნაჩვენები</li>
+          <li xml:lang="lv">Dienaskārtības skats: īsiem notikumiem papildus kopsavilkumam tiek rādīts arī sākuma laiks</li>
           <li xml:lang="nl">Agendaweergave: gebeurtenissen met een korte tijdsduur worden met hun begintijd getoond naast hun samenvatting</li>
           <li xml:lang="pt-BR">Visão da agenda: eventos com curta duração são exibidos com seu horário de início, além de seu resumo</li>
           <li xml:lang="ru">Режим просмотра «Расписание»: события с короткой продолжительностью показываются с временем начала в дополнение к их описанию</li>
@@ -1478,6 +1519,7 @@
           <li xml:lang="ia">Vista de Agenda: monstra optionalmente le descriptiones de incidentia intra le elementos del agenda. Per habilitar iste comportamento,marca le option  "Monstra desctiptiones de incidentia in elementos de vista de agenda" in le scheda Vista-&gt;Vista de Agenda </li>
           <li xml:lang="it">Vista agenda: opzionalmente mostra le descrizioni delle occorrenze nelle voci dell'agenda. Per abilitare questo comportamento, selezionare l'opzione "Mostra descrizioni delle occorrenze nelle voci della vista agenda" nella scheda Visualizza-&gt;Vista agenda</li>
           <li xml:lang="ka">დღის წესრიგის ხედი: მოვლენის აღწერების არასავალდებულო ჩვენება დღის წესრიგის ელემენტებში. ამ ქცევის ჩასართავად დასვით თოლია "მოვლენის აღწერების ჩვენება დღის წესრიგის ხედის ელემენტებში" მენიუდან ხედი-&gt;დღის წესრიგის ხედის ჩანართი</li>
+          <li xml:lang="lv">Dienaskārtības skats: pēc izvēles dienaskārtības vienumos rādīt ierakstu aprakstus. Lai to ieslēgtu, cilnē „Skats-&gt;Dienaskārtības skats“ atzīmējiet opciju „Rādīt ierakstu aprakstus dienaskārtības skata vienumos“</li>
           <li xml:lang="nl">Agendaweergave: toon optioneel de incidentbeschrijvingen in de agenda-items. Om dit gedrag in te schakelen, activeer de optie "Incidentbeschrijvingen tonen in de items in de agenda" in het weergavetabblad Beeld-&gt;Agenda</li>
           <li xml:lang="pt-BR">Visão de Agenda: opcionalmente, mostre as descrições das ocorrências dentro dos itens da agenda. Para ativar esse comportamento, marque a opção "Mostrar descrições de incidência nos itens da visão de agenda" na aba Exibir -&gt; Visão da Agenda</li>
           <li xml:lang="ru">Режим просмотра «Расписание»: возможность показывать описания событий в элементах расписания. Чтобы включить её, установите флажок «Показывать описания событий в элементах расписания» на вкладке «Вид → Расписание».</li>
@@ -1501,6 +1543,7 @@
           <li xml:lang="ia">Cerca: le preferentias de cerca es salveguardate/restabilite</li>
           <li xml:lang="it">Ricerca: le impostazioni di ricerca sono salvate/ripristinate</li>
           <li xml:lang="ka">ძებნა: ხდება საძიებო სტრიქონების შენახვა/აღდგენა</li>
+          <li xml:lang="lv">Meklēšana: meklēšanas iestatījumi tiek saglabāti/atjaunoti</li>
           <li xml:lang="nl">Zoeken: de zoekinstellingen worden opgeslagen/hersteld</li>
           <li xml:lang="pt-BR">Pesquisa: as configurações de pesquisa são salvas/restauradas</li>
           <li xml:lang="ru">Поиск: параметры поиска сохраняются и восстанавливаются</li>
@@ -1532,6 +1575,7 @@
         <p xml:lang="ia">Correctiones de bug</p>
         <p xml:lang="it">Correzione di bug</p>
         <p xml:lang="ka">შეცდომების გასწორება</p>
+        <p xml:lang="lv">Kļūdu labojumi</p>
         <p xml:lang="nl">Reparaties van bugs</p>
         <p xml:lang="pt-BR">Correções de bugs</p>
         <p xml:lang="ru">Исправления ошибок</p>
@@ -1556,6 +1600,7 @@
           <li xml:lang="ia">Editor de incidentia: le etiquettas es ordinate alphabeticamente in le editor de etiquettas</li>
           <li xml:lang="it">Editor delle occorrenze: le etichette sono ordinate alfabeticamente nell'editor delle etichette</li>
           <li xml:lang="ka">ინციდენტების რედაქტორი: ჭდეების რედაქტორში ჭდეები ანბანის მიხედვით ლაგდება</li>
+          <li xml:lang="lv">Ierakstu redaktors: birku redaktorā birkas ir sakārtotas alfabētiski</li>
           <li xml:lang="nl">Incidentenbewerker: de tags worden alfabetisch gesorteerd in bewerker van tags</li>
           <li xml:lang="pt-BR">Editor de incidência: as etiquetas são ordenadas alfabeticamente no editor de etiquetas</li>
           <li xml:lang="ru">Редактор событий: автоматическая сортировка меток в редакторе меток</li>
@@ -1580,6 +1625,7 @@
         <p xml:lang="ia">Characteristicas</p>
         <p xml:lang="it">Funzionalità</p>
         <p xml:lang="ka">თვისებები</p>
+        <p xml:lang="lv">Iespējas</p>
         <p xml:lang="nl">Mogelijkheden</p>
         <p xml:lang="pt-BR">Recursos</p>
         <p xml:lang="ru">Возможности</p>
@@ -1605,6 +1651,7 @@
           <li xml:lang="ia">Vista de Agenda: addite menu de contexto de etiquettas temporal per monstrar/celar etiquettas temporal per le fuso horari de systema anque sur latere dextere (o sinistre)</li>
           <li xml:lang="it">Vista agenda: aggiunto un menu contestuale per le etichette dell'orario per mostrare/nascondere le etichette dell'orario per il fuso orario di sistema anche sul lato destro (o sinistro)</li>
           <li xml:lang="ka">დღის წესრიგის ხედვა: დამატებულია დროის ლეიბლების კონტექსტური მენიუ, რომელიც ასევე აჩვენებს/მალავს დროის ლეიბლებს სისტემის დროის ზონისთვის მარჯვენა (ან მარცხენა) მხარეს</li>
+          <li xml:lang="lv">Dienaskārtības skats: pievienota laika etiķešu konteksta izvēlne, ar ko var rādīt/slēpt sistēmas laika joslas laika etiķetes arī labajā (vai kreisajā) pusē</li>
           <li xml:lang="nl">Agendaweergave: toegevoegde tijdlabels aan contextmenu om tijdlabels te tonen/verbergen voor de systeemtijdzone ook rechter- (of linkerkant)</li>
           <li xml:lang="pt-BR">Visão da agenda: adicionado menu de contexto de rótulos de tempo para mostrar/ocultar rótulos de tempo para o fuso horário do sistema no lado direito (ou esquerdo)</li>
           <li xml:lang="ru">Режим просмотра «Расписание»: добавление контекстного меню для показа или скрытия меток времени для системного часового пояса также и с правой (или левой) стороны</li>
@@ -1628,6 +1675,7 @@
           <li xml:lang="ia">Editor de incidentia: discoperi e avisa re crear incidentias in le passato</li>
           <li xml:lang="it">Editor delle occorrenze: rileva e avvisa quando vengono create delle occorrenze nel passato</li>
           <li xml:lang="ka">ინციდენტების რედაქტორი: აღმოჩენა და გაფრთხილება ინციდენტების წარსულში შექმნისას</li>
+          <li xml:lang="lv">Ierakstu redaktors: konstatē ierakstu izveidošanu pagātnē un brīdina par to</li>
           <li xml:lang="nl">Incidentenbewerker: detecteer en waarschuw over het maken van incidenten in het verleden</li>
           <li xml:lang="pt-BR">Editor de incidência: detecta e avisa sobre a criação de incidências no passado</li>
           <li xml:lang="ru">Редактор событий: обнаружение и предупреждение о создании событий в прошлом</li>
@@ -1651,6 +1699,7 @@
           <li xml:lang="ia">Editor de incidentia: adde supporto de emoji</li>
           <li xml:lang="it">Editor delle occorrenze: aggiunto il supporto per gli emoji</li>
           <li xml:lang="ka">ინციდენტების რედაქტორი: დაემატა ემოჯიების მხარდაჭერა</li>
+          <li xml:lang="lv">Ierakstu redaktors: pievienots emocijzīmju atbalsts</li>
           <li xml:lang="nl">Bewerker van incidenten: ondersteuning van emoji toevoegen</li>
           <li xml:lang="pt-BR">Editor de incidência: adiciona suporte a emoji</li>
           <li xml:lang="ru">Редактор событий: добавление поддержки смайликов</li>
@@ -1682,6 +1731,7 @@
         <p xml:lang="ia">General</p>
         <p xml:lang="it">Generali</p>
         <p xml:lang="ka">ზოგადი</p>
+        <p xml:lang="lv">Vispārīgi</p>
         <p xml:lang="nl">Algemeen</p>
         <p xml:lang="pt-BR">Geral</p>
         <p xml:lang="ru">Общие</p>
@@ -1707,6 +1757,7 @@
           <li xml:lang="ia">Semantica ha cambiate ex un concepto de "plano de travalio" a un concepto de "plano de septimana" per accomodar usatores non travaliante</li>
           <li xml:lang="it">La semantica è cambiata da un concetto di "pianificazione del lavoro" ad uno di "pianificazione settimanale" per soddisfare le esigenze degli utenti non lavoratori</li>
           <li xml:lang="ka">სემანტიკა შეიცვალა "სამუშაო გრაფიკის\" კონცეპტიდან "კვირის გრაფიკის\" კონცეპტზე, რომ უმუშევარი მომხმარებლებიც დაფაროს</li>
+          <li xml:lang="lv">Jēdziens „darba grafiks“ ir mainīts uz „nedēļas plāns“, lai ņemtu vērā arī lietotājus, kas nestrādā</li>
           <li xml:lang="nl">Semantiek is gewijzigd van een concept "werkplan" naar een concept "weekplan" om niet-werkende gebruikers te accommoderen</li>
           <li xml:lang="pt-BR">A semântica mudou do conceito de "agenda de trabalho" para um conceito de "agenda semanal" para acomodar usuários que não trabalham</li>
           <li xml:lang="ru">Замена формулировки «рабочее расписание» на «расписание на неделю» (подходит как работающим, так и неработающим пользователям)</li>
@@ -1730,6 +1781,7 @@
           <li xml:lang="ia">Tempore de startar initial de "Nove Evento" es consistente trans omne vistas.</li>
           <li xml:lang="it">Gli orari di avvio di un "Nuovo evento" impostati inizialmente sono coerenti tra tutte le viste</li>
           <li xml:lang="ka">საწყისი "ახალი მოვლენის" დაწყების თარიღები მუდმივია ყველა ხედისთვის</li>
+          <li xml:lang="lv">Jauna notikuma sākotnējais sākuma laiks ir vienāds visos skatos</li>
           <li xml:lang="nl">Initiële starttijden van "Nieuwe gebeurtenis" zijn consistent over alle weergaven</li>
           <li xml:lang="pt-BR">Horas de início de "novo evento" inicial são consistentes em todas as vistas</li>
           <li xml:lang="ru">Одно и то же первоначальное время начала «Нового события» во всех представлениях</li>
@@ -1753,6 +1805,7 @@
           <li xml:lang="ia">Manear de calendario de evento predefinite meliorate</li>
           <li xml:lang="it">Migliorata la gestione predefinita degli eventi di calendario</li>
           <li xml:lang="ka">გაუმჯობესდა ნაგულისხმევი მოვლენის კალენდრის მართვა</li>
+          <li xml:lang="lv">Uzlabota noklusējuma notikumu kalendāra apstrāde</li>
           <li xml:lang="nl">Verbeterde behandeling van standaardagenda voor gebeurtenissen</li>
           <li xml:lang="pt-BR">Melhorada a manipulação padrão de evento de calendário</li>
           <li xml:lang="ru">Улучшение обработки календаря событий по умолчанию</li>
@@ -1777,6 +1830,7 @@
         <p xml:lang="ia">Correctiones de bug</p>
         <p xml:lang="it">Correzione di bug</p>
         <p xml:lang="ka">შეცდომების გასწორება</p>
+        <p xml:lang="lv">Kļūdu labojumi</p>
         <p xml:lang="nl">Reparaties van bugs</p>
         <p xml:lang="pt-BR">Correções de bugs</p>
         <p xml:lang="ru">Исправления ошибок</p>
@@ -1801,6 +1855,7 @@
           <li xml:lang="ia">Incidentias con un longe lista de datas excludite non plus crea consilios enorme</li>
           <li xml:lang="it">Le occorrenze con un lungo elenco di date escluse non creano più suggerimenti enormi</li>
           <li xml:lang="ka">ინციდენტები გრძელი ამოღებული თარიღებით აღარ ქმნიან უზარმაზარ მინიშნებებს</li>
+          <li xml:lang="lv">Ieraksti ar garu izslēgto datumu sarakstu vairs nerada milzīgus rīkpadomus</li>
           <li xml:lang="nl">Voorvallen met een lange lijst uitgesloten datums maken niet langer enorme tekstballonnen</li>
           <li xml:lang="pt-BR">Incidências com uma longa lista de datas excluídas não cria mais muitas dicas</li>
           <li xml:lang="ru">Для событий с длинным перечнем исключённых дат больше не создаются огромные всплывающие подсказки</li>
@@ -1824,6 +1879,7 @@
           <li xml:lang="ia">Assignate le adresse de e-posta del organisator per incidentias con participantes</li>
           <li xml:lang="it">Corretto l'indirizzo di posta dell'organizzatore delle occorrenze con partecipanti</li>
           <li xml:lang="ka">გასწორდა დამსწრეების მქონე ინციტენტების ორგანიზატორის ელფოსტის მისამართი</li>
+          <li xml:lang="lv">Salabota organizatora e-pasta adrese ierakstiem ar dalībniekiem</li>
           <li xml:lang="nl">Het e-mailadres van de organisator voor voorvallen met deelnemers</li>
           <li xml:lang="pt-BR">Corrigido o endereço de e-mail do organizador para incidências com participantes</li>
           <li xml:lang="ru">Исправление адреса эл. почты организатора для событий с участниками</li>
@@ -1847,6 +1903,7 @@
           <li xml:lang="ia">Vista de Agenda: eventos sin duration es monstrate como longe 30 (plus tosto que longe de 15 minutas)</li>
           <li xml:lang="it">Vista agenda: gli eventi senza una durata sono mostrati come se avessero una durata di 30 minuti (invece che 15 minuti)</li>
           <li xml:lang="ka">დღის წესრიგის ხედი: ხანგრძლივობის არმქონე მოვლენები 30 წუთის ხანგრძლივობითაა ნაჩვენები (15 წუთის მაგიერ)</li>
+          <li xml:lang="lv">Dienaskārtības skats: notikumi bez ilguma tiek rādīti kā 30 minūtes gari (nevis 15 minūtes)</li>
           <li xml:lang="nl">Agendaweergave: gebeurtenissen zonder een tijdsduur worden als 30 lang (in plaats van 15 minuten lang) getoond</li>
           <li xml:lang="pt-BR">Vista de agenda: eventos sem uma duração são exibidos como tendo 30 minutos de duração (ao invés de 15 minutos)</li>
           <li xml:lang="ru">Режим просмотра «Расписание»: показ событий без длительности как 30-минутных (а не 15-минутных)</li>
@@ -1871,6 +1928,7 @@
         <p xml:lang="ia">Characteristicas</p>
         <p xml:lang="it">Funzionalità</p>
         <p xml:lang="ka">თვისებები</p>
+        <p xml:lang="lv">Iespējas</p>
         <p xml:lang="nl">Mogelijkheden</p>
         <p xml:lang="pt-BR">Recursos</p>
         <p xml:lang="ru">Возможности</p>
@@ -1896,6 +1954,7 @@
           <li xml:lang="ia">Adde menu de Que es de novo</li>
           <li xml:lang="it">Aggiungi il menu Cosa c'è di nuovo</li>
           <li xml:lang="ka">დაემატა მენიუ 'რა არის ახალი'</li>
+          <li xml:lang="lv">Pievienota izvēlne „Kas jauns“</li>
           <li xml:lang="nl">Wat is nieuw toevoegen</li>
           <li xml:lang="pt-BR">Adicionar menu O que há de novo</li>
           <li xml:lang="ru">Добавление меню «Что нового?»</li>
@@ -1919,6 +1978,7 @@
           <li xml:lang="ia">Le vista currente es memorate</li>
           <li xml:lang="it">La vista attuale viene ricordata</li>
           <li xml:lang="ka">იმახსოვრებს მიმდინარე ხედს</li>
+          <li xml:lang="lv">Pašreizējais skats tiek atcerēts</li>
           <li xml:lang="nl">De huidige weergave wordt onthouden</li>
           <li xml:lang="pt-BR">A visualização atual é lembrada</li>
           <li xml:lang="ru">Запоминание текущего представления</li>
@@ -1942,6 +2002,7 @@
           <li xml:lang="ia">Adde un dialogo de Selector de Data disponibile in le menu de Vader (Go)</li>
           <li xml:lang="it">Aggiunta una finestra selettore di data disponibile nel menu Vai</li>
           <li xml:lang="ka">დაემატა თარიღის ამრჩევი დიალოგი. ხელმისაწვდომია გადასვლის მენიუდან</li>
+          <li xml:lang="lv">Pievienots datuma atlasītāja dialoglodziņš, kas pieejams izvēlnē „Iet“</li>
           <li xml:lang="nl">Een Datumkiezerdialoog toevoegen beschikbaar in het menu Ga</li>
           <li xml:lang="pt-BR">Adiciona uma janela de seleção de datas  no menu Ir</li>
           <li xml:lang="ru">Добавление диалога выбора даты в меню «Переход»</li>
@@ -1965,6 +2026,7 @@
           <li xml:lang="ia">Vista de Agenda: consolidava le extension de tempore de "Die", "Proxime X Die", "Plano de Labor", "Septimana"in le button de instrumento de Agenda.</li>
           <li xml:lang="it">Vista agenda: consolidati gli intervalli temporali "giorno", "prossimi X giorni", "settimana lavorativa", "settimana", nel pulsante dello strumento agenda</li>
           <li xml:lang="ka">გეგის ხედი: გაერთიანებული "დღის", "შემდეგი X დღის", "სამუშაოს გეგმის", "კვირის" დროის შუალედების გადატანა გეგმის ხელსაწყოს ღილაკში</li>
+          <li xml:lang="lv">Dienaskārtības skats: laika diapazoni „Diena“, „Nākamās X dienas“, „Darba plāns“ un „Nedēļa“ apvienoti dienaskārtības rīkpogā</li>
           <li xml:lang="nl">Agendaweergave: geconsolideerd de tijdreeksen "Dag", "Volgende X dagen", "Werkplanning", "Week" in de werkknop Agenda</li>
           <li xml:lang="pt-BR">Visão da Agenda: consolidou os intervalos de tempo do "Dia", "Próximos X dias", "Agenda de trabalho" e "Semana" no botão da ferramenta Agenda</li>
           <li xml:lang="ru">Режим просмотра «Расписание»: объединение временных диапазонов («День», «Следующие X дней», «Рабочее расписание», «Неделя») в кнопке инструмента «Расписание»</li>
@@ -1988,6 +2050,7 @@
           <li xml:lang="ia">Vista de Agenda: addeva option de menu de contexto de timelabels  (etiquettas de tempore) per commutar a un horologio de 24 horas (stilo militar)</li>
           <li xml:lang="it">Vista agenda: aggiunte opzioni di menu di contesto alle etichette dell'orario per passare al formato di orologio a 24 ore</li>
           <li xml:lang="ka">გეგმის ხედი: დაემატა კონტექსტური მენიუს პუნქტი დროის ჭდეების 24-საათიან (სამხედრო)საათზე გადართვა</li>
+          <li xml:lang="lv">Dienaskārtības skats: pievienota laika etiķešu konteksta izvēlnes opcija 24 stundu pulksteņa pārslēgšanai</li>
           <li xml:lang="nl">Agendaweergave: contextmenu-option van tijdlabels toegevoegd om naar een 24-uurs klok (militaire stijl) om te schakelen</li>
           <li xml:lang="pt-BR">Visão da agenda: adicionada opção de menu de contexto de rótulos de tempo para alternar um relógio de 24 horas (estilo militar)</li>
           <li xml:lang="ru">Режим просмотра «Расписание»: добавление параметра, позволяющего включать или отключать часы в 24-часовом формате (армейский стиль), в контекстное меню меток времени</li>
@@ -2011,6 +2074,7 @@
           <li xml:lang="ia">Vista de Agenda: addeva menu de contexto per crear nove Evento o Activitate de facer (To-Do)</li>
           <li xml:lang="it">Vista agenda: aggiunto un menu contestuale per creare un nuovo evento o cosa da fare</li>
           <li xml:lang="ka">გეგმის ხედი: დაემატა კონტექსტური მენიუს პუქტი ახალი მოვლენების/გეგმების დასამატებლად</li>
+          <li xml:lang="lv">Dienaskārtības skats: pievienota konteksta izvēlne jauna notikuma vai uzdevuma izveidošanai</li>
           <li xml:lang="nl">Agendaweergave: contextmenu toegevoegd om nieuwe gebeurtenis  of taak aan te maken</li>
           <li xml:lang="pt-BR">Visão da Agenda: adicionado menu de contexto para criar novo evento ou tarefa</li>
           <li xml:lang="ru">Режим просмотра «Расписание»: добавление контекстного меню для создания нового события или задачи</li>
@@ -2034,6 +2098,7 @@
           <li xml:lang="ia">Vista de Cosas de Facer: addeva optiones de menu de contexto per commutar completion e  mementos</li>
           <li xml:lang="it">Vista delle cose da fare: aggiunte opzioni del menu contestuale per abilitare/disabilitare il completamento e i promemoria</li>
           <li xml:lang="ka">გეგმების ხედი: დაემატა კონტექსტური მენიუს პარამეტრები დასრულებების და შეხსენებების გადასართავად</li>
+          <li xml:lang="lv">Uzdevumu skats: pievienotas konteksta izvēlnes opcijas pabeigtības un atgādinājumu pārslēgšanai</li>
           <li xml:lang="nl">Taakweergave: contextmenu-opties toegevoegd voor omschakelen van voltooien en herinneringen</li>
           <li xml:lang="pt-BR">Visão de tarefa: adicionado opções de menu de contexto para alternar conclusão de tarefas e lembretes</li>
           <li xml:lang="ru">Режим просмотра «Задачи»: добавление параметров, позволяющих включать или отключать выполнение и напоминания, в контекстное меню</li>
@@ -2057,6 +2122,7 @@
           <li xml:lang="ia">Vista de lista de cosas de facer : salveguarda/restabili configurationes de vista plen</li>
           <li xml:lang="it">Vista delle cose da fare: salva/ripristina le opzioni per la finestra intera</li>
           <li xml:lang="ka">გასაკეთებლების ხედი: სრული ხედის პარამეტრის შენახვა/აღდგენა</li>
+          <li xml:lang="lv">Uzdevumu skats: tiek saglabāts/atjaunots pilnā loga skata iestatījums</li>
           <li xml:lang="nl">Taakweergave: instelling volledige weergave opslaan/herstellen</li>
           <li xml:lang="pt-BR">Vista de tarefas: salvar/restaurar configuração de vista completa</li>
           <li xml:lang="ru">Режим просмотра «Задачи»: сохранение и восстановление значения параметра полноэкранного просмотра</li>
@@ -2080,6 +2146,7 @@
           <li xml:lang="ia">Vista de cosas de facer : salveguarda/restabili configurationes de vista plan</li>
           <li xml:lang="it">Vista delle cose da fare: salva/ripristina le opzioni per la vista piatta</li>
           <li xml:lang="ka">გეგმის ხედი: ბრტყელი ხედის პარამეტრის შენახვა/აღდგენა</li>
+          <li xml:lang="lv">Uzdevumu skats: tiek saglabāts/atjaunots vienkāršā saraksta iestatījums</li>
           <li xml:lang="nl">Taakweergave: instelling vlakke weergave opslaan/herstellen</li>
           <li xml:lang="pt-BR">Visão de tarefa: salvar/restaurar configurações de vista plana</li>
           <li xml:lang="ru">Режим просмотра «Задачи»: сохранение и восстановление значения параметра просмотра в виде плоского списка</li>
@@ -2103,6 +2170,7 @@
           <li xml:lang="ia">Navigator de data: addite un option in le preferentais de Configura-&gt;Vistas per celar le numeros de septimana</li>
           <li xml:lang="it">Navigatore delle date: aggiunta un'opzione nelle impostazioni Configura-&gt;Viste per nascondere i giorni della settimana</li>
           <li xml:lang="ka">თარიღის ნავიგატორი: დაემატა პარამეტრი მენიუში მორგება-&gt;ხედის მორგება კვირის ნომრების დასამალად</li>
+          <li xml:lang="lv">Datumu navigators: iestatījumos „Konfigurēt-&gt;Skati“ pievienota opcija nedēļu numuru slēpšanai</li>
           <li xml:lang="nl">Datumnavigator: een optie toegevoegd in de instellingen Configureren-&gt;Weergave voor het verbergen van weeknummers</li>
           <li xml:lang="pt-BR">Navegador de dados: adicionada uma opção em Configurar-&gt; Visualizações para ocultar os números de semana</li>
           <li xml:lang="ru">Календарь: добавление параметра для скрытия номеров недель в раздел Настроить → Вид</li>
@@ -2126,6 +2194,7 @@
           <li xml:lang="ia">Navigator de data: le "Numeros de septimana"  selige un septimana de labor quando il es in modo de septimana de labor es ponite a ver per definition.</li>
           <li xml:lang="it">Navigatore delle date: l'impostazione "I numeri delle settimane selezionano una settimana lavorativa in modalità settimana lavorativa" è attiva in modo predefinito</li>
           <li xml:lang="ka">თარიღის ნავიგატორი: "კვირის ნომრები აირჩევენ სამუშაო კვირას, როცა სამუშაო კვირის რეჟიმია ჩართული" პარამეტრი ნაგულისხმევად ჭეშმარიტია</li>
+          <li xml:lang="lv">Datumu navigators: iestatījums „Nedēļu numuri darba nedēļas režīmā atlasa darba nedēļu“ pēc noklusējuma ir ieslēgts</li>
           <li xml:lang="nl">Datumnavigator: de instelling "Weeknummers in een werkweek selecteren indien in modus Werkweek" is standaard waar</li>
           <li xml:lang="pt-BR">Navegador de datas: A configuração se "Os números das semanas selecionam uma semana de trabalho no modo de semana de trabalho" é ativada por padrão</li>
           <li xml:lang="ru">Календарь: параметр «Номера недель выбирают рабочую неделю в режиме рабочей недели» включён по умолчанию</li>
@@ -2149,6 +2218,7 @@
           <li xml:lang="ia">Editor de incidentia:memora/restabili le geometria de gestor de patrono</li>
           <li xml:lang="it">Editor delle occorrenze: ricorda/ripristina la geometria del gestore di modelli</li>
           <li xml:lang="ka">ინციდენტების რედაქტორი: შაბლონების მმართველის გეომეტრიის დამახსოვრება/აღდგენა</li>
+          <li xml:lang="lv">Ierakstu redaktors: atceras/atjauno veidņu pārvaldnieka ģeometriju</li>
           <li xml:lang="nl">Voorvalbewerker: de geometrie van de sjabloonbeheerder onthouden/herstellen</li>
           <li xml:lang="pt-BR">Editor de incidência: relembrar/restaurar a geometria do gerenciador de modelos</li>
           <li xml:lang="ru">Редактор событий: запоминание/восстановление геометрии в диспетчере шаблонов</li>
@@ -2172,6 +2242,7 @@
           <li xml:lang="ia">Editor de incidentia:supporta attachamentos de traher e deponer</li>
           <li xml:lang="it">Editor delle occorrenze: supporto per il trascinamento e rilascio degli allegati</li>
           <li xml:lang="ka">ინციდენტების რედაქტორი: დაემატა მიმაგრებული ფაილების დაყრის მხარდაჭერა</li>
+          <li xml:lang="lv">Ierakstu redaktors: atbalsta pielikumu vilkšanu un nomešanu</li>
           <li xml:lang="nl">Voorvalbewerker: ondersteuning van bijlagen via slepen-en-loslaten</li>
           <li xml:lang="pt-BR">Editor de incidência: suporte a arrastar e soltar anexos</li>
           <li xml:lang="ru">Редактор событий: поддержка вложения файлов перетаскиванием</li>
@@ -2195,6 +2266,7 @@
           <li xml:lang="ia">Le dialogo de calendario per exportar memora su location de dossier de ultime exportation</li>
           <li xml:lang="it">La finestra di esportazione del calendario ricorda l'ultima posizione usata per la cartella di esportazione</li>
           <li xml:lang="ka">კალენდრის გატანის დიალოგი იმახსოვრებს ბოლო გატანის საქაღალდის მდებარეობას</li>
+          <li xml:lang="lv">Kalendāra eksportēšanas dialoglodziņš atceras pēdējo eksportēšanas mapi</li>
           <li xml:lang="nl">De dialoog agenda exporteren onthoudt zijn laatste maplocatie voor exporteren</li>
           <li xml:lang="pt-BR">A janela de exportação de calendário se lembra da localização da última pasta exportada</li>
           <li xml:lang="ru">Сохранение последнего расположения папки экспорта в диалоге экспорта календаря</li>
@@ -2218,6 +2290,7 @@
           <li xml:lang="ia">Le dialogo de calendario per importar memora su location de dossier de ultime importation</li>
           <li xml:lang="it">La finestra di impostazione del calendario ricorda l'ultima posizione usata per la cartella di importazione</li>
           <li xml:lang="ka">კალენდრის შემოტანის დიალოგი იმახსოვრებს ბოლო შემოტანის საქაღალდის მდებარეობას</li>
+          <li xml:lang="lv">Kalendāra importēšanas dialoglodziņš atceras pēdējo importēšanas mapi</li>
           <li xml:lang="nl">De dialoog agenda exporteren onthoudt zijn laatste maplocatie voor importeren</li>
           <li xml:lang="pt-BR">A janela de importa]ap de calendário se lembra da localização da última pasta importada</li>
           <li xml:lang="ru">Сохранение последнего расположения папки импорта в диалоге импорта календаря</li>
@@ -2241,6 +2314,7 @@
           <li xml:lang="ia">Adde file de calendario: calendarios remote es sempre de sol lectura</li>
           <li xml:lang="it">Aggiunta di file di calendario: i calendari remoti sono sempre in sola lettura</li>
           <li xml:lang="ka">კალენდრის ფაილის დამატება: დაშორებული კალენდრები ყოველთვის მხოლოდ წაკითხვადია</li>
+          <li xml:lang="lv">Kalendāra datnes pievienošana: attālie kalendāri vienmēr ir tikai lasāmi</li>
           <li xml:lang="nl">Agendabestand toevoegen: agenda's op afstand zijn altijd alleen-lezen</li>
           <li xml:lang="pt-BR">Adicionar arquivo de calendário: calendários remotos são sempre somente leitura</li>
           <li xml:lang="ru">Добавление файла календаря: сетевые календари всегда доступны только для чтения</li>
@@ -2264,6 +2338,7 @@
           <li xml:lang="ia">Adde calendario: non permittera un percurso de file vacue </li>
           <li xml:lang="it">Aggiunta di file di calendario: non è permesso un percorso di file vuoto</li>
           <li xml:lang="ka">კალენდრის ფაილის დამატება: ცარიელი ფაილის ბილიკი დაშვებული არაა</li>
+          <li xml:lang="lv">Kalendāra datnes pievienošana: neļauj norādīt tukšu datnes ceļu</li>
           <li xml:lang="nl">Agendabestand toevoegen: zal geen leeg bestandspad toestaan</li>
           <li xml:lang="pt-BR">Adicionar arquivo de calendário: não permitirá um caminho de arquivo vazio</li>
           <li xml:lang="ru">Добавление файла календаря: нельзя указывать пустой путь к файлу</li>
@@ -2287,6 +2362,7 @@
           <li xml:lang="ia">Configuration de DAV: dialogo permitte vider le contrasigno de conto durante que il modifica</li>
           <li xml:lang="it">Configurazione DAV: la finestra permette di vedere la password dell'account durante la modifica</li>
           <li xml:lang="ka">DAV-ის მორგება: დიალოგი საშუალებას გაძლევთ, დაინახოთ ანგარიშის პაროლი მისი ჩასწორებისას</li>
+          <li xml:lang="lv">DAV konfigurācija: rediģējot dialoglodziņā var redzēt konta paroli</li>
           <li xml:lang="nl">DAV-configuratie: dialoog staat toe het zien van het accountwachtwoord bij bewerken</li>
           <li xml:lang="pt-BR">Configuração DAV: janela permite ver a conta da senha quando em edição</li>
           <li xml:lang="ru">Настройка DAV: в диалоге возможен просмотр пароля во время редактирования</li>
@@ -2310,6 +2386,7 @@
           <li xml:lang="ia">Configuration de DAV: assistente monstra icones per le varie fornitores</li>
           <li xml:lang="it">Configurazione DAV: la configurazione guidata mostra le icone per i vari fornitori</li>
           <li xml:lang="ka">DAV-ის მორგება: ოსტატი სხვადასხვა პროვაიდერების ხატულებს გაჩვენებთ</li>
+          <li xml:lang="lv">DAV konfigurācija: vednis rāda dažādu pakalpojumu sniedzēju ikonas</li>
           <li xml:lang="nl">DAV-configuratie: assistent toont pictogrammen voor de verschillende leveranciers</li>
           <li xml:lang="pt-BR">Configuração DAV: assistente mostra ícones para vários provedores</li>
           <li xml:lang="ru">Настройка DAV: в мастере показаны значки для различных поставщиков</li>
@@ -2333,6 +2410,7 @@
           <li xml:lang="ia">Configuration de DAV:assistente actualisava lista de fornitores</li>
           <li xml:lang="it">Configurazione DAV: aggiornamento della lista dei fornitori nella configurazione guidata</li>
           <li xml:lang="ka">DAV-ის მორგება: ოსტატმა განაახლა პროვაიდერების სია</li>
+          <li xml:lang="lv">DAV konfigurācija: vednī atjaunināts pakalpojumu sniedzēju saraksts</li>
           <li xml:lang="nl">DAV-configuratie: assistent heeft lijst met leveranciers bijgewerkt</li>
           <li xml:lang="pt-BR">Configuração DAV: lista de provedores atualizada no assistente</li>
           <li xml:lang="ru">Настройка DAV: в мастере обновлён список поставщиков</li>
