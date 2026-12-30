@@ -454,12 +454,12 @@ msgstr "Ş. Nahamu"
 #: hebrewcalendar/holiday.cpp:257
 #, kde-format
 msgid "Tisha B'Av"
-msgstr "Tişa B’Av"
+msgstr "Tişa BʼAv"
 
 #: hebrewcalendar/holiday.cpp:263
 #, kde-format
 msgid "S'lichot"
-msgstr "S’lixot"
+msgstr "Sʼlixot"
 
 #: hebrewcalendar/holiday.cpp:265
 #, kde-format
@@ -540,7 +540,7 @@ msgstr "Ş. Şira"
 #: hebrewcalendar/holiday.cpp:379
 #, kde-format
 msgid "Tu B'Shvat"
-msgstr "Tu B’Şvat"
+msgstr "Tu BʼŞvat"
 
 #: hebrewcalendar/holiday.cpp:394 hebrewcalendar/holiday.cpp:408
 #: hebrewcalendar/holiday.cpp:416
@@ -556,7 +556,7 @@ msgstr "Purim Katan"
 #: hebrewcalendar/holiday.cpp:424 hebrewcalendar/holiday.cpp:444
 #, kde-format
 msgid "Ta'anit Ester"
-msgstr "Ta’anit Ester"
+msgstr "Taʼanit Ester"
 
 #: hebrewcalendar/holiday.cpp:433 hebrewcalendar/holiday.cpp:438
 #, kde-format
@@ -610,7 +610,7 @@ msgstr "Noax"
 #: hebrewcalendar/parsha.cpp:29
 #, kde-format
 msgid "Lech L'cha"
-msgstr "Lex L’xa"
+msgstr "Lex Lʼxa"
 
 #: hebrewcalendar/parsha.cpp:30
 #, kde-format

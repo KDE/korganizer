@@ -488,7 +488,7 @@ msgid ""
 "Navigator sidebar will be shown."
 msgstr ""
 "Tez öqiş uçun \"tez orada böladigan\" tadbirlar va vazifalaringizni qisqa "
-"röyxatda körsatadigan \"Navbatdağilar\" körinişiga ötadi. Barça oçiq "
+"röyxatda körsatadigan \"Navbatdagilar\" körinişiga ötadi. Barça oçiq "
 "vazifalar körsatiladi, lekin faqat Sana navigatori yon panelida tanlangan "
 "kunlarning tadbirlari körsatiladi."
 
@@ -1203,7 +1203,7 @@ msgstr "Öz&gartiriş söraş"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Mail Free Busy Information…"
-msgstr "Boş/bandlik maʼlumotini e-poçta orqali &yuboriş…"
+msgstr "Böş/bandlik maʼlumotini e-poçta orqali &yuboriş…"
 
 #: actionmanager.cpp:699
 #, kde-format
@@ -1215,7 +1215,7 @@ msgstr "iCalendar sifatida &yuboriş…"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Upload Free Busy Information"
-msgstr "Boş/bandlik maʼlumotini &yuklaş"
+msgstr "Böş/bandlik maʼlumotini &yuklaş"
 
 #: actionmanager.cpp:712
 #, kde-format
@@ -2477,13 +2477,13 @@ msgstr "Kontekstda körsatiş"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Start the editor for this incidence"
-msgstr "Uşbu hodisa uçun tahrirlağiçni işga tuşiriş"
+msgstr "Uşbu hodisa uçun tahrirlagiçni işga tuşiriş"
 
 #: dialog/koeventviewerdialog.cpp:45
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Press the Edit button to pop-up the incidence editor dialog"
-msgstr "Hodisa tahrirlağiçi oynasini oçiş uçun Tahrirlaş tugmasini bosing"
+msgstr "Hodisa tahrirlagiçi oynasini oçiş uçun Tahrirlaş tugmasini bosing"
 
 #: dialog/koeventviewerdialog.cpp:46
 #, kde-format
@@ -2564,13 +2564,13 @@ msgstr[1] "%1 ta moslik"
 #: koapp.cpp:63
 #, kde-format
 msgid "Failed to retrieve incidence from Akonadi"
-msgstr "Akonadi dan hodisani olib bölmadi"
+msgstr "Akonadidan hodisani olib bölmadi"
 
 #: koapp.cpp:68
 #, kde-format
 msgid ""
 "Failed to retrieve incidence from Akonadi: requested incidence doesn't exist."
-msgstr "Akonadi dan hodisani olib bölmadi: söralgan hodisa mavjud emas."
+msgstr "Akonadidan hodisani olib bölmadi: söralgan hodisa mavjud emas."
 
 #: kocorehelper.cpp:29
 #, kde-format
@@ -3050,7 +3050,7 @@ msgstr[1] "%1 kundan söng"
 #, kde-format
 msgctxt "@label eg. in 1 hour 2 minutes"
 msgid "in "
-msgstr " "
+msgstr "yana "
 
 #: kontactplugin/korganizer/summaryeventinfo.cpp:202
 #, kde-format
@@ -3891,7 +3891,7 @@ msgid ""
 "Please properly configure at least 1 work day in the Time and Date "
 "preferences."
 msgstr ""
-"Heç qanday iş kuni moslanmaganliği sababli iş haftasini körsatib bölmadi. "
+"Heç qanday iş kuni moslanmaganligi sababli iş haftasini körsatib bölmadi. "
 "Iltimos, Vaqt va sana moslamalarida kamida 1 ta iş kunini töğri moslang."
 
 #: prefs/koprefsdialogcolorsandfonts.cpp:42
@@ -4934,7 +4934,7 @@ msgstr ""
 #, kde-format
 msgid "Time range selection in Agenda View starts event editor"
 msgstr ""
-"Kun tartibi körinişida vaqt oraliğini tanlaş tadbir tahrirlağiçini işga "
+"Kun tartibi körinişida vaqt oraliğini tanlaş tadbir tahrirlagiçini işga "
 "tuşiradi"
 
 #. i18n: ectx: whatsthis, entry (SelectionStartsEditor), group (Agenda View)
@@ -4946,7 +4946,7 @@ msgid ""
 "mouse from the start time to the end time of the event you are about to plan."
 msgstr ""
 "Kunlik va haftalik körinişda vaqt oraliğini tanlaganingizda tadbir "
-"tahrirlağiçini avtomatik ravişda işga tuşiriş uçun uşbu katakçani belgilang. "
+"tahrirlagiçini avtomatik ravişda işga tuşiriş uçun uşbu katakçani belgilang. "
 "Vaqt oraliğini tanlaş uçun siçqonçani rejalaştirmoqçi bölgan tadbirning "
 "boşlaniş vaqtidan tugaş vaqtigaça torting."
 
@@ -4954,7 +4954,7 @@ msgstr ""
 #: settings/korganizer.kcfg:178
 #, kde-format
 msgid "Enable automatic event editor with time range selection"
-msgstr "Vaqt oraliğini tanlaş bilan avtomatik tadbir tahrirlağiçini yoqiş"
+msgstr "Vaqt oraliğini tanlaş bilan avtomatik tadbir tahrirlagiçini yoqiş"
 
 #. i18n: ectx: label, entry, group (Agenda View)
 #: settings/korganizer.kcfg:182
@@ -6848,7 +6848,7 @@ msgstr "Qidirişni belgilangan sana oraliği bilan çeklaş"
 #: ui/searchdialog_base.ui:222
 #, kde-format
 msgid "Fr&om:"
-msgstr "&Dan:"
+msgstr "Qaçon&dan:"
 
 #. i18n: ectx: property (toolTip), widget (KDateComboBox, startDate)
 #: ui/searchdialog_base.ui:241
@@ -6874,7 +6874,7 @@ msgstr "2008-08-18"
 #: ui/searchdialog_base.ui:260
 #, kde-format
 msgid "&To:"
-msgstr "&Gaça:"
+msgstr "Qaçon&gaça:"
 
 #. i18n: ectx: property (toolTip), widget (KDateComboBox, endDate)
 #: ui/searchdialog_base.ui:279
