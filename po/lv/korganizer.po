@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: korganizer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:04+0000\n"
-"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -7106,12 +7106,12 @@ msgstr "Gaida atbildi"
 #: widgets/kitemiconcheckcombo.cpp:23
 #, kde-format
 msgid "Attending"
-msgstr "Apmeklē"
+msgstr "Piedalās"
 
 #: widgets/kitemiconcheckcombo.cpp:24
 #, kde-format
 msgid "Maybe Attending"
-msgstr "Varbūt apmeklē"
+msgstr "Varbūt piedalās"
 
 #: widgets/kitemiconcheckcombo.cpp:25
 #, kde-format
