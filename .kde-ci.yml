@@ -45,6 +45,7 @@ Options:
   cppcheck-arguments: '--enable=warning,performance,portability,style,unusedFunction --suppress-xml=cppcheck-suppressions.xml'
   require-cppcheck-clean: false
   enable-lsan: true
+  enable-ubsan: true
   cppcheck-ignore-files:
     - src/autotests
     - src/activities/autotests
